@@ -1,0 +1,144 @@
+{
+  "url": "https://api.crossref.org/works/10.1145%2F3338906.3338941",
+  "retrieved_at_utc": "2026-12-12T11:48:28.366981+00:00",
+  "response_sha256": "2a33246899f46da86f6aa1393173f71602c22d8b7643c96543601e43b7a07899",
+  "metadata": {
+    "DOI": "10.1145/3338906.3338941",
+    "title": [
+      "The importance of accounting for real-world labelling when predicting software vulnerabilities"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Matthieu",
+        "family": "Jimenez",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Luxembourg, Luxembourg"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Renaud",
+        "family": "Rwemalika",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Luxembourg, Luxembourg"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mike",
+        "family": "Papadakis",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Luxembourg, Luxembourg"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Federica",
+        "family": "Sarro",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University College London, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yves",
+        "family": "Le Traon",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Luxembourg, Luxembourg"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark",
+        "family": "Harman",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University College London, UK / Facebook, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Proceedings of the 2019 27th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          8,
+          12
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          8,
+          12
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2019,
+          8,
+          12
+        ]
+      ]
+    },
+    "page": "695-705",
+    "URL": "https://doi.org/10.1145/3338906.3338941",
+    "publisher": "ACM",
+    "type": "proceedings-article"
+  }
+}

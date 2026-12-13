@@ -1,0 +1,4 @@
+model,iterations_performed,max_iter,early_stopping_setting,early_stopping_used,validation_fraction,training_rows_available
+gbt_history_conventional,35,100,auto,True,0.1,10538
+gbt_history_composite,46,100,auto,True,0.1,10538
+gbt_history_all_components,37,100,auto,True,0.1,10538

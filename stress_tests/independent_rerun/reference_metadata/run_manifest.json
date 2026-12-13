@@ -1,0 +1,17 @@
+{
+  "status": "Bibliographic metadata audit; no study results changed",
+  "script": "code/check_reference_metadata.py",
+  "script_sha256": "a71931c0048f8dd1eb1c97e92e85b307e56c1499dc8038d793de27b15f365cd1",
+  "references_input_sha256": "3926e882e6e2c955244e517fd93ee0d9381bde589241e45817bdac809e8e295d",
+  "source_manifest_sha256": "608bcdf9943b971efa39bb4c9bc6817c5d29c7d85eea3925c5f3878e68e73d74",
+  "references": 29,
+  "statuses": {
+    "FIELDS_MATCH_OR_NOT_APPLICABLE": 20,
+    "NON_DOI_REFERENCE: separate primary-source check required": 7,
+    "REQUIRES_MANUAL_RECONCILIATION": 2
+  },
+  "fresh_network_fetch_requested": true,
+  "outputs": {
+    "doi_metadata_checks.csv": "b188ee33507d12a1e105adcf915f0320b8eda662ac24761e14258287f3dd4834"
+  }
+}

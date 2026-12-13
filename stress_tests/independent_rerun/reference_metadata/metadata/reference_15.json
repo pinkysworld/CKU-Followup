@@ -1,0 +1,87 @@
+{
+  "url": "https://api.crossref.org/works/10.1109%2F32.935855",
+  "retrieved_at_utc": "2026-12-12T11:48:24.414653+00:00",
+  "response_sha256": "575cd4f44a162fb9eba7c113244ab86e89cde194b189ed48ea07654b6735efed",
+  "metadata": {
+    "DOI": "10.1109/32.935855",
+    "title": [
+      "The confounding effect of class size on the validity of object-oriented metrics"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "K.",
+        "family": "El Emam",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "S.",
+        "family": "Benlarbi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "N.",
+        "family": "Goel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "S.N.",
+        "family": "Rai",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Software Engineering"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2001,
+          7
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2001,
+          7
+        ]
+      ]
+    },
+    "volume": "27",
+    "issue": "7",
+    "page": "630-650",
+    "URL": "https://doi.org/10.1109/32.935855",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "journal-article"
+  }
+}

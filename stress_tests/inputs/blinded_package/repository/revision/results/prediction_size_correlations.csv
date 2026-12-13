@@ -1,0 +1,13 @@
+split,metric,spearman_with_log_loc,n_rows,interpretation
+training,composite_score,-0.5596905680642741,10538,"descriptive; repeated rows, no iid p-value"
+training,compression_mean_recovered,-0.8525302697459577,10538,"descriptive; repeated rows, no iid p-value"
+training,ci_gzip,-0.8265831203371043,10538,"descriptive; repeated rows, no iid p-value"
+training,shannon_entropy,-0.4870566119635698,10538,"descriptive; repeated rows, no iid p-value"
+training,cyclomatic_density,0.40646843878335437,10538,"descriptive; repeated rows, no iid p-value"
+training,halstead_volume,0.5695689467041418,10538,"descriptive; repeated rows, no iid p-value"
+holdout,composite_score,-0.8446075724184045,9263,"descriptive; repeated rows, no iid p-value"
+holdout,compression_mean_recovered,-0.8998379636704044,9263,"descriptive; repeated rows, no iid p-value"
+holdout,ci_gzip,-0.8842610118863252,9263,"descriptive; repeated rows, no iid p-value"
+holdout,shannon_entropy,-0.8576914556465867,9263,"descriptive; repeated rows, no iid p-value"
+holdout,cyclomatic_density,0.007365526039796253,9263,"descriptive; repeated rows, no iid p-value"
+holdout,halstead_volume,0.39069895894699774,9263,"descriptive; repeated rows, no iid p-value"

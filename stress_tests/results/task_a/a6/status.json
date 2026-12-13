@@ -1,0 +1,7 @@
+{
+  "status": "NOT RUN",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "reason": "Attached ordinary-bugfix audit contains selected matched controls, not complete forward-window event labels for the training and holdout panels.",
+  "next_step": "Use task_a_prepare_labels.py with local Git repositories; blind-code all candidates and attest coverage, then map events and run this task with the resulting SHA-256.",
+  "invalid_shortcut": "Do not code every file absent from the matched-control audit as an ordinary-bugfix negative."
+}

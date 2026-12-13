@@ -1,0 +1,364 @@
+{
+  "pooled_splines_conventional": {
+    "numeric_features": [
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "cyclomatic_density",
+      "halstead_volume",
+      "log_loc_rcs0",
+      "log_loc_rcs1",
+      "log_loc_rcs2",
+      "log_loc_rcs3",
+      "log_size_bytes_rcs0",
+      "log_size_bytes_rcs1",
+      "log_size_bytes_rcs2",
+      "log_size_bytes_rcs3",
+      "log_age_rcs0",
+      "log_age_rcs1",
+      "log_age_rcs2",
+      "log_age_rcs3"
+    ],
+    "knots": [
+      {
+        "variable": "log_loc",
+        "training_median": 4.867534450455582,
+        "knots": [
+          2.995732273553991,
+          4.007333185232471,
+          4.867534450455582,
+          5.749392985908253,
+          7.346010209913293
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      },
+      {
+        "variable": "log_size_bytes",
+        "training_median": 8.455211348121495,
+        "knots": [
+          6.505109901690053,
+          7.665307290912721,
+          8.455211348121495,
+          9.327140671456506,
+          10.939803188860296
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      },
+      {
+        "variable": "log_age",
+        "training_median": 8.10522763652653,
+        "knots": [
+          5.942111863643122,
+          7.4174962522273695,
+          8.10522763652653,
+          8.513839397806462,
+          8.981757627953135
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      }
+    ],
+    "unseen_target_languages": [
+      "Go",
+      "Python"
+    ],
+    "valid_target_language_interaction_estimates": null,
+    "iterations": 321
+  },
+  "pooled_splines_omega": {
+    "numeric_features": [
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "cyclomatic_density",
+      "halstead_volume",
+      "log_loc_rcs0",
+      "log_loc_rcs1",
+      "log_loc_rcs2",
+      "log_loc_rcs3",
+      "log_size_bytes_rcs0",
+      "log_size_bytes_rcs1",
+      "log_size_bytes_rcs2",
+      "log_size_bytes_rcs3",
+      "log_age_rcs0",
+      "log_age_rcs1",
+      "log_age_rcs2",
+      "log_age_rcs3",
+      "composite_score"
+    ],
+    "knots": [
+      {
+        "variable": "log_loc",
+        "training_median": 4.867534450455582,
+        "knots": [
+          2.995732273553991,
+          4.007333185232471,
+          4.867534450455582,
+          5.749392985908253,
+          7.346010209913293
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      },
+      {
+        "variable": "log_size_bytes",
+        "training_median": 8.455211348121495,
+        "knots": [
+          6.505109901690053,
+          7.665307290912721,
+          8.455211348121495,
+          9.327140671456506,
+          10.939803188860296
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      },
+      {
+        "variable": "log_age",
+        "training_median": 8.10522763652653,
+        "knots": [
+          5.942111863643122,
+          7.4174962522273695,
+          8.10522763652653,
+          8.513839397806462,
+          8.981757627953135
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      }
+    ],
+    "unseen_target_languages": [
+      "Go",
+      "Python"
+    ],
+    "valid_target_language_interaction_estimates": null,
+    "iterations": 280
+  },
+  "language_interactions_conventional": {
+    "numeric_features": [
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "cyclomatic_density",
+      "halstead_volume",
+      "log_loc_rcs0",
+      "log_loc_rcs1",
+      "log_loc_rcs2",
+      "log_loc_rcs3",
+      "log_size_bytes_rcs0",
+      "log_size_bytes_rcs1",
+      "log_size_bytes_rcs2",
+      "log_size_bytes_rcs3",
+      "log_age_rcs0",
+      "log_age_rcs1",
+      "log_age_rcs2",
+      "log_age_rcs3"
+    ],
+    "knots": [
+      {
+        "variable": "log_loc",
+        "training_median": 4.867534450455582,
+        "knots": [
+          2.995732273553991,
+          4.007333185232471,
+          4.867534450455582,
+          5.749392985908253,
+          7.346010209913293
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      },
+      {
+        "variable": "log_size_bytes",
+        "training_median": 8.455211348121495,
+        "knots": [
+          6.505109901690053,
+          7.665307290912721,
+          8.455211348121495,
+          9.327140671456506,
+          10.939803188860296
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      },
+      {
+        "variable": "log_age",
+        "training_median": 8.10522763652653,
+        "knots": [
+          5.942111863643122,
+          7.4174962522273695,
+          8.10522763652653,
+          8.513839397806462,
+          8.981757627953135
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      }
+    ],
+    "unseen_target_languages": [
+      "Go",
+      "Python"
+    ],
+    "valid_target_language_interaction_estimates": false,
+    "iterations": 321
+  },
+  "language_interactions_omega": {
+    "numeric_features": [
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "cyclomatic_density",
+      "halstead_volume",
+      "log_loc_rcs0",
+      "log_loc_rcs1",
+      "log_loc_rcs2",
+      "log_loc_rcs3",
+      "log_size_bytes_rcs0",
+      "log_size_bytes_rcs1",
+      "log_size_bytes_rcs2",
+      "log_size_bytes_rcs3",
+      "log_age_rcs0",
+      "log_age_rcs1",
+      "log_age_rcs2",
+      "log_age_rcs3",
+      "composite_score"
+    ],
+    "knots": [
+      {
+        "variable": "log_loc",
+        "training_median": 4.867534450455582,
+        "knots": [
+          2.995732273553991,
+          4.007333185232471,
+          4.867534450455582,
+          5.749392985908253,
+          7.346010209913293
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      },
+      {
+        "variable": "log_size_bytes",
+        "training_median": 8.455211348121495,
+        "knots": [
+          6.505109901690053,
+          7.665307290912721,
+          8.455211348121495,
+          9.327140671456506,
+          10.939803188860296
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      },
+      {
+        "variable": "log_age",
+        "training_median": 8.10522763652653,
+        "knots": [
+          5.942111863643122,
+          7.4174962522273695,
+          8.10522763652653,
+          8.513839397806462,
+          8.981757627953135
+        ],
+        "knot_quantiles": [
+          0.05,
+          0.275,
+          0.5,
+          0.725,
+          0.95
+        ],
+        "basis_df": 4
+      }
+    ],
+    "unseen_target_languages": [
+      "Go",
+      "Python"
+    ],
+    "valid_target_language_interaction_estimates": false,
+    "iterations": 280
+  }
+}

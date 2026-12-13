@@ -1,0 +1,32 @@
+{
+  "report_script": "code/task_a_report.py",
+  "script_sha256": "67da278f905a43e84c7b7eaf0c8663753524b66a849360a16a54f2c6cba0f143",
+  "report_sha256": "cbcaca5b92038b1aaf8a8fb793eed4e26ec60eea34813e5bdbdc5cba383acdc4",
+  "source_files": {
+    "results/task_a/a1/observed_metrics.csv": "edad20b387e1ae0e0c7e7b4221504f64bd5fe8006e45f62cea97844f8844a2ca",
+    "results/task_a/a1/observed_paired_repository_intervals.csv": "873304409725ac110e97b35713bcc140387a3e27eb3d0df303d88c0c95f47849",
+    "results/task_a/a1/placebo_comparison.csv": "eb96215b74632a29fc95c224434b157f6a4bef79477ba562a917fc6c93f26e42",
+    "results/task_a/a1/placebo_distribution.csv": "14f76e7e4a7fec64725c5224df658cfe61621b1b1bf28a9e581dc0015b8d0530",
+    "results/task_a/a2/language_support.csv": "c7770bcc8ae7a585c77703e4d44699254a8a0a6e41d443ea538d3a63301969aa",
+    "results/task_a/a2/metrics.csv": "9d8eb15340f38095feb72830a4e26eb53ad7c08cdd7770b76ef3bdd5e887f07d",
+    "results/task_a/a2/paired_repository_intervals.csv": "c438ad4c024947299be58040c81b13a49005750433ce0f70459224f4407411da",
+    "results/task_a/a3/all_repository_subsets_min20positives.csv": "fbcfce336ff3d5f14d5e449ef78f97314e22b704b50f39a6920f63ac04e9b79f",
+    "results/task_a/a3/holdout_versions.csv": "ef7b8aa14c0eb453bf7aae984c034f6ed4da0796777b0098fea5bfeb4033a068",
+    "results/task_a/a3/selection_sensitivity_summary.csv": "4577519084b74dc52f00a89c5271ead9324cdaf12a77cb97505504dc7a8fadb4",
+    "results/task_a/a4/clean_calibration_bands.csv": "9861c815273d6e92e2d4ce6d20aecc032850d852c29253da80d866d497364d88",
+    "results/task_a/a4/clean_metrics.csv": "43a8017775fc90b97497d205d75af19ee2ae179861a8d130a08aef66e97d1f9c",
+    "results/task_a/a4/cochanged_candidates_REQUIRED_SCHEMA.csv": "59b3a90493edf47fe8f768f2a10d03b610b5e4bdea842434901b6dd1ab96329c",
+    "results/task_a/a4/noise_replicates.csv": "c7236a52cf12e3bf42b2f8ddd42bd8c0fee9eda6e2b9e7deac4046651bbeaacc",
+    "results/task_a/a4/noise_summary.csv": "7e7bf86464508499f8e3407c8fad137fffae419f2737131773d411872c27d921",
+    "results/task_a/a5/all_observation_calibration_bands.csv": "98be8c8c44fba2ae43a25343a01436512fb8bdfa8859154c07c4a3ccfd7db7ff",
+    "results/task_a/a5/band_signed_gap_repository_intervals.csv": "3d536157bf250147d65c90298aa058bf2890385a62c4579e6089ff2cad67feac",
+    "results/task_a/a5/holdout_scores.csv": "f55d7b83a609e2af4a7ff18e39c49ca6a2a7d8cc5d9aa2799532e836ac48c7b3",
+    "results/task_a/a5/metrics.csv": "94b017c467fa3808cee43e58a1ff331402514bd7db8abba647fb1e20d6a43cde",
+    "results/task_a/a5/paired_recalibration_intervals.csv": "1f7d69a19f109be5bab1894a9ca68dc6840831dc330f19d8501d634d2cda9cdc",
+    "results/task_a/a5/training_cv_folds.csv": "eb0b69223c3587449708655c576bc9b3a891db3c57253b732c28ec6f1e1312c6",
+    "results/task_a/a5/training_repository_oof_scores.csv": "6ef7d0f4c4404c68cfe5d346399f3f742041f2ab64136451064a892690fabd69",
+    "results/task_a/a6/bugfix_panel_REQUIRED_SCHEMA.csv": "7781b4afd4f3a1660d97323fca4bf2cb17e0b156ef9ef12033ec4e06bc508bfe",
+    "results/task_a/verified_input_sha256.csv": "c1299e332d6e0aede83a37b66050ec91634227ac2a1fca681d25b496c912d06d"
+  },
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched"
+}

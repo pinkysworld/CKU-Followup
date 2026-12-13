@@ -1,0 +1,123 @@
+{
+  "url": "https://api.crossref.org/works/10.1007%2Fs10664-022-10197-4",
+  "retrieved_at_utc": "2026-12-12T11:48:28.406672+00:00",
+  "response_sha256": "e97b939b77ab3a0a3dce4daee09af447758fd5bb8579c300999c6d5d23d264d9",
+  "metadata": {
+    "DOI": "10.1007/s10664-022-10197-4",
+    "title": [
+      "Learning from what we know: How to perform vulnerability prediction using noisy historical data"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-2507-8846",
+        "authenticated-orcid": false,
+        "given": "Aayush",
+        "family": "Garg",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Renzo",
+        "family": "Degiovanni",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Matthieu",
+        "family": "Jimenez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maxime",
+        "family": "Cordy",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mike",
+        "family": "Papadakis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yves",
+        "family": "Le Traon",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Empirical Software Engineering"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          20
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2022,
+          12
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          20
+        ]
+      ]
+    },
+    "volume": "27",
+    "issue": "7",
+    "article-number": "169",
+    "URL": "https://doi.org/10.1007/s10664-022-10197-4",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "journal-article"
+  }
+}

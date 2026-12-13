@@ -1,0 +1,6 @@
+model,max_absolute_score_difference,mean_absolute_score_difference,interpretation
+frozen_size,7.19979631469414e-14,1.39029824868963e-15,Current dependency versions; archived scores remain primary
+frozen_history,1.4576395646059837e-12,4.5426800510275324e-14,Current dependency versions; archived scores remain primary
+frozen_history_conventional,1.8031409698693324e-11,1.7549130451678925e-13,Current dependency versions; archived scores remain primary
+frozen_history_composite,8.65004179395612e-11,6.805636069775624e-13,Current dependency versions; archived scores remain primary
+frozen_gbt_history_conventional,9.974659986866641e-17,5.091279032555028e-17,Current dependency versions; archived scores remain primary

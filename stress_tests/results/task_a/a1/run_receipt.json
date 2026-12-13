@@ -1,0 +1,28 @@
+{
+  "task": "a1",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "command": [
+    "outputs/cku_followup/CKU_Followup/code/task_a.py",
+    "--task",
+    "all"
+  ],
+  "seed": 20261212,
+  "bootstrap": 2000,
+  "placebo_replicates": 499,
+  "noise_replicates": 100,
+  "python": "3.11.18",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "source_manifest_sha256": "608bcdf9943b971efa39bb4c9bc6817c5d29c7d85eea3925c5f3878e68e73d74",
+  "script_sha256": "f333e424357a23a61bf5fba210ba4b60350c3639cddfc0d0627476e2ffdf2cc3",
+  "elapsed_seconds": 187.67014202999997,
+  "output_sha256": {
+    "observed_bootstrap_draws.npz": "da9787a636a2c411c6f5606ee0114602c914f74cb63f0f05e55e2c5e332c84e9",
+    "observed_metrics.csv": "edad20b387e1ae0e0c7e7b4221504f64bd5fe8006e45f62cea97844f8844a2ca",
+    "observed_paired_repository_intervals.csv": "873304409725ac110e97b35713bcc140387a3e27eb3d0df303d88c0c95f47849",
+    "placebo_comparison.csv": "eb96215b74632a29fc95c224434b157f6a4bef79477ba562a917fc6c93f26e42",
+    "placebo_distribution.csv": "14f76e7e4a7fec64725c5224df658cfe61621b1b1bf28a9e581dc0015b8d0530",
+    "status.json": "6e119acef1ca899b91fb06f86d276f9b19851d917353025da03c21cffde3387f"
+  }
+}

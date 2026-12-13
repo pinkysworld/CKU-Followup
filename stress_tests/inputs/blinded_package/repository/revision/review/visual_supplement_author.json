@@ -1,0 +1,181 @@
+{
+  "review_type": "AI-assisted visual inspection of every rendered page; not independent human peer review",
+  "documents": [
+    {
+      "document": "Supplementary methods and results",
+      "page_count": 10,
+      "pages": [
+        {
+          "page": 1,
+          "evidence_path": "work/qa/render_supplement/page-1.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "3455fe1096e65a6ce921f54e4ae13d4671f919d5021c2235681d357e863ea236",
+          "viewed_at_full_resolution": true,
+          "observation": "Title, S1 provenance and full sixteen-repository Table S1 readable; table caption/notes retained and no clipping.",
+          "outcome": "pass"
+        },
+        {
+          "page": 2,
+          "evidence_path": "work/qa/render_supplement/page-2.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "8cef9b2167b40c104518ea4cdb78cb3fb4917256cc58e3e6eb8ea58cb3073cd5",
+          "viewed_at_full_resolution": true,
+          "observation": "Audit qualifications and Table S2 rows e01-e23 readable; continued table remains within page width.",
+          "outcome": "pass"
+        },
+        {
+          "page": 3,
+          "evidence_path": "work/qa/render_supplement/page-3.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "4631a2d8f8855f5db2309d975f5b80b80403c5fc4c48d257f12ff457a3e4ce0b",
+          "viewed_at_full_resolution": true,
+          "observation": "Repeated Table S2 header and e24-e26 rows readable; feature definitions, token regex and Unicode formulas visible without clipping.",
+          "outcome": "pass"
+        },
+        {
+          "page": 4,
+          "evidence_path": "work/qa/render_supplement/page-4.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "702b65444e17b514fe43225af53b16f5332aa83cccf7cd5f519f17746ded867a",
+          "viewed_at_full_resolution": true,
+          "observation": "Figure S1 panels, axes and caption readable; Table S3 full compressor-agreement values and footnotes fit.",
+          "outcome": "pass"
+        },
+        {
+          "page": 5,
+          "evidence_path": "work/qa/render_supplement/page-5.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "62709575021631fbae505ee663346a079eab696ec59a97278a8adaa829062e16",
+          "viewed_at_full_resolution": true,
+          "observation": "Figure S2 density panels, log-count colorbar and caption readable; S3.1 estimator text fits page.",
+          "outcome": "pass"
+        },
+        {
+          "page": 6,
+          "evidence_path": "work/qa/render_supplement/page-6.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "cba75309303582a23e34d03178879151d70ffb7b1284cfe15df7d773ef92d43d",
+          "viewed_at_full_resolution": true,
+          "observation": "S3.2 scoring equations, oracle benchmark qualification and S3.3 resampling text readable; paragraph continues normally to page 7.",
+          "outcome": "pass"
+        },
+        {
+          "page": 7,
+          "evidence_path": "work/qa/render_supplement/page-7.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "a31766bd12ce96214635d4842429839a1ac130b89e3ee2118858d57363a4ee35",
+          "viewed_at_full_resolution": true,
+          "observation": "Corrected Table S4 Positive rows header now wraps cleanly on two lines; all values, notes and insurance equations remain readable. Full-resolution localized rerender inspection passed.",
+          "outcome": "pass",
+          "previous_sha256": "be497e26901b4778bbd4893f896da7cea39535c8293da972bea8c50ee03d94cf",
+          "rerendered_page_reinspected": true
+        },
+        {
+          "page": 8,
+          "evidence_path": "work/qa/render_supplement/page-8.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "cdff2b19b4b876dac3156b4106f5e097660f82b536753dbe0ba877409af00ffb",
+          "viewed_at_full_resolution": true,
+          "observation": "S5 definitions, matching restrictions, contrast equation and Table S5 fit; scientific notation avoids a negative-zero interval bound.",
+          "outcome": "pass"
+        },
+        {
+          "page": 9,
+          "evidence_path": "work/qa/render_supplement/page-9.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "dcac5ba33271907e2a11356e1318486c19db8de58d767745ac6dc2383d9c560e",
+          "viewed_at_full_resolution": true,
+          "observation": "Calendar-window limitation continues clearly; Table S6, inference caveats, decomposition and S6 reproduction map fit.",
+          "outcome": "pass"
+        },
+        {
+          "page": 10,
+          "evidence_path": "work/qa/render_supplement/page-10.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "c3a1cde3284a18271c726643f8d12e7f13aa2e70ef2f3698a478f0ff5cd4989e",
+          "viewed_at_full_resolution": true,
+          "observation": "Remaining limitations and all eleven supplementary reference entries readable, without clipping or split entries.",
+          "outcome": "pass"
+        }
+      ]
+    },
+    {
+      "document": "Author submission notes",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "evidence_path": "work/qa/render_author/page-1.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "3a81d683a5839291f5cfbdd466ca7c4850f2fb8107dc68e03c5a4931c0abda21",
+          "viewed_at_full_resolution": true,
+          "observation": "Identifying author details, dated author/editorial notes and draft cover note readable; complete table values stay within margins.",
+          "outcome": "pass"
+        },
+        {
+          "page": 2,
+          "evidence_path": "work/qa/render_author/page-2.png",
+          "dimensions": [
+            1414,
+            2000
+          ],
+          "sha256": "7fd1e93d2a56788a5f147c3b7fa6f96b5e89ee1c4e442fde8bce33fef58ec937",
+          "viewed_at_full_resolution": true,
+          "observation": "Cover-note continuation and public-guidance section readable; no figure/table or heading orphan, clipping or overflow.",
+          "outcome": "pass"
+        }
+      ]
+    }
+  ],
+  "pages_inspected": 12,
+  "issues": [
+    {
+      "id": "VS-01",
+      "severity": "minor",
+      "location": "Supplement page 7, Table S4 header",
+      "finding": "Positives split into Positive and a single s on the next line.",
+      "action": "Changed header to Positive rows in build_supplement_tables.py and regenerated supplement_tables.json.",
+      "status": "Resolved; corrected page 7 reinspected at full 1414×2000 resolution."
+    }
+  ],
+  "overall": "PASS: all ten supplementary pages and both author-note pages viewed at full resolution; all identified issues resolved.",
+  "changed_pages_after_local_fix": [
+    {
+      "document": "Supplementary methods and results",
+      "page": 7
+    }
+  ]
+}

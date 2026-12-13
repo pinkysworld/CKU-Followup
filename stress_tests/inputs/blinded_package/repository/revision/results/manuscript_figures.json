@@ -1,0 +1,55 @@
+{
+  "FIGURE_1": {
+    "file": "revision/figures/figure_1_design.png",
+    "stem": "figure_1_design",
+    "caption": "Figure 1. Units and dependencies in the reanalysis. Arrows indicate data or model reuse. The measurement reconstruction checks source metrics; it supplies no new security outcomes. The matched-change branch shares the training panel and several holdout repositories and events. Counts refer to file–snapshot observations unless otherwise stated.",
+    "sources": [
+      "prediction_summary.json",
+      "supporting_summary.json",
+      "measurement_summary.json"
+    ]
+  },
+  "FIGURE_2": {
+    "file": "revision/figures/figure_2_paired_contrasts.png",
+    "stem": "figure_2_paired_contrasts",
+    "caption": "Figure 2. Paired composite-minus-conventional differences and 95% percentile bootstrap intervals under two dependence assumptions. Both scores use each resampled observation. Positive AUC/AP differences favor the composite; negative Brier/log-loss differences favor it. Intervals condition on fitted models and recorded labels. The seven-repository resampling distribution gives especially imprecise AP differences.",
+    "sources": [
+      "prediction_primary_paired_intervals.csv"
+    ]
+  },
+  "FIGURE_3": {
+    "file": "revision/figures/figure_3_all_observation_calibration.png",
+    "stem": "figure_3_all_observation_calibration",
+    "caption": "Figure 3. All-observation assessment of the historical opacity bands. Left: mean predictions and observed event prevalence; all three groups are overpredicted on average by both models. Right: prediction/prevalence ratios with file/advisory-component bootstrap 95% intervals, conditional on each post hoc band. Positive counts are shown under the band labels. This differs from conditioning the analysis on eventual positives.",
+    "sources": [
+      "prediction_opacity_bands.csv",
+      "prediction_opacity_band_intervals.csv"
+    ]
+  },
+  "FIGURE_4": {
+    "file": "revision/figures/figure_4_matched_change_distribution.png",
+    "stem": "figure_4_matched_change_distribution",
+    "caption": "Figure 4. Pair-level treated-minus-control changes in composite opacity and absolute error under the original five-year label. Blue points are matched pairs; orange diamonds are repository means. The display shows the four-cluster composition rather than implying precise population inference. Parent/commit labels are unchanged, some five-year windows are incomplete, and selection is not randomized.",
+    "sources": [
+      "e26/pair_did.csv",
+      "supporting_intervention_observation_window_audit.csv"
+    ]
+  },
+  "FIGURE_S1": {
+    "file": "revision/figures/figure_s1_repository_measurements.png",
+    "stem": "figure_s1_repository_measurements",
+    "caption": "Figure S1. Regenerated source for the former manuscript Figure 3. Left: the fifteen released repository composite scores. Right: LZMA and zstd compression ratios, with identity line. Perfect rank agreement does not imply equality of values or validate the proposed uncertainty construct. Every plotted value comes from the released e02 corpus_opacity.csv; no figure is reconstructed from visual estimates.",
+    "sources": [
+      "e02_corpus/corpus_opacity.csv"
+    ]
+  },
+  "FIGURE_S2": {
+    "file": "revision/figures/figure_s2_file_compressors.png",
+    "stem": "figure_s2_file_compressors",
+    "caption": "Figure S2. Recomputed file-level compression ratios for all 9,263 held-out observations. Hexagonal shading shows observation density on a logarithmic count scale. The full source-level results and counts by size and repository are supplied. Ratios above one are possible because of compression overhead; this plot does not test the validity of opacity as an uncertainty measure.",
+    "sources": [
+      "measurement_file_compressor_metrics.csv",
+      "measurement_file_compressor_agreement.csv"
+    ]
+  }
+}

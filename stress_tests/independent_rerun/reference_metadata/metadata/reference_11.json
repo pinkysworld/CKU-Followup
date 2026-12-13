@@ -1,0 +1,97 @@
+{
+  "url": "https://api.crossref.org/works/10.1109%2FICSE.2012.6227135",
+  "retrieved_at_utc": "2026-12-12T11:48:24.376527+00:00",
+  "response_sha256": "01890568b2632ee65683cc0d8320b5d23243a83291e21671330ba82186d415c4",
+  "metadata": {
+    "DOI": "10.1109/icse.2012.6227135",
+    "title": [
+      "On the naturalness of software"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Abram",
+        "family": "Hindle",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Earl T.",
+        "family": "Barr",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhendong",
+        "family": "Su",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark",
+        "family": "Gabel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Premkumar",
+        "family": "Devanbu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "2012 34th International Conference on Software Engineering (ICSE)"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          6
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2012,
+          6
+        ]
+      ]
+    },
+    "page": "837-847",
+    "URL": "https://doi.org/10.1109/icse.2012.6227135",
+    "publisher": "IEEE",
+    "type": "proceedings-article"
+  }
+}

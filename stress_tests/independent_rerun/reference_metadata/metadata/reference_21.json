@@ -1,0 +1,85 @@
+{
+  "url": "https://api.crossref.org/works/10.1109%2FICSE48619.2023.00022",
+  "retrieved_at_utc": "2026-12-12T11:48:32.350437+00:00",
+  "response_sha256": "b3af34e9e9f80283f4ab90ca116e384f696d29d2eaacd063a4ce544f0671a12a",
+  "metadata": {
+    "DOI": "10.1109/icse48619.2023.00022",
+    "title": [
+      "Data Quality for Software Vulnerability Datasets"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Roland",
+        "family": "Croft",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Computer Science, CREST, University of Adelaide,Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M. Ali",
+        "family": "Babar",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Computer Science, CREST, University of Adelaide,Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M. Mehdi",
+        "family": "Kholoosi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Computer Science, CREST, University of Adelaide,Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE)"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          5
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          5
+        ]
+      ]
+    },
+    "page": "121-133",
+    "URL": "https://doi.org/10.1109/icse48619.2023.00022",
+    "publisher": "IEEE",
+    "type": "proceedings-article"
+  }
+}

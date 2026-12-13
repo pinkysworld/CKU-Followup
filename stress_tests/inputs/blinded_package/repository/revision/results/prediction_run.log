@@ -1,0 +1,40 @@
+Frozen metric verification passed; fitting training-only ablations.
+Fitted lr_size
+Fitted lr_history
+Fitted lr_history_conventional
+Fitted lr_history_composite
+Fitted lr_history_all_components
+Fitted lr_compression_only
+Fitted lr_history_compression
+Fitted lr_history_entropy
+Fitted lr_history_conventional_compression
+Fitted lr_history_conventional_entropy
+Fitted lr_history_conventional_composite
+Fitted lr_history_logage_conventional
+Fitted lr_history_logage_all_components
+Fitted gbt_history_conventional
+Fitted gbt_history_composite
+Fitted gbt_history_all_components
+/workspace/scratch/1275f32e2b6d/work/revised_repository/revision/reanalyze_prediction.py:177: FutureWarning: factorize with argument that is not not a Series, Index, ExtensionArray, or np.ndarray is deprecated and will raise in a future version.
+  return pd.factorize(roots, sort=False)[0]
+Running paired repository bootstrap.
+/workspace/scratch/1275f32e2b6d/work/revised_repository/revision/reanalyze_prediction.py:177: FutureWarning: factorize with argument that is not not a Series, Index, ExtensionArray, or np.ndarray is deprecated and will raise in a future version.
+  return pd.factorize(roots, sort=False)[0]
+Running file/advisory component bootstrap.
+Enumerating all 128 repository score swaps.
+Computing all-files bands, continuous trends and sensitivity analyses.
+/workspace/scratch/1275f32e2b6d/work/revised_repository/revision/reanalyze_prediction.py:177: FutureWarning: factorize with argument that is not not a Series, Index, ExtensionArray, or np.ndarray is deprecated and will raise in a future version.
+  return pd.factorize(roots, sort=False)[0]
+/workspace/scratch/1275f32e2b6d/work/revised_repository/revision/reanalyze_prediction.py:177: FutureWarning: factorize with argument that is not not a Series, Index, ExtensionArray, or np.ndarray is deprecated and will raise in a future version.
+  return pd.factorize(roots, sort=False)[0]
+/workspace/scratch/1275f32e2b6d/work/revised_repository/revision/reanalyze_prediction.py:177: FutureWarning: factorize with argument that is not not a Series, Index, ExtensionArray, or np.ndarray is deprecated and will raise in a future version.
+  return pd.factorize(roots, sort=False)[0]
+/workspace/scratch/1275f32e2b6d/work/revised_repository/revision/reanalyze_prediction.py:177: FutureWarning: factorize with argument that is not not a Series, Index, ExtensionArray, or np.ndarray is deprecated and will raise in a future version.
+  return pd.factorize(roots, sort=False)[0]
+/workspace/scratch/1275f32e2b6d/work/revised_repository/revision/reanalyze_prediction.py:177: FutureWarning: factorize with argument that is not not a Series, Index, ExtensionArray, or np.ndarray is deprecated and will raise in a future version.
+  return pd.factorize(roots, sort=False)[0]
+/workspace/scratch/1275f32e2b6d/work/revised_repository/revision/reanalyze_prediction.py:177: FutureWarning: factorize with argument that is not not a Series, Index, ExtensionArray, or np.ndarray is deprecated and will raise in a future version.
+  return pd.factorize(roots, sort=False)[0]
+/workspace/scratch/1275f32e2b6d/work/revised_repository/revision/reanalyze_prediction.py:177: FutureWarning: factorize with argument that is not not a Series, Index, ExtensionArray, or np.ndarray is deprecated and will raise in a future version.
+  return pd.factorize(roots, sort=False)[0]
+Completed offline prediction reanalysis.

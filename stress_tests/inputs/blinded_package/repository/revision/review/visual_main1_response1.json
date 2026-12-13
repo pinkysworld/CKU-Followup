@@ -1,0 +1,224 @@
+{
+  "review_date": "2026-12-12",
+  "review_kind": "AI-assisted full-resolution visual inspection of rendered pages",
+  "scope": {
+    "main": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "response": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "overall_status": "PASS",
+  "findings": [
+    {
+      "id": "VIS-STAT-01",
+      "severity": "major",
+      "document": "main",
+      "page": 6,
+      "location": "Equation (3), left-hand symbol",
+      "issue": "Loss symbol renders as a red inverted-question-like glyph.",
+      "requested_change": "Use ordinary italic L or explicit LL and rerender.",
+      "status": "resolved_and_visually_rechecked",
+      "resolution": "Equation (3) now uses ordinary italic L; the corrected main page 6 was directly viewed at full resolution."
+    }
+  ],
+  "pages": [
+    {
+      "document": "main",
+      "page": 1,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "6a75686bfe5e0abfa3349635e05032fba729dbafdb93031e81eba6039457eafa",
+      "status": "pass",
+      "note": "Title, abstract and opening prose are legible with correct paragraph wrapping."
+    },
+    {
+      "document": "main",
+      "page": 2,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "a64ed5c78ba30278ad5077f3bc40a144fae5ca1187c06b0d55cc1eab8f68a707",
+      "status": "pass",
+      "note": "Background headings, body text and numeric references are legible."
+    },
+    {
+      "document": "main",
+      "page": 3,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "b299cf95a0945271f05130c00ebad5663b0e9b0399f1b664f8d4c5903fe5b686",
+      "status": "pass",
+      "note": "Methods/provenance prose is intact; whitespace before the next-page figure is deliberate."
+    },
+    {
+      "document": "main",
+      "page": 4,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "143fa11299de8b1d49ebcc519806e0231411269045ce942a3edf8fb8fa0f9b23",
+      "status": "pass",
+      "note": "Figure 1 text remains inside its boxes; arrows, counts, explanatory note and caption are intact. Body text fits."
+    },
+    {
+      "document": "main",
+      "page": 5,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "dd30d744a043c14cce8abc57855b859f7cb46991606aa0a7a6f78bc0bb3ce4ac",
+      "status": "pass",
+      "note": "Composite Equation (1), feature definitions and estimator text are intact."
+    },
+    {
+      "document": "main",
+      "page": 6,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "55fcf3677c0a6e3d53afe8941e447e695c162548f8fef7e923b8476e58366003",
+      "status": "pass",
+      "note": "Rerender visually rechecked: Equation (3) uses a legible italic L; both equations and body text fit without clipping."
+    },
+    {
+      "document": "main",
+      "page": 7,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "b41694cd4113bbf2b5f0839ff8e73394c0efed42f926cd8125671149f9b08a19",
+      "status": "pass",
+      "note": "Residual-scale definitions and matched-change Equations (4) and (5) are intact."
+    },
+    {
+      "document": "main",
+      "page": 8,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "c2060f5dbc63976c42f3c1e8e0f873ef6b087aaabed266cf0101730dc22c6e3e",
+      "status": "pass",
+      "note": "Methods, sample counts, Table 1 and its note are intact."
+    },
+    {
+      "document": "main",
+      "page": 9,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "ec4eb0f589556ed71fe4790615274cc61c1384b75981fc204edb88fbbb16dafb",
+      "status": "pass",
+      "note": "Table 2 panels and corrected oracle values are legible; its footnote continues normally on the following page."
+    },
+    {
+      "document": "response",
+      "page": 1,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "1f72fc35b9c83ec92b145b1d7f77cb940826426c0e09ea69465d2b12718de18e",
+      "status": "pass",
+      "note": "Full page viewed; comment identifiers, quotations, responses, section locators, evidence paths and status lines are legible without clipping or overlap."
+    },
+    {
+      "document": "response",
+      "page": 2,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "bc09fc85b297303ec0e9ace530d2da955a693f7ca02525c65aa61a4e23fa518b",
+      "status": "pass",
+      "note": "Full page viewed; comment identifiers, quotations, responses, section locators, evidence paths and status lines are legible without clipping or overlap."
+    },
+    {
+      "document": "response",
+      "page": 3,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "eaaa096a81f3a6afba87c067c678ea45e1c4332aaf12e9c8b234737a1f87ff08",
+      "status": "pass",
+      "note": "Full page viewed; comment identifiers, quotations, responses, section locators, evidence paths and status lines are legible without clipping or overlap."
+    },
+    {
+      "document": "response",
+      "page": 4,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "71a39bf4ccefb2fb4b00e477bea90c8f89192b7c1db4f5302f20af0666260def",
+      "status": "pass",
+      "note": "Full page viewed; comment identifiers, quotations, responses, section locators, evidence paths and status lines are legible without clipping or overlap."
+    },
+    {
+      "document": "response",
+      "page": 5,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "e18b8865972859a9c60e52e63c5a1eb2fc16d4171eac8259023617ce3730c1f8",
+      "status": "pass",
+      "note": "Full page viewed; comment identifiers, quotations, responses, section locators, evidence paths and status lines are legible without clipping or overlap."
+    },
+    {
+      "document": "response",
+      "page": 6,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "245607c634ab6fc423e5ecfea1ab473023c79d613c122c49a6f8e85630d21200",
+      "status": "pass",
+      "note": "Full page viewed; comment identifiers, quotations, responses, section locators, evidence paths and status lines are legible without clipping or overlap."
+    },
+    {
+      "document": "response",
+      "page": 7,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "89bea926125b69b41f201d6eb29f9c9a45699586cbf494edbe12274e3329ce3b",
+      "status": "pass",
+      "note": "Full page viewed; comment identifiers, quotations, responses, section locators, evidence paths and status lines are legible without clipping or overlap."
+    }
+  ],
+  "limitations": [
+    "Checks concern the assigned rendered pages; remaining main/response pages are assigned to other reviewers.",
+    "Visual review does not certify external journal acceptance or validate the collected event labels."
+  ],
+  "unresolved_findings": [],
+  "final_hash_note": "All final inspected page hashes are recorded. The renderer coordinator reported that only main page 6 changed during the equation fix."
+}

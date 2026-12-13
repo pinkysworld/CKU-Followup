@@ -1,0 +1,55 @@
+{
+  "url": "https://api.crossref.org/works/10.1109%2FTSE.1976.233837",
+  "retrieved_at_utc": "2026-12-12T11:48:24.349797+00:00",
+  "response_sha256": "fae6b80f1e0892d7651acb2b80496fb54547a5a390cdae169546ee3a8eac4366",
+  "metadata": {
+    "DOI": "10.1109/tse.1976.233837",
+    "title": [
+      "A Complexity Measure"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "T.J.",
+        "family": "McCabe",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Defense, National Security Agency"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Software Engineering"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1976,
+          12
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1976,
+          12
+        ]
+      ]
+    },
+    "volume": "SE-2",
+    "issue": "4",
+    "page": "308-320",
+    "URL": "https://doi.org/10.1109/tse.1976.233837",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "journal-article"
+  }
+}

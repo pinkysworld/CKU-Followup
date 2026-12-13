@@ -1,0 +1,351 @@
+{
+  "review_id": "visual_response2",
+  "checked_date": "2026-12-12",
+  "reviewer_role": "AI-assisted visual document inspection",
+  "document": "Response_to_Reviewers",
+  "scope": "All fourteen original full-resolution response images, pages 8 through 21 inclusive. Pages 1–7 are outside this assigned check.",
+  "overall_result": "Pass for legibility and completeness, with two nonblocking metadata-pagination observations",
+  "blocking_findings": [],
+  "nonblocking_observations": [
+    {
+      "pages": [
+        10,
+        11
+      ],
+      "item": "R2-2.1-03",
+      "observation": "Evidence and Status continue at the top of page 11 after Location on page 10. Nothing is missing or clipped.",
+      "optional_improvement": "Keep Location/Evidence/Status together if a final pagination pass is otherwise being made."
+    },
+    {
+      "pages": [
+        17,
+        18
+      ],
+      "item": "R2-4-03",
+      "observation": "The Status line alone continues at the top of page 18. It is legible and clearly follows the previous item.",
+      "optional_improvement": "Keep Status with Evidence if a final pagination pass is otherwise being made."
+    }
+  ],
+  "checks": [
+    "All assigned images were opened at their original 1414×2000 dimensions.",
+    "No text clipping, overlap, missing glyphs, cropped headings or isolated headings without following comment text was observed.",
+    "Long evidence paths wrap or fit within the page; Greek letters, inequality signs and scientific exponents remain readable.",
+    "Multi-page items retain coherent continuation and the final record R2-6-07 ends completely on page 21.",
+    "Assigned response pages contain prose response blocks rather than data tables; this check does not claim inspection of manuscript or workbook tables.",
+    "The incomplete citation-number examples in the supplied R2-4-04/R2-4-05 comments are preserved source text, not lost characters caused by rendering."
+  ],
+  "pages": [
+    {
+      "page": 8,
+      "image": "qa/render_response/page-8.png",
+      "sha256": "31afe0b1c5888aef28d5984ddc7b70114aa20296e393e4d9c52ffa059dc20093",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R1-8-02",
+        "R1-9-01",
+        "R1-10-01"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 9,
+      "image": "qa/render_response/page-9.png",
+      "sha256": "c0276dcb223b204079f0fb26024163cdbce94de5c12ac87c0a5cb6763bc22b47",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R1-10-02",
+        "R1-M-01",
+        "R1-M-02",
+        "R1-M-03"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 10,
+      "image": "qa/render_response/page-10.png",
+      "sha256": "c77503490c9b0e98c4e93f969677da9c633e6a06a774920179b74c3e0031929b",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R1-M-04",
+        "Reviewer 2 heading",
+        "R2-2.1-01",
+        "R2-2.1-02",
+        "R2-2.1-03 start"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 11,
+      "image": "qa/render_response/page-11.png",
+      "sha256": "732f931e5805a622f17a5689594e78ac66f2fcba60291c70af976d055935f633",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-2.1-03 metadata continuation",
+        "R2-2.1-04",
+        "R2-2.2-01",
+        "R2-2.3-01",
+        "R2-2.3-02 start"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 12,
+      "image": "qa/render_response/page-12.png",
+      "sha256": "ccc3f38ef69f9d5f2f2da21d8d5e39de1e5fa085569a9736e66ac4d4168ac714",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-2.3-02 continuation",
+        "R2-2.3-03",
+        "R2-2.4-01",
+        "R2-2.5-01"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 13,
+      "image": "qa/render_response/page-13.png",
+      "sha256": "7bc1733f0cbbd36d57d64daabb2448b5ef5038f69d5d9a1996014a7969148be1",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-2.5-02",
+        "R2-2.6-01",
+        "R2-2.7-01",
+        "R2-2.8-01 comment start"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 14,
+      "image": "qa/render_response/page-14.png",
+      "sha256": "e487c5f71dc62dfbe56bb010d14cea010583866d87ee755cd6b980b8dceb275e",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-2.8-01 continuation",
+        "R2-2.9-01",
+        "R2-2.9-02",
+        "R2-2.10-01 start"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 15,
+      "image": "qa/render_response/page-15.png",
+      "sha256": "6538395aba3592cff8b4384e73abcb3299bde34cc6720f87c4b109fa376835ed",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-2.10-01 continuation",
+        "R2-3-01",
+        "R2-3-02",
+        "R2-3-03"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 16,
+      "image": "qa/render_response/page-16.png",
+      "sha256": "0b6c120b5708dd710048031eaf51f4e633580d538323e983374ddce2dff18abb",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-3-04",
+        "R2-3-05",
+        "R2-3-06",
+        "R2-3-07"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 17,
+      "image": "qa/render_response/page-17.png",
+      "sha256": "623f14ce22089c0217e0c067a0b3a71e4f643f6f23c3b79132790af717c0dc4a",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-3-08",
+        "R2-4-01",
+        "R2-4-02",
+        "R2-4-03 except status"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 18,
+      "image": "qa/render_response/page-18.png",
+      "sha256": "5a709333ec3cd4be1bd14ced1302043d776657a6472831199294627a91d3c097",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-4-03 status continuation",
+        "R2-4-04",
+        "R2-4-05",
+        "R2-4-06",
+        "R2-5-01",
+        "R2-5-02 comment"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 19,
+      "image": "qa/render_response/page-19.png",
+      "sha256": "99175b00f376acf008037d3f1af67fb9e7443a8f81c7e85bcc12a2338cb95618",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-5-02 response",
+        "R2-5-03",
+        "R2-5-04",
+        "R2-6-01",
+        "R2-6-02 comment"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 20,
+      "image": "qa/render_response/page-20.png",
+      "sha256": "dc1b96b74c329b34f54dd82a4ebbed32201d6f7c7ebcdb0bb845c68789d5305b",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-6-02 response",
+        "R2-6-03",
+        "R2-6-04",
+        "R2-6-05",
+        "R2-6-06 comment"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    },
+    {
+      "page": 21,
+      "image": "qa/render_response/page-21.png",
+      "sha256": "303571f06f839d47c054724e232ffc2ae7029f8e705735e1204ffd1231bbd22f",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "inspection": "Viewed original full-resolution image directly, not a contact sheet",
+      "sections_visible": [
+        "R2-6-06 response",
+        "R2-6-07 complete"
+      ],
+      "clipped_text": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "isolated_heading_without_comment_text": false,
+      "continuation_flow": "Readable; continued paragraphs and item metadata are present on adjacent inspected pages",
+      "result": "Pass"
+    }
+  ],
+  "limitations": "This visual check concerns the specified rendered images and their hashes. It is not independent human peer review and does not replace the separately recorded scientific or data checks."
+}

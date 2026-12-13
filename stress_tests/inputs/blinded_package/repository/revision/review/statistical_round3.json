@@ -1,0 +1,99 @@
+{
+  "round": 3,
+  "review_date": "2026-12-12",
+  "reviewer_role": "AI-assisted statistical and measurement consistency review",
+  "overall_status": "PASS",
+  "scope": [
+    "Main manuscript scientific text",
+    "Supplement S2 and S3 formulas and methods, with cross-checks of S1/S5 table counts",
+    "All six main and six supplementary table numeric displays",
+    "Figure source definitions and captions",
+    "Prediction and compressor reproducibility commands and dependencies"
+  ],
+  "source_sha256": {
+    "manuscript_template.md": "8dfe4b03fd9076789005921d5836e07af2307169cd5bb47ed1d8f80da516916c",
+    "supplement_template.md": "dac87c121b2dde35293439aa0b0b1909e83ebea98544fe0fd9b0c77d69efed03",
+    "tables.json": "c513ba1b5de9256844b2c667a25f8e3b7e4f55849546fdb01e6eddb54f013bdc",
+    "supplement_tables.json": "741a7c9e07026cbd5cd6969f77843bc0804aa002244827c154cf6862fbf46b01",
+    "figures.json": "f0e09db35f830494bd0e25f003e28a9501bfbc2c64c2ff2c5ff6c0bb7879e699"
+  },
+  "numeric_checks": {
+    "independent_check_values": 544,
+    "independent_failures": [],
+    "current_full_table_check_values": 584,
+    "current_full_table_check_errors": [],
+    "current_checks_by_table": {
+      "TABLE_1": 14,
+      "TABLE_2": 112,
+      "TABLE_3": 56,
+      "TABLE_4": 96,
+      "TABLE_5": 36,
+      "TABLE_6": 36,
+      "SUPP_TABLE_1": 80,
+      "SUPP_TABLE_2": 26,
+      "SUPP_TABLE_3": 12,
+      "SUPP_TABLE_4": 48,
+      "SUPP_TABLE_5": 56,
+      "SUPP_TABLE_6": 12
+    },
+    "note": "The 544-value check preceded supplementary footnote edits. The complete 584-value checker was rerun on the current tables and passed. These checks verify transcription and rounding, not validity of the underlying label collection."
+  },
+  "resolved_findings": [
+    {
+      "id": "STAT3-01",
+      "severity": "major",
+      "issue": "The retrospective oracle bootstrap initially retained the full-sample prevalence, producing an ECE interval inconsistent with a resample-fitted oracle.",
+      "resolution": "Oracle prevalence is re-estimated in each repository resample. Its ECE and oracle-relative Brier skill are exactly zero. Brier and log-loss intervals and saved oracle bootstrap draws were corrected; all real-model estimates and comparisons are unchanged. Table 2 and Supplement S3 now describe the convention.",
+      "status": "resolved"
+    },
+    {
+      "id": "STAT3-02",
+      "severity": "minor",
+      "issue": "The score-swap description could imply label permutation.",
+      "resolution": "Supplement S3 explicitly describes exchanging the two complete model-score vectors conditional on fixed labels, with independent repository blocks and the stronger exchangeability null.",
+      "status": "resolved"
+    },
+    {
+      "id": "STAT3-03",
+      "severity": "minor",
+      "issue": "Figure S2 initially lacked a count key for density shading.",
+      "resolution": "The source figure now includes a shared logarithmic count normalization and colorbar. The caption describes logarithmic counts.",
+      "status": "resolved"
+    },
+    {
+      "id": "STAT3-04",
+      "severity": "minor",
+      "issue": "Earlier round-2 text contained a 0.7114 rounding error and ambiguities about recorded event dates, residual standardization and optimizer convergence.",
+      "resolution": "The current text reports 0.7115, documents fixing-commit timestamp fallback, separates holdout SD residual scaling from training SD prediction coefficients, and reports stopping iterations/warning status without claiming proof of convergence.",
+      "status": "resolved"
+    }
+  ],
+  "pass_scopes": [
+    "Training and holdout row, positive, distinct-file, snapshot, advisory and linked-component counts agree with the archived inputs and outputs.",
+    "Frozen-versus-new estimators are distinguished; sixteen new specifications, feature bundles, imputation, scaling, suffix encoding, LR settings and GBT early-stopping details match source.",
+    "AP, ROC AUC, recall numerators, Brier benchmarks, log loss, ECE tie conventions, paired intervals, exact score swaps and disclosed Holm families match implementation.",
+    "All eight displayed size/dependence sensitivity rows match source; restriction/refit and unchanged-frozen-score analyses are distinguished.",
+    "All-observation bands, positive-only tail units, the middle band, baseline comparison, coefficient sign and continuous residual interpretation are correctly stated.",
+    "S2 token, LOC, decision-density and lexical proxy formulas match the released heuristics; the compression ratio is not falsely bounded by one.",
+    "All 9,263 source rows, 8,443 distinct blobs, 16 commits, 579 notices, numerical reconstruction error and all three file-level compressor correlations match the measurement outputs.",
+    "The manuscript does not claim preregistration, independent human ratings, fresh holdout confirmation, a causal opacity intervention, or identification of Knightian uncertainty.",
+    "The intervention cross-review corrections on all-pair positive-loss contributions, four-cluster inference, horizon mismatch and incomplete five-year follow-up are retained."
+  ],
+  "outstanding_scientific_findings": [],
+  "limitations": [
+    "This is an AI-assisted internal review, not independent human peer review.",
+    "The prediction analyst is reviewing the prediction analysis; separate agent arithmetic and table checks provide an additional cross-check but do not validate labels.",
+    "No retrospective calculation repairs the small number of repositories, incomplete event ascertainment, lack of independent mapping ratings, prior holdout inspection or missing intervention pretrends.",
+    "Rendered-page review is recorded separately in visual_main1_response1.json."
+  ],
+  "reproduction_note": "revision/docs/prediction_and_measurement_reproduction.md",
+  "evidence": [
+    "revision/review/statistical_round3_table_check.json",
+    "revision/review/manuscript_table_crosscheck.json",
+    "revision/review/prediction_independent_arithmetic.json",
+    "revision/review/supporting_independent_arithmetic.json",
+    "revision/results/prediction_summary.json",
+    "revision/results/measurement_summary.json"
+  ],
+  "rendering_note": "The Equation (3) loss-symbol glyph was corrected and the rerendered page was visually rechecked; see visual_main1_response1.json."
+}

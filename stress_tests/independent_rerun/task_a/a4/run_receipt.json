@@ -1,0 +1,36 @@
+{
+  "task": "a4",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "command": [
+    "code/task_a.py",
+    "--task",
+    "all",
+    "--bootstrap",
+    "2000",
+    "--placebo-replicates",
+    "499",
+    "--noise-replicates",
+    "100",
+    "--seed",
+    "20261212"
+  ],
+  "seed": 20261212,
+  "bootstrap": 2000,
+  "placebo_replicates": 499,
+  "noise_replicates": 100,
+  "python": "3.11.15",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "source_manifest_sha256": "608bcdf9943b971efa39bb4c9bc6817c5d29c7d85eea3925c5f3878e68e73d74",
+  "script_sha256": "f333e424357a23a61bf5fba210ba4b60350c3639cddfc0d0627476e2ffdf2cc3",
+  "elapsed_seconds": 286.74711670796387,
+  "output_sha256": {
+    "clean_calibration_bands.csv": "c2c753f16c0658f5f5503c0b624349aa83feed5c79d4b6710b4d852139f5e4fd",
+    "clean_metrics.csv": "3910a26e91741348f308a941cf27a3dc6ee3b63ffde6d6760a01d53ac71e0ee8",
+    "cochanged_candidates_REQUIRED_SCHEMA.csv": "59b3a90493edf47fe8f768f2a10d03b610b5e4bdea842434901b6dd1ab96329c",
+    "noise_replicates.csv": "be3704d5b27d1d25aec8fa8ea8149631582f2ddf968ecc997fcac58a9e5a188e",
+    "noise_summary.csv": "0cd62bbbb2874cd1432c7d390e39d75a4766ea7a4d076bec2b6e4084d39aab8d",
+    "status.json": "ed88b20a9375c767dfa4f0a2f81052e509008885b8ad98dbb26a2e5ddb7c3774"
+  }
+}

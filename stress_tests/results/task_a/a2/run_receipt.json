@@ -1,0 +1,28 @@
+{
+  "task": "a2",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "command": [
+    "outputs/cku_followup/CKU_Followup/code/task_a.py",
+    "--task",
+    "all"
+  ],
+  "seed": 20261212,
+  "bootstrap": 2000,
+  "placebo_replicates": 499,
+  "noise_replicates": 100,
+  "python": "3.11.18",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "source_manifest_sha256": "608bcdf9943b971efa39bb4c9bc6817c5d29c7d85eea3925c5f3878e68e73d74",
+  "script_sha256": "f333e424357a23a61bf5fba210ba4b60350c3639cddfc0d0627476e2ffdf2cc3",
+  "elapsed_seconds": 8.458259820999956,
+  "output_sha256": {
+    "bootstrap_draws.npz": "54e5175bcec6b7dae965b5cac86a69701b3a7c5b46f7ad05bfb11cb150233a5f",
+    "language_support.csv": "c7770bcc8ae7a585c77703e4d44699254a8a0a6e41d443ea538d3a63301969aa",
+    "metrics.csv": "9d8eb15340f38095feb72830a4e26eb53ad7c08cdd7770b76ef3bdd5e887f07d",
+    "model_details.json": "31ec3c7032881d2f8014125a1faa8a60ac9adaadc33c629af034053a216dd31a",
+    "paired_repository_intervals.csv": "c438ad4c024947299be58040c81b13a49005750433ce0f70459224f4407411da",
+    "status.json": "a0a609cc3352079af278b895695c3d4658f7d7d40ea83a23bdf744689afc9ba9"
+  }
+}

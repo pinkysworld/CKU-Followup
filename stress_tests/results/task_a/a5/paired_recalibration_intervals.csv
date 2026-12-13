@@ -1,0 +1,17 @@
+comparator,baseline,metric,estimate,ci_low,ci_high,n_draws,n_valid,repository_blocks,inference_scope
+conventional_platt,conventional_raw,roc_auc,0.0,0.0,0.0,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+conventional_platt,conventional_raw,average_precision,0.0,0.0,0.0,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+conventional_platt,conventional_raw,brier_score,-0.00019899315517940552,-0.00031370881222734457,-5.988043144238252e-05,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+conventional_platt,conventional_raw,log_loss,0.0004361407010015292,-0.0003188784208177087,0.0013385833316874683,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+conventional_isotonic,conventional_raw,roc_auc,-0.013715402149137024,-0.02133213094964359,-0.006612484299715718,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+conventional_isotonic,conventional_raw,average_precision,-0.0030839097420680313,-0.014564946217627505,-0.0009879068704749458,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+conventional_isotonic,conventional_raw,brier_score,-0.00017751503984038668,-0.00026362874388586753,-6.788163142670715e-05,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+conventional_isotonic,conventional_raw,log_loss,-0.00022873689548560255,-0.0004652543190666861,0.00021632791043663772,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+composite_platt,composite_raw,roc_auc,0.0,0.0,0.0,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+composite_platt,composite_raw,average_precision,0.0,0.0,0.0,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+composite_platt,composite_raw,brier_score,-0.00014355515380097376,-0.00020548332469358388,-2.0702451787271703e-05,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+composite_platt,composite_raw,log_loss,0.0007397251352059542,0.0002448495874042602,0.0016106236548573743,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+composite_isotonic,composite_raw,roc_auc,-0.022841636817540367,-0.03011564794217479,0.004020055106373377,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+composite_isotonic,composite_raw,average_precision,-0.003364359556060282,-0.012137714034330279,-0.0005314903640032606,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+composite_isotonic,composite_raw,brier_score,-0.0001346162131595453,-0.0001899369708700926,-0.00010279809866995048,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+composite_isotonic,composite_raw,log_loss,-0.0003031013852393613,-0.001345502834146202,-2.6124703207335873e-05,2000,2000,7,fixed fitted models and supplied labels; selected repositories

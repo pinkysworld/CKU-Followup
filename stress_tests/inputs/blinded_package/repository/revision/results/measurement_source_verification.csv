@@ -1,0 +1,8 @@
+repo,n_rows,snapshots,unique_blobs,missing_source_files,normalized_size_mismatches,gzip_mismatches_gt_1e_12,maximum_absolute_gzip_difference,mean_component_mismatches_gt_1e_12,maximum_absolute_mean_difference
+django-django,3399,5,2943,0,0,0,8.326672684688674e-17,0,4.440892098500626e-16
+fastapi-fastapi,969,2,749,0,0,0,2.220446049250313e-16,0,4.440892098500626e-16
+go-gitea-gitea,3280,2,3278,0,0,0,1.1102230246251565e-16,0,4.440892098500626e-16
+prometheus-prometheus,452,2,436,0,0,0,8.326672684688674e-17,0,3.3306690738754696e-16
+psf-requests,38,2,38,0,0,0,5.551115123125783e-17,0,3.3306690738754696e-16
+scrapy-scrapy,154,1,154,0,0,0,8.326672684688674e-17,0,2.7755575615628914e-16
+traefik-traefik,971,2,845,0,0,0,9.71445146547012e-17,0,3.3306690738754696e-16

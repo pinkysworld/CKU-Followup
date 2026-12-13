@@ -1,0 +1,112 @@
+{
+  "url": "https://api.crossref.org/works/10.1145%2F2746194.2746198",
+  "retrieved_at_utc": "2026-12-12T11:48:14.160620+00:00",
+  "response_sha256": "2bba316abd53dc4e8ab40bfcf6df5fa8c144a9f56fe7f25aa3345bc8cfeecbed",
+  "metadata": {
+    "DOI": "10.1145/2746194.2746198",
+    "title": [
+      "Challenges with applying vulnerability prediction models"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Patrick",
+        "family": "Morrison",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "North Carolina State University, Raleigh, NC"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kim",
+        "family": "Herzig",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft Research, Cambridge, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brendan",
+        "family": "Murphy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft Research, Cambridge, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Laurie",
+        "family": "Williams",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "North Carolina State University, Raleigh, NC"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Proceedings of the 2015 Symposium and Bootcamp on the Science of Security"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          21
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          21
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          21
+        ]
+      ]
+    },
+    "page": "1-9",
+    "URL": "https://doi.org/10.1145/2746194.2746198",
+    "publisher": "ACM",
+    "type": "proceedings-article"
+  }
+}

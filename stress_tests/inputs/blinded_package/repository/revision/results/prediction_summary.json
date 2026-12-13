@@ -1,0 +1,181 @@
+{
+  "training": {
+    "n_rows": 10538,
+    "n_positives": 189,
+    "prevalence": 0.017935092047826912,
+    "n_unique_files": 5621,
+    "n_unique_positive_files": 154,
+    "n_snapshots": 22,
+    "n_repositories": 9,
+    "n_unique_advisory_ids": 151,
+    "zero_halstead_fraction": 0.8611691022964509,
+    "compression_mean_min": 0.016278996329378487,
+    "compression_mean_max": 1.1652421652421652,
+    "n_compression_mean_above_one": 13,
+    "adjacent_snapshot_gaps_days": [
+      792.4658680555556,
+      775.5390277777777,
+      770.3336342592593,
+      1204.0511111111111,
+      742.1232407407407,
+      752.3134837962963,
+      741.0509375,
+      758.8427083333333,
+      855.2158796296296,
+      775.0210763888889,
+      849.0415740740741,
+      854.4045833333333,
+      508.4031712962963
+    ],
+    "adjacent_gaps_below_730_days": 1,
+    "positive_advisory_row_occurrences": 269
+  },
+  "holdout": {
+    "n_rows": 9263,
+    "n_positives": 50,
+    "prevalence": 0.005397819281010472,
+    "n_unique_files": 4939,
+    "n_unique_positive_files": 43,
+    "n_snapshots": 16,
+    "n_repositories": 7,
+    "n_unique_advisory_ids": 32,
+    "zero_halstead_fraction": 0.9400842059807838,
+    "compression_mean_min": 0.04374416122386784,
+    "compression_mean_max": 1.1711711711711714,
+    "n_compression_mean_above_one": 32,
+    "adjacent_snapshot_gaps_days": [
+      367.08246527777777,
+      520.8269791666667,
+      1579.5295601851851,
+      546.4171643518519,
+      409.6068402777778,
+      692.0014004629629,
+      593.0379861111111,
+      548.0584143518519,
+      603.0063657407408
+    ],
+    "adjacent_gaps_below_730_days": 8,
+    "positive_advisory_row_occurrences": 53
+  },
+  "dependence": {
+    "file_advisory_components": 4920,
+    "positive_components": 24,
+    "largest_component_rows": 38,
+    "n_repeated_file_rows": 4324,
+    "nonoverlapping_selected_snapshots": [
+      "django-django:1.8.1",
+      "django-django:1.11.6",
+      "django-django:4.0.2",
+      "fastapi-fastapi:0.75.1",
+      "go-gitea-gitea:v1.15.0-rc1",
+      "prometheus-prometheus:v2.6.0-rc.0",
+      "psf-requests:v2.26.0",
+      "scrapy-scrapy:2.4.0",
+      "traefik-traefik:v2.4.9"
+    ]
+  },
+  "bands": {
+    "training_quartile_cutpoints": [
+      0.3119972973263446,
+      0.34097957853691135,
+      0.38425415640296834
+    ],
+    "legacy_holdout_decile_cutpoints": [
+      0.2980198503832879,
+      0.32155461334942026,
+      0.33714354741167224,
+      0.35162712118426576,
+      0.3689007230197924,
+      0.3880570478955945,
+      0.4111914331339265,
+      0.44599578207326707,
+      0.4962731559248594
+    ],
+    "cutpoint_status": "Both band definitions are post hoc relative to original holdout; quartile values derived only from training scores."
+  },
+  "parameters": {
+    "seed": 20261212,
+    "bootstrap_replicates": 2000,
+    "band_bootstrap_replicates": 1000,
+    "primary_contrast": "frozen history+composite minus frozen history+conventional",
+    "inference": "percentile cluster bootstrap conditional on fitted models; paired repository score-swap enumeration",
+    "significance_claim": "Exploratory; no preregistration or new untouched holdout",
+    "multiplicity": "Holm across eight original-comparison endpoints; separately across 18 ablation discrimination endpoints; separately four continuous residual trends"
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "input_sha256": {
+    "train_file_level_dataset.csv": "fedc537802ea87e55ea02729a64e39b9d9d1233bec9e0d0d196a47894cb8a2d8",
+    "holdout_file_level_dataset.csv": "dba57ce23f42604411a28e332b3a264b9f8b42bb10ae3d8a67d32e7dc14bf902",
+    "heldout_predictions.csv": "b6dec18018fe5105cd6207a89e6b4ad55490b98b1e7f9eb9c29c553b2352129c"
+  },
+  "primary_point_contrast": {
+    "roc_auc": 0.007578421795289225,
+    "average_precision": 0.0027663034335710553,
+    "brier_score": -4.9798147760208786e-05,
+    "log_loss": 0.0002513609598224151,
+    "ece10": 0.0005254716854289805,
+    "recall_at_10": 0.02,
+    "recall_at_100": 0.04,
+    "recall_at_500": 0.03999999999999998,
+    "brier_skill_oracle": 0.00927567326203449,
+    "brier_skill_training": 0.009011826821665903,
+    "mean_score": 0.0006568713509007042,
+    "score_prevalence_ratio": 0.1216919864678645,
+    "positives_at_10": 1.0,
+    "positives_at_100": 2.0,
+    "positives_at_500": 2.0
+  },
+  "legacy_refit_agreement": [
+    {
+      "model": "frozen_size",
+      "max_absolute_score_difference": 7.19979631469414e-14,
+      "mean_absolute_score_difference": 1.39029824868963e-15,
+      "interpretation": "Current dependency versions; archived scores remain primary"
+    },
+    {
+      "model": "frozen_history",
+      "max_absolute_score_difference": 1.4576395646059837e-12,
+      "mean_absolute_score_difference": 4.5426800510275324e-14,
+      "interpretation": "Current dependency versions; archived scores remain primary"
+    },
+    {
+      "model": "frozen_history_conventional",
+      "max_absolute_score_difference": 1.8031409698693324e-11,
+      "mean_absolute_score_difference": 1.7549130451678925e-13,
+      "interpretation": "Current dependency versions; archived scores remain primary"
+    },
+    {
+      "model": "frozen_history_composite",
+      "max_absolute_score_difference": 8.65004179395612e-11,
+      "mean_absolute_score_difference": 6.805636069775624e-13,
+      "interpretation": "Current dependency versions; archived scores remain primary"
+    },
+    {
+      "model": "frozen_gbt_history_conventional",
+      "max_absolute_score_difference": 9.974659986866641e-17,
+      "mean_absolute_score_difference": 5.091279032555028e-17,
+      "interpretation": "Current dependency versions; archived scores remain primary"
+    }
+  ],
+  "notes": [
+    "The unit is a file-snapshot row; all positive counts in pooled retrieval use rows. Unique file counts are reported separately.",
+    "Archived event_observation_id contains snapshot and file and is NOT an independent event cluster. Connected components explicitly join shared file OR advisory.",
+    "All bootstrap models are fixed: intervals omit training-set variability and source-label ascertainment uncertainty.",
+    "Seven repositories cannot support precise distribution-free external-population inference. Connected-component results address known row dependence but cannot remove within-repository unmeasured dependence.",
+    "The retrospective holdout-prevalence constant uses test labels and is a diagnostic oracle, not a feasible prospective competitor.",
+    "The size-only model includes log LOC, log bytes, directory depth and suffix; history-only also includes size and suffix.",
+    "New ablation coefficients use L2 logistic regression and are descriptive penalized coefficients, not unbiased causal or significance estimates.",
+    "The original-settings fitted composite coefficient is positive (+0.159710 per training SD; raw +2.507668), while composite and predicted probability remain distinct quantities. Low marginal high-opacity scores reflect the joint predictor distribution rather than a negative composite coefficient.",
+    "Prediction ablations recover compression means algebraically from the stored composite. A separate measurement reconstruction now verifies all three compressors from exact holdout source blobs; see measurement_summary.json. Original prediction inputs remain unchanged.",
+    "Continuous all-files residual trends control size, log age, conventional proxies and repository; small-cluster t intervals use six df and remain exploratory.",
+    "Quartile cutpoints use training scores, while the choice of bands and all revision analysis choices were made after the original holdout results were known.",
+    "Global recall@k ranks all file-snapshot rows jointly; it differs from e24 within-snapshot top-10-percent/top-25-percent miss rates.",
+    "The oracle constant is re-estimated at each bootstrap replicate prevalence; its ECE and oracle-relative Brier skill are zero by construction. Actual model predictions and the training-prevalence constant remain fixed."
+  ]
+}

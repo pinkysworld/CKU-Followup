@@ -1,0 +1,13 @@
+{
+  "status": "PARTIAL: pooled spline sensitivity RUN; requested target-language interaction control NOT ESTIMABLE",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "unseen_holdout_languages": [
+    "Go",
+    "Python"
+  ],
+  "notes": [
+    "All knots, imputation and scaling are fitted on training data only.",
+    "Unknown target languages receive the common spline prediction. This is a fallback assumption, not an estimated language interaction.",
+    "No current training data identify Python/Go interactions. New labelled training repositories are needed; moving test labels into fitting would violate the heldout design."
+  ]
+}

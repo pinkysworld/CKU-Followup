@@ -1,0 +1,138 @@
+{
+  "url": "https://api.crossref.org/works/10.1145%2F3607199.3607242",
+  "retrieved_at_utc": "2026-12-12T11:48:32.344208+00:00",
+  "response_sha256": "b40019d0f2e65e8c2793e1d7061934760c149dfc0b1812dd540eba633fe81fa9",
+  "metadata": {
+    "DOI": "10.1145/3607199.3607242",
+    "title": [
+      "DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Detection"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-2019-5955",
+        "authenticated-orcid": false,
+        "given": "Yizheng",
+        "family": "Chen",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Maryland, United States of America"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0006-5467-2592",
+        "authenticated-orcid": false,
+        "given": "Zhoujie",
+        "family": "Ding",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California, Berkeley, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0000-4207-2369",
+        "authenticated-orcid": false,
+        "given": "Lamya",
+        "family": "Alowain",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "King Abdulaziz City for Science and Technology, Saudi Arabia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8379-902X",
+        "authenticated-orcid": false,
+        "given": "Xinyun",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Google Deepmind, United States of America"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9944-9232",
+        "authenticated-orcid": false,
+        "given": "David",
+        "family": "Wagner",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California, Berkeley, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Proceedings of the 26th International Symposium on Research in Attacks, Intrusions and Defenses"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          16
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          16
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          16
+        ]
+      ]
+    },
+    "page": "654-668",
+    "URL": "https://doi.org/10.1145/3607199.3607242",
+    "publisher": "ACM",
+    "type": "proceedings-article"
+  }
+}

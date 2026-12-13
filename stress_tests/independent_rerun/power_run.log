@@ -1,0 +1,161 @@
+ranking scenario 1: G=7 P=50 gain=0.0 sd=0.0
+ranking scenario 2: G=7 P=50 gain=0.02 sd=0.0
+ranking scenario 3: G=7 P=50 gain=0.05 sd=0.0
+calibration: G=7 P=50 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=7 P=50 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=7 P=50 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 4: G=7 P=50 gain=0.0 sd=0.4
+ranking scenario 5: G=7 P=50 gain=0.02 sd=0.4
+ranking scenario 6: G=7 P=50 gain=0.05 sd=0.4
+calibration: G=7 P=50 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=7 P=50 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=7 P=50 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 7: G=7 P=100 gain=0.0 sd=0.0
+ranking scenario 8: G=7 P=100 gain=0.02 sd=0.0
+ranking scenario 9: G=7 P=100 gain=0.05 sd=0.0
+calibration: G=7 P=100 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=7 P=100 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=7 P=100 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 10: G=7 P=100 gain=0.0 sd=0.4
+ranking scenario 11: G=7 P=100 gain=0.02 sd=0.4
+ranking scenario 12: G=7 P=100 gain=0.05 sd=0.4
+calibration: G=7 P=100 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=7 P=100 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=7 P=100 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 13: G=7 P=200 gain=0.0 sd=0.0
+ranking scenario 14: G=7 P=200 gain=0.02 sd=0.0
+ranking scenario 15: G=7 P=200 gain=0.05 sd=0.0
+calibration: G=7 P=200 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=7 P=200 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=7 P=200 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 16: G=7 P=200 gain=0.0 sd=0.4
+ranking scenario 17: G=7 P=200 gain=0.02 sd=0.4
+ranking scenario 18: G=7 P=200 gain=0.05 sd=0.4
+calibration: G=7 P=200 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=7 P=200 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=7 P=200 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 19: G=10 P=50 gain=0.0 sd=0.0
+ranking scenario 20: G=10 P=50 gain=0.02 sd=0.0
+ranking scenario 21: G=10 P=50 gain=0.05 sd=0.0
+calibration: G=10 P=50 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=10 P=50 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=10 P=50 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 22: G=10 P=50 gain=0.0 sd=0.4
+ranking scenario 23: G=10 P=50 gain=0.02 sd=0.4
+ranking scenario 24: G=10 P=50 gain=0.05 sd=0.4
+calibration: G=10 P=50 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=10 P=50 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=10 P=50 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 25: G=10 P=100 gain=0.0 sd=0.0
+ranking scenario 26: G=10 P=100 gain=0.02 sd=0.0
+ranking scenario 27: G=10 P=100 gain=0.05 sd=0.0
+calibration: G=10 P=100 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=10 P=100 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=10 P=100 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 28: G=10 P=100 gain=0.0 sd=0.4
+ranking scenario 29: G=10 P=100 gain=0.02 sd=0.4
+ranking scenario 30: G=10 P=100 gain=0.05 sd=0.4
+calibration: G=10 P=100 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=10 P=100 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=10 P=100 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 31: G=10 P=200 gain=0.0 sd=0.0
+ranking scenario 32: G=10 P=200 gain=0.02 sd=0.0
+ranking scenario 33: G=10 P=200 gain=0.05 sd=0.0
+calibration: G=10 P=200 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=10 P=200 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=10 P=200 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 34: G=10 P=200 gain=0.0 sd=0.4
+ranking scenario 35: G=10 P=200 gain=0.02 sd=0.4
+ranking scenario 36: G=10 P=200 gain=0.05 sd=0.4
+calibration: G=10 P=200 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=10 P=200 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=10 P=200 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 37: G=15 P=50 gain=0.0 sd=0.0
+ranking scenario 38: G=15 P=50 gain=0.02 sd=0.0
+ranking scenario 39: G=15 P=50 gain=0.05 sd=0.0
+calibration: G=15 P=50 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=15 P=50 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=15 P=50 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 40: G=15 P=50 gain=0.0 sd=0.4
+ranking scenario 41: G=15 P=50 gain=0.02 sd=0.4
+ranking scenario 42: G=15 P=50 gain=0.05 sd=0.4
+calibration: G=15 P=50 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=15 P=50 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=15 P=50 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 43: G=15 P=100 gain=0.0 sd=0.0
+ranking scenario 44: G=15 P=100 gain=0.02 sd=0.0
+ranking scenario 45: G=15 P=100 gain=0.05 sd=0.0
+calibration: G=15 P=100 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=15 P=100 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=15 P=100 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 46: G=15 P=100 gain=0.0 sd=0.4
+ranking scenario 47: G=15 P=100 gain=0.02 sd=0.4
+ranking scenario 48: G=15 P=100 gain=0.05 sd=0.4
+calibration: G=15 P=100 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=15 P=100 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=15 P=100 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 49: G=15 P=200 gain=0.0 sd=0.0
+ranking scenario 50: G=15 P=200 gain=0.02 sd=0.0
+ranking scenario 51: G=15 P=200 gain=0.05 sd=0.0
+calibration: G=15 P=200 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=15 P=200 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=15 P=200 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 52: G=15 P=200 gain=0.0 sd=0.4
+ranking scenario 53: G=15 P=200 gain=0.02 sd=0.4
+ranking scenario 54: G=15 P=200 gain=0.05 sd=0.4
+calibration: G=15 P=200 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=15 P=200 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=15 P=200 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 55: G=20 P=50 gain=0.0 sd=0.0
+ranking scenario 56: G=20 P=50 gain=0.02 sd=0.0
+ranking scenario 57: G=20 P=50 gain=0.05 sd=0.0
+calibration: G=20 P=50 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=20 P=50 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=20 P=50 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 58: G=20 P=50 gain=0.0 sd=0.4
+ranking scenario 59: G=20 P=50 gain=0.02 sd=0.4
+ranking scenario 60: G=20 P=50 gain=0.05 sd=0.4
+calibration: G=20 P=50 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=20 P=50 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=20 P=50 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 61: G=20 P=100 gain=0.0 sd=0.0
+ranking scenario 62: G=20 P=100 gain=0.02 sd=0.0
+ranking scenario 63: G=20 P=100 gain=0.05 sd=0.0
+calibration: G=20 P=100 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=20 P=100 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=20 P=100 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 64: G=20 P=100 gain=0.0 sd=0.4
+ranking scenario 65: G=20 P=100 gain=0.02 sd=0.4
+ranking scenario 66: G=20 P=100 gain=0.05 sd=0.4
+calibration: G=20 P=100 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=20 P=100 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=20 P=100 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+ranking scenario 67: G=20 P=200 gain=0.0 sd=0.0
+ranking scenario 68: G=20 P=200 gain=0.02 sd=0.0
+ranking scenario 69: G=20 P=200 gain=0.05 sd=0.0
+calibration: G=20 P=200 beta=0.0 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=20 P=200 beta=0.4 sd=0.0 mode=unmodelled_repository_intercept
+calibration: G=20 P=200 beta=1.0 sd=0.0 mode=unmodelled_repository_intercept
+ranking scenario 70: G=20 P=200 gain=0.0 sd=0.4
+ranking scenario 71: G=20 P=200 gain=0.02 sd=0.4
+ranking scenario 72: G=20 P=200 gain=0.05 sd=0.4
+calibration: G=20 P=200 beta=0.0 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=20 P=200 beta=0.4 sd=0.4 mode=unmodelled_repository_intercept
+calibration: G=20 P=200 beta=1.0 sd=0.4 mode=unmodelled_repository_intercept
+kappa n=200 prevalence=0.05
+kappa n=200 prevalence=0.2
+kappa n=200 prevalence=0.5
+kappa n=400 prevalence=0.05
+kappa n=400 prevalence=0.2
+kappa n=400 prevalence=0.5
+kappa n=800 prevalence=0.05
+kappa n=800 prevalence=0.2
+kappa n=800 prevalence=0.5
+kappa n=1200 prevalence=0.05
+kappa n=1200 prevalence=0.2
+kappa n=1200 prevalence=0.5
+{
+  "mode": "all",
+  "status": "RUN: conditional SIMULATION PLANNING, not empirical CKU confirmation",
+  "output": "/workspace/scratch/1275f32e2b6d/outputs/cku_followup/CKU_Followup/results/task_b_power"
+}

@@ -1,0 +1,63 @@
+{
+  "analysis_as_of": "2026-12-12",
+  "compression_rerun": true,
+  "steps": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "revision",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 1.696
+    },
+    {
+      "command": [
+        "python",
+        "revision/recompute_compressors.py",
+        "--workers",
+        "4"
+      ],
+      "exit_code": 0,
+      "seconds": 75.793
+    },
+    {
+      "command": [
+        "python",
+        "revision/reanalyze_prediction.py",
+        "--bootstrap",
+        "2000",
+        "--band-bootstrap",
+        "1000"
+      ],
+      "exit_code": 0,
+      "seconds": 85.216
+    },
+    {
+      "command": [
+        "python",
+        "revision/reanalyze_supporting.py",
+        "--bootstrap",
+        "10000",
+        "--analysis-as-of",
+        "2026-12-12"
+      ],
+      "exit_code": 0,
+      "seconds": 3.127
+    },
+    {
+      "command": [
+        "python",
+        "revision/prepare_exhibits.py"
+      ],
+      "exit_code": 0,
+      "seconds": 3.437
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "package_id": "cku-revision-2026-12",
+  "checked_date": "2026-12-12",
+  "checks_are": "AI-assisted computational checks, not independent human review",
+  "tests": {
+    "command": "python -m unittest discover -s revision -p 'test_*.py' -v",
+    "working_directory": "reviewer repository root",
+    "exit_code": 0,
+    "tests_run": 14,
+    "test_seconds": 0.122,
+    "result": "OK",
+    "scope": "Executed against the minimal reviewer copy. Expensive statistical reanalysis was not rerun for anonymized assembly."
+  },
+  "entry_point_import_checks": [
+    {
+      "command": "python revision/run_all.py --help",
+      "exit_code": 0
+    },
+    {
+      "command": "python revision/reanalyze_prediction.py --help",
+      "exit_code": 0
+    },
+    {
+      "command": "python revision/reanalyze_supporting.py --help",
+      "exit_code": 0
+    },
+    {
+      "command": "python revision/recompute_compressors.py --help",
+      "exit_code": 0
+    }
+  ],
+  "syntax_checked_revision_scripts": [
+    "prepare_exhibits.py",
+    "reanalyze_prediction.py",
+    "reanalyze_supporting.py",
+    "recompute_compressors.py",
+    "run_all.py",
+    "test_compressors.py",
+    "test_prediction_reanalysis.py",
+    "test_supporting.py"
+  ],
+  "historical_script_count": 26,
+  "scientific_directories_unchanged": [
+    {
+      "directory": "data/processed",
+      "master_files": 4,
+      "reviewer_files": 4,
+      "missing": [],
+      "extra": [],
+      "changed": []
+    },
+    {
+      "directory": "data/results",
+      "master_files": 656,
+      "reviewer_files": 656,
+      "missing": [],
+      "extra": [],
+      "changed": []
+    },
+    {
+      "directory": "revision/results",
+      "master_files": 67,
+      "reviewer_files": 67,
+      "missing": [],
+      "extra": [],
+      "changed": []
+    },
+    {
+      "directory": "revision/figures",
+      "master_files": 22,
+      "reviewer_files": 22,
+      "missing": [],
+      "extra": [],
+      "changed": []
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "zstandard": "0.25.0",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this release."
+title: "CKU-Followup: external validation of the structural-opacity proxy"
+version: "v1.0-ijrc-revision1"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/pinkysworld/CKU-Followup"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Michél"
+    orcid: "https://orcid.org/0000-0001-6834-4422"
+references:
+  - type: software
+    title: "CKU-Sim"
+    repository-code: "https://github.com/pinkysworld/CKU-Sim"
+    authors:
+      - family-names: "Nguyen"
+        given-names: "Michél"
+  - type: article
+    title: "Computational Knightian Uncertainty: Undecidability and the Limits of Cyber Risk Quantification in Software-Intensive Firms"
+    journal: "International Journal of Research in Computing"
+    volume: 5
+    issue: "I"
+    start: 41
+    end: 56
+    year: 2026
+    doi: "10.64701/ijrc/345/9117"
+    authors:
+      - family-names: "Nguyen"
+        given-names: "Michél"

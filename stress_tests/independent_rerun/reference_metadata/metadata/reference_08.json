@@ -1,0 +1,49 @@
+{
+  "url": "https://api.crossref.org/works/10.1090%2FS0002-9947-1953-0053041-6",
+  "retrieved_at_utc": "2026-12-12T11:48:20.422042+00:00",
+  "response_sha256": "fcaed735389740222188fa62d1348cb1bd3820b898e0b9d3274281b7fce4d8c1",
+  "metadata": {
+    "DOI": "10.1090/s0002-9947-1953-0053041-6",
+    "title": [
+      "Classes of recursively enumerable sets and their decision problems"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "H. G.",
+        "family": "Rice",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Transactions of the American Mathematical Society"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1953
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1953
+        ]
+      ]
+    },
+    "volume": "74",
+    "issue": "2",
+    "page": "358-366",
+    "URL": "https://doi.org/10.1090/s0002-9947-1953-0053041-6",
+    "publisher": "American Mathematical Society (AMS)",
+    "type": "journal-article"
+  }
+}

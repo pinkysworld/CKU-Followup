@@ -1,0 +1,9 @@
+{
+  "test_command": "python revision/test_supporting.py",
+  "exit_code": 0,
+  "test_cases": 7,
+  "original_data_modified": false,
+  "original_predictions_modified": false,
+  "source_compile_check": "passed",
+  "scope": "Missing-path regression, exact small-cluster resolution, future-window label boundaries, scoring identities; not independent label/source validation"
+}

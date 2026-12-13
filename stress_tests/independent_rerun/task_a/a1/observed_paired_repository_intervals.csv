@@ -1,0 +1,21 @@
+comparator,baseline,metric,estimate,ci_low,ci_high,n_draws,n_valid,repository_blocks,inference_scope
+omega_replacement,conventional,roc_auc,0.006360577444914806,-0.0025452488687782715,0.03323057778783345,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+omega_replacement,conventional,average_precision,0.0007115767865977056,-0.00042143575452616405,0.0076621930264865815,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+omega_replacement,conventional,brier_score,-6.069172100772475e-05,-0.0001360801906036306,-5.389993145091349e-06,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+omega_replacement,conventional,log_loss,-2.872327410873704e-05,-0.0006586673331057773,0.00042975732194349125,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+omega_additive,conventional,roc_auc,0.004528383805492253,-0.015547678978099722,0.024212355891929938,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+omega_additive,conventional,average_precision,0.020119109899312208,-0.0017653422170346047,0.09317519621276982,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+omega_additive,conventional,brier_score,1.799825373886496e-05,-0.00018756956467098473,8.366385098244697e-05,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+omega_additive,conventional,log_loss,0.0005265550985810857,0.00017013137906165518,0.0009845486842826393,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_replacement,conventional,roc_auc,0.0043416910886791005,-0.01183743596115389,0.03885546792831276,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_replacement,conventional,average_precision,0.002102157471540956,-0.0004139200665216579,0.02082937426934328,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_replacement,conventional,brier_score,-7.749000077247447e-05,-0.00016043993864838627,2.3619546827219954e-06,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_replacement,conventional,log_loss,-9.792523040969003e-05,-0.0009182983565829483,0.0009875741773391084,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_additive,conventional,roc_auc,0.003571040920438584,-0.021500297789280757,0.03527631447456703,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_additive,conventional,average_precision,0.01939358914293079,-0.003496135391735417,0.09250192931275578,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_additive,conventional,brier_score,8.102685431669171e-06,-9.560575965657913e-05,4.714266108777636e-05,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_additive,conventional,log_loss,0.0002379290309515239,-0.00026069629293824656,0.001329948981769108,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_unadjusted,conventional,roc_auc,-0.16412352111147288,-0.20316045196899152,-0.09533454195229729,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_unadjusted,conventional,average_precision,-0.012362552168534028,-0.03247245919914165,-0.00482770943044432,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_unadjusted,conventional,brier_score,8.535871181252451e-05,-8.936779352249676e-05,0.00040811111065335026,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+gzip_unadjusted,conventional,log_loss,0.006760966681228227,0.004726287144557174,0.009278655618312738,2000,2000,7,fixed fitted models and supplied labels; selected repositories

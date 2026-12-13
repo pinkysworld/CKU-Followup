@@ -1,0 +1,17 @@
+kappa n=200 prevalence=0.05
+kappa n=200 prevalence=0.2
+kappa n=200 prevalence=0.5
+kappa n=400 prevalence=0.05
+kappa n=400 prevalence=0.2
+kappa n=400 prevalence=0.5
+kappa n=800 prevalence=0.05
+kappa n=800 prevalence=0.2
+kappa n=800 prevalence=0.5
+kappa n=1200 prevalence=0.05
+kappa n=1200 prevalence=0.2
+kappa n=1200 prevalence=0.5
+{
+  "mode": "kappa",
+  "status": "RUN: conditional SIMULATION PLANNING, not empirical CKU confirmation",
+  "output": "/workspace/scratch/1275f32e2b6d/outputs/cku_followup/CKU_Followup/results/task_b_power"
+}

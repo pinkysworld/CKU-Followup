@@ -1,0 +1,130 @@
+{
+  "url": "https://api.crossref.org/works/10.1145%2F1595696.1595713",
+  "retrieved_at_utc": "2026-12-12T11:48:28.490634+00:00",
+  "response_sha256": "c63ce16d9d3c573d61b4ca4a2f91654522e561b63f1c1485b7c84b33c7a9ebce",
+  "metadata": {
+    "DOI": "10.1145/1595696.1595713",
+    "title": [
+      "Cross-project defect prediction"
+    ],
+    "subtitle": [
+      "a large scale experiment on data vs. domain vs. process"
+    ],
+    "author": [
+      {
+        "given": "Thomas",
+        "family": "Zimmermann",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Microsoft Research, Redmond, WA, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nachiappan",
+        "family": "Nagappan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft Research, Redmond, WA, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Harald",
+        "family": "Gall",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Zurich, Zurich, Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emanuel",
+        "family": "Giger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Zurich, Zurich, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brendan",
+        "family": "Murphy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft Research, Cambridge, United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Proceedings of the 7th joint meeting of the European software engineering conference and the ACM SIGSOFT symposium on The foundations of software engineering"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          8,
+          24
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2009,
+          8,
+          24
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2009,
+          8,
+          24
+        ]
+      ]
+    },
+    "page": "91-100",
+    "URL": "https://doi.org/10.1145/1595696.1595713",
+    "publisher": "ACM",
+    "type": "proceedings-article"
+  }
+}

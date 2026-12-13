@@ -1,0 +1,33 @@
+{
+  "script": "code/task_a_checks.py",
+  "script_sha256": "8ae20fdcc38229b7a6747109738b99679b427137cec4161c981fa66ad144bb5d",
+  "checks": [
+    {
+      "check": "Archived weighted metrics agree with independent sklearn metrics on duplicated rows including score ties",
+      "status": "PASS",
+      "max_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "check": "Restricted cubic basis has linear lower and upper tails",
+      "status": "PASS"
+    },
+    {
+      "check": "Replacing all holdout spline inputs cannot change training-derived knots or imputation",
+      "status": "PASS"
+    },
+    {
+      "check": "Conditional placebo preserves every repository-LOC-decile omega multiset",
+      "status": "PASS"
+    },
+    {
+      "check": "FN perturbations leave existing negatives untouched; file-block mechanism jointly changes repeated positive snapshots",
+      "status": "PASS"
+    },
+    {
+      "check": "Every historical-version and eligible-subset AUC/AP difference independently agrees with sklearn",
+      "status": "PASS",
+      "contrasts_checked": 156,
+      "max_absolute_error": 2.896988204881268e-16
+    }
+  ]
+}

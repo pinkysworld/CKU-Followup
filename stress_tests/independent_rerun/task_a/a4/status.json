@@ -1,0 +1,15 @@
+{
+  "status": "PARTIAL: false-negative sensitivity RUN; cochanged false-positive scenario NOT RUN",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "noise_replicates": 100,
+  "cochanged_source": null,
+  "cochanged_sha256": null,
+  "notes": [
+    "Rounding is ceiling(rate * positives); with rare positives, the realized fraction can differ from target.",
+    "File-block deletion changes all positive snapshots of the same path and may overshoot the requested fraction. It approximates missed path mappings, not advisory-specific label removal.",
+    "The row scenario is exact after integer rounding but ignores repeated-file dependence; both are reported.",
+    "Missingness simulation does not estimate actual label-error rates. Surviving conclusions are conditional on these noise mechanisms.",
+    "No cochanged-file candidate pool is supplied. Ordinary negatives are not silently relabelled as verified cochanged files.",
+    "Intervals across noise repetitions describe the stipulated perturbation distribution, not population confidence intervals."
+  ]
+}

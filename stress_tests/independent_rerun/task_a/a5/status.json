@@ -1,0 +1,12 @@
+{
+  "status": "RUN",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "calibration_training": "leave-one-training-repository-out OOF probabilities, pooled training labels only",
+  "notes": [
+    "No holdout label is used for model fitting, calibrator fitting, knot placement or method selection.",
+    "Both recalibration methods are reported; no winner is selected from holdout results.",
+    "Training-repository calibration need not repair a different target prevalence or unobserved language shift.",
+    "Platt uses an intercept and slope on clipped log-odds with weak L2 regularization C=1e6; isotonic may create score ties.",
+    "Uncertainty is conditional on fitted calibrators and models. Repeated training-fit uncertainty is not included."
+  ]
+}

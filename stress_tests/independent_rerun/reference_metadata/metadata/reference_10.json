@@ -1,0 +1,63 @@
+{
+  "url": "https://api.crossref.org/works/10.1109%2FTIT.2005.844059",
+  "retrieved_at_utc": "2026-12-12T11:48:20.480260+00:00",
+  "response_sha256": "38aece306f2cfda9343a88524e616b1718e82161e43c3a99d349197dce87ce54",
+  "metadata": {
+    "DOI": "10.1109/tit.2005.844059",
+    "title": [
+      "Clustering by Compression"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "R.",
+        "family": "Cilibrasi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "P.M.B.",
+        "family": "Vitanyi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Information Theory"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005,
+          4
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2005,
+          4
+        ]
+      ]
+    },
+    "volume": "51",
+    "issue": "4",
+    "page": "1523-1545",
+    "URL": "https://doi.org/10.1109/tit.2005.844059",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "journal-article"
+  }
+}

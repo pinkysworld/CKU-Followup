@@ -1,0 +1,56 @@
+Starting a1; (a) reanalysis of existing holdout; exploratory; holdout not untouched
+A1 within_repository_loc_decile: 25/499
+A1 within_repository_loc_decile: 50/499
+A1 within_repository_loc_decile: 75/499
+A1 within_repository_loc_decile: 100/499
+A1 within_repository_loc_decile: 125/499
+A1 within_repository_loc_decile: 150/499
+A1 within_repository_loc_decile: 175/499
+A1 within_repository_loc_decile: 200/499
+A1 within_repository_loc_decile: 225/499
+A1 within_repository_loc_decile: 250/499
+A1 within_repository_loc_decile: 275/499
+A1 within_repository_loc_decile: 300/499
+A1 within_repository_loc_decile: 325/499
+A1 within_repository_loc_decile: 350/499
+A1 within_repository_loc_decile: 375/499
+A1 within_repository_loc_decile: 400/499
+A1 within_repository_loc_decile: 425/499
+A1 within_repository_loc_decile: 450/499
+A1 within_repository_loc_decile: 475/499
+A1 marginal_permutation: 25/499
+A1 marginal_permutation: 50/499
+A1 marginal_permutation: 75/499
+A1 marginal_permutation: 100/499
+A1 marginal_permutation: 125/499
+A1 marginal_permutation: 150/499
+A1 marginal_permutation: 175/499
+A1 marginal_permutation: 200/499
+A1 marginal_permutation: 225/499
+A1 marginal_permutation: 250/499
+A1 marginal_permutation: 275/499
+A1 marginal_permutation: 300/499
+A1 marginal_permutation: 325/499
+A1 marginal_permutation: 350/499
+A1 marginal_permutation: 375/499
+A1 marginal_permutation: 400/499
+A1 marginal_permutation: 425/499
+A1 marginal_permutation: 450/499
+A1 marginal_permutation: 475/499
+Completed a1 in 187.7 seconds
+Starting a2; (a) reanalysis of existing holdout; exploratory; holdout not untouched
+Completed a2 in 8.5 seconds
+Starting a3; (a) reanalysis of existing holdout; exploratory; holdout not untouched
+Completed a3 in 0.8 seconds
+Starting a4; (a) reanalysis of existing holdout; exploratory; holdout not untouched
+A4 rate=0.05, unit=row: 100 repetitions
+A4 rate=0.05, unit=file_block: 100 repetitions
+A4 rate=0.1, unit=row: 100 repetitions
+A4 rate=0.1, unit=file_block: 100 repetitions
+A4 rate=0.2, unit=row: 100 repetitions
+A4 rate=0.2, unit=file_block: 100 repetitions
+Completed a4 in 105.5 seconds
+Starting a5; (a) reanalysis of existing holdout; exploratory; holdout not untouched
+Completed a5 in 12.3 seconds
+Starting a6; (a) reanalysis of existing holdout; exploratory; holdout not untouched
+Completed a6 in 0.0 seconds

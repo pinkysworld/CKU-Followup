@@ -1,0 +1,48 @@
+{
+  "independent_checks": [
+    {
+      "endpoint": "omega",
+      "row_weighted_did": 0.0007564484707384401,
+      "sign_flip_two_sided_p": 0.25
+    },
+    {
+      "endpoint": "absolute_error",
+      "row_weighted_did": -0.002284587111747581,
+      "sign_flip_two_sided_p": 0.125
+    },
+    {
+      "endpoint": "underprediction_component",
+      "row_weighted_did": -0.0007484916601453895,
+      "sign_flip_two_sided_p": 0.125,
+      "all_30_treated_pre_mean": 0.5534397638015401,
+      "conditional_18_positive_treated_pre_mean": 0.9223996063359002,
+      "positive_share": 0.6
+    },
+    {
+      "endpoint": "positive_log_loss_component",
+      "row_weighted_did": -0.0167845657917318,
+      "sign_flip_two_sided_p": 0.125,
+      "all_30_treated_pre_mean": 1.9496525051118827,
+      "conditional_18_positive_treated_pre_mean": 3.249420841853138,
+      "positive_share": 0.6
+    }
+  ],
+  "calendar_asof": "2026-12-12",
+  "calendar_maturity": [
+    {
+      "horizon_days": 730,
+      "rows_beyond_revision_date": 0,
+      "negative_rows_beyond_revision_date": 0,
+      "pair_ids_with_any_future_window": 0,
+      "maximum_window_end": "2025-11-30T12:55:45+00:00"
+    },
+    {
+      "horizon_days": 1825,
+      "rows_beyond_revision_date": 42,
+      "negative_rows_beyond_revision_date": 20,
+      "pair_ids_with_any_future_window": 12,
+      "maximum_window_end": "2028-11-29T12:55:45+00:00"
+    }
+  ],
+  "interpretation": "Independent implementation within an AI-assisted internal review; not independent human data validation. Calendar maturity does not establish advisory ascertainment completeness."
+}

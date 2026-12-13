@@ -1,0 +1,9 @@
+comparator,baseline,metric,estimate,ci_low,ci_high,n_draws,n_valid,repository_blocks,inference_scope
+pooled_splines_omega,pooled_splines_conventional,roc_auc,-0.002450884619559335,-0.02145608911720382,0.012553993651262196,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+pooled_splines_omega,pooled_splines_conventional,average_precision,0.01787161598844455,-0.005089093994220794,0.07693551183328406,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+pooled_splines_omega,pooled_splines_conventional,brier_score,2.8151408694058327e-05,-9.358923159659416e-05,6.401102268533509e-05,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+pooled_splines_omega,pooled_splines_conventional,log_loss,0.0005930489733957656,0.000348022766393696,0.001371820786370985,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+language_interactions_omega,language_interactions_conventional,roc_auc,-0.002450884619559335,-0.02145608911720382,0.012553993651262196,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+language_interactions_omega,language_interactions_conventional,average_precision,0.01787161598844455,-0.005089093994220794,0.07693551183328406,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+language_interactions_omega,language_interactions_conventional,brier_score,2.8151408694058327e-05,-9.358923159659416e-05,6.401102268533509e-05,2000,2000,7,fixed fitted models and supplied labels; selected repositories
+language_interactions_omega,language_interactions_conventional,log_loss,0.0005930489733957656,0.000348022766393696,0.001371820786370985,2000,2000,7,fixed fitted models and supplied labels; selected repositories

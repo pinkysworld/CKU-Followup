@@ -1,0 +1,65 @@
+{
+  "url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0118432",
+  "retrieved_at_utc": "2026-12-12T11:48:32.358632+00:00",
+  "response_sha256": "96036816bd9c3b4f8834ffc2bb08330b5b6d1599948321b7fcea9edb2e18fbdc",
+  "metadata": {
+    "DOI": "10.1371/journal.pone.0118432",
+    "title": [
+      "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Takaya",
+        "family": "Saito",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marc",
+        "family": "Rehmsmeier",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "PLOS ONE"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          3,
+          4
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2015,
+          3,
+          4
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "3",
+    "page": "e0118432",
+    "URL": "https://doi.org/10.1371/journal.pone.0118432",
+    "publisher": "Public Library of Science (PLoS)",
+    "type": "journal-article"
+  }
+}

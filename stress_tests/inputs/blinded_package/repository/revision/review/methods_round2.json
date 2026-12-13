@@ -1,0 +1,104 @@
+{
+  "round": 2,
+  "reviewer_role": "Separate internal methodological/code reviewer; AI-assisted, not independent human peer review",
+  "materials": [
+    "work/authoring/manuscript_template.md",
+    "revision/reanalyze_prediction.py",
+    "revision/results/prediction_method_notes.md",
+    "revision/results/supporting_summary.json",
+    "revision/results/measurement_summary.json"
+  ],
+  "overall_assessment": "The revised interpretation is scientifically more defensible. Numerical headline claims checked against released outputs agree. One incorrect ECE method definition was identified and corrected during this round. Final tables, equation rendering, references and page locators still require the root agent's final document checks.",
+  "findings": [
+    {
+      "id": "M2-01",
+      "severity": "major",
+      "location": "Methods 3.5",
+      "finding": "Draft described ECE as equal-width bins, but original/reanalysis uses rank-based approximately equal-frequency bins with input-order tie breaking.",
+      "requested_action": "Correct the bin definition and preserve the bin-dependence caveat.",
+      "status": "Resolved in updated template; exact corrected passage reread."
+    },
+    {
+      "id": "M2-02",
+      "severity": "minor",
+      "location": "Methods 3.8",
+      "finding": "Phrase 'failure to reject separation' reversed the statistical null interpretation.",
+      "requested_action": "Use 'failure to detect a difference'.",
+      "status": "Resolved in updated template."
+    },
+    {
+      "id": "M2-03",
+      "severity": "moderate",
+      "location": "Results 4.5",
+      "finding": "'Prespecified-in-code' could imply an unsupported prospective analysis choice.",
+      "requested_action": "Use 'historical programmatic sample gate' and retain the absence-of-preregistration qualification.",
+      "status": "Resolved in updated template."
+    },
+    {
+      "id": "M2-04",
+      "severity": "moderate",
+      "location": "Methods 3.2 and audit scope",
+      "finding": "381 path-complete records should not inherit the 194 distinct identifiers counted before malformed paths were excluded.",
+      "requested_action": "Report 191 distinct identifiers for the path-complete subset and retain the legacy 386/194 distinction where historical counts are shown.",
+      "status": "Resolved in updated template; 381 records and 191 identifiers now stated."
+    },
+    {
+      "id": "M2-05",
+      "severity": "moderate",
+      "location": "Methods 3.1/3.7 and dependency diagram",
+      "finding": "e24 reuses exact e20 holdout score objects; e26 uses the same training panel/specifications but scores different parent/commit anchors. e05 uses e02 repository opacity values, not e20 file predictions.",
+      "requested_action": "State the exact reuse relationship rather than treating all three as identical prediction objects or independent confirmations.",
+      "status": "Resolved and verified during round 3 in final Methods 3.1 and Supplements S1/S4: e24 exact scores, e26 common training/new anchors, e05 repository composites."
+    },
+    {
+      "id": "M2-06",
+      "severity": "moderate",
+      "location": "Supplementary intervention table",
+      "finding": "The original positive-only loss components are averaged over all 30 pairs with zeros for negative roles, not conditional means among 18 positives.",
+      "requested_action": "Label unconditional positive-loss contributions and baseline denominators explicitly. Retain all-label Brier/log loss and 730-day sensitivity.",
+      "status": "Resolved and verified during round 3 in Table 6, Table S5 and Supplement S5; all-pair baseline means and unconditional zero contributions are explicit."
+    },
+    {
+      "id": "M2-07",
+      "severity": "major",
+      "location": "Intervention observation windows",
+      "finding": "42/120 five-year anchor windows remain unelapsed by 2026-12-12, including 20 observed-record negatives; 18 pairs have all four windows elapsed.",
+      "requested_action": "Report incomplete future follow-up, distinguish calendar maturity from ascertainment, and retain the elapsed-window sensitivity without replacing the selected original sample.",
+      "status": "Resolved in updated template and supporting observation-window CSV. Independent prediction analyst originally identified this issue."
+    },
+    {
+      "id": "M2-08",
+      "severity": "moderate",
+      "location": "Measurement availability and original round-1 report",
+      "finding": "Initial exports lacked per-file LZMA/zstd values, but the revision subsequently retrieved all 9,263 holdout observations at 16 exact commits and recomputed them.",
+      "requested_action": "Remove stale claims that file-level agreement remains unavailable; distinguish original storage omission from completed source reconstruction.",
+      "status": "Resolved in updated template, methods_round1.md and supporting analysis summary. New file-level agreement establishes computation only."
+    },
+    {
+      "id": "M2-09",
+      "severity": "minor",
+      "location": "Historical experiment inventory",
+      "finding": "An earlier internal note stated 52 result directories; the computed inventory contains 53, with all 26 scripts and no e18 result directory.",
+      "requested_action": "Use the computed inventory count throughout.",
+      "status": "Resolved in internal notes; supporting_summary.json records 53 and e18 absence."
+    }
+  ],
+  "independent_arithmetic": {
+    "artifact": "revision/review/prediction_independent_arithmetic.json",
+    "script": "revision/review/crosscheck_prediction.py",
+    "point_checks": 178,
+    "maximum_point_discrepancy": 2.220446049250313e-16,
+    "maximum_paired_bootstrap_quantile_discrepancy": 9.877081791342945e-17,
+    "repository_swap_pvalues_recomputed_independently": true,
+    "file_advisory_components_recomputed_with_scipy_graph": 4920,
+    "positive_recorded_event_timestamp_violations_in_730_day_panels": 0,
+    "qualification": "Same supplied observations; recorded dates can use a fixing-commit fallback. Numerical agreement does not verify labels, event-date provenance, exchangeability, source completeness or external generalization."
+  },
+  "remaining_evidential_limits": [
+    "No independent human rater decisions or inter-rater agreement matrix.",
+    "No fresh, untouched external repository sample after these retrospective choices.",
+    "No complete five-year follow-up for all selected intervention anchors.",
+    "No repeated pre-change measurements for a valid pretrend/placebo design.",
+    "File-level compressor reconstruction is complete for the holdout; it does not identify a Knightian construct."
+  ]
+}

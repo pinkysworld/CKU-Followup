@@ -1,0 +1,74 @@
+﻿id,reviewer,topic,response_status,original_comment_preserved,response_present,locator_present,evidence_locator_present,assessment,revised_location,remaining_limit
+E-01,Editor,Response to reviewers,Implemented,True,True,True,True,Substantive response and evidence locator supplied,Response_to_Reviewers; Editor_Response_Tracker; all manuscript section locators,
+E-02,Editor,Manuscript formatting,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,Entire manuscript; author-only editorial materials,A journal-specific template supplied directly by the editor could require a final formatting pass.
+E-03,Editor,Referencing,Implemented,True,True,True,True,Substantive response and evidence locator supplied,Sections 1–3; References; citation audit sheets,
+E-04,Editor,Research methodology and results,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,Sections 3–6; Supplements S1–S6,"No independent human label adjudication, fresh evaluation cohort or missing pre-intervention observations can be created retrospectively."
+E-05,Editor,Figures and tables,Implemented,True,True,True,True,Substantive response and evidence locator supplied,Tables 1–6; Figures 1–4; supplementary figures and tables,
+E-06,Editor,Double-blind peer review,Implemented,True,True,True,True,Substantive response and evidence locator supplied,Blinded_Review_Package.zip; manuscript Declarations; author_only/,
+E-07,Editor,Submission deadline,Author action required,True,True,True,True,"Deadline handling correctly left to author; no extension, submission or acceptance fabricated",Author-only cover note and submission notes,Confirm that the editor will accept the revision after the stated deadline.
+R1-provenance-01,R1,Report provenance,Information,True,True,True,True,Supplied reconstruction provenance preserved; not represented as an authenticated verbatim review,Response introduction; tracker overview,The original Reviewer 1 report was not available in the supplied materials.
+R1-1-01,R1,Predictive performance and statistical significance,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"Abstract; §§3.5, 4.2; Tables 2–3; Figure 2; Supplement S3",
+R1-1-02,R1,Predictive performance and statistical significance,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"Abstract; §§3.5, 4.2; Table 3; Supplement S3",
+R1-2-01,R1,Incomplete baseline comparisons,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.3, 4.2; Table 2",
+R1-2-02,R1,Incomplete baseline comparisons,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.3–3.4, 4.3; Table 4; Supplement S3",
+R1-3-01,R1,Robustness of the findings,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.4–3.5, 4.3, 5.2; Supplement S3",
+R1-4-01,R1,High-opacity diagnostic,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.6, 4.4; Table 5; Supplement S3",
+R1-4-02,R1,High-opacity diagnostic,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.6, 4.4; Supplement S3",
+R1-5-01,R1,Underprediction analysis,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.6, 4.4, 5.1; Table 5; Figure 3",
+R1-5-02,R1,Underprediction analysis,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.6, 4.4; Table 5; Figure 3; Supplement S3",
+R1-6-01,R1,Isolation of the CKU-specific contribution,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"Title; Abstract; §§1–2, 5–6; References",
+R1-6-02,R1,Isolation of the CKU-specific contribution,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.3–3.6, 4.3–4.4, 5.2; Supplements S2–S3",
+R1-7-01,R1,Intervention analysis,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.7, 4.5, 5.1; Table 6; Figure 4; Supplement S5",
+R1-7-02,R1,Intervention analysis,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,"§§3.7, 4.5; Supplement S5",No repeated pre-change observations are available to establish parallel trends or an independent pre-period placebo.
+R1-7-03,R1,Intervention analysis,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,"§§3.7, 4.5, 5.2; Supplement S5","Neither the sample-size gate, complete original five-year follow-up nor causal identification is achieved by this reanalysis."
+R1-8-01,R1,Measurement validation,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.8, 4.6; Supplement S2",
+R1-8-02,R1,Measurement validation,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.3, 3.8, 4.6; Supplement S2; Figures S1–S2",
+R1-9-01,R1,Audit protocol,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,"§§3.2, 3.5, 4.1, 5.2; Supplements S1, S3","Independent human re-rating, adjudication records and exhaustive negative-label validation are not available."
+R1-10-01,R1,Experimental design and methodological clarity,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.2, 3.5–3.7, 4.1; Table 1; Supplements S1, S3, S5",
+R1-10-02,R1,Experimental design and methodological clarity,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.1, 3.8, 4.6, 5.1; Figure 1; Supplement S4",
+R1-M-01,R1,Minor comments,Implemented,True,True,True,True,Substantive response and evidence locator supplied,§2.1; §§5–6,
+R1-M-02,R1,Minor comments,Implemented,True,True,True,True,Substantive response and evidence locator supplied,§3.1,
+R1-M-03,R1,Minor comments,Implemented,True,True,True,True,Substantive response and evidence locator supplied,Figures 1–4; Figures S1–S2; figure lineage,
+R1-M-04,R1,Minor comments,Implemented,True,True,True,True,Substantive response and evidence locator supplied,Supplement S2; Figure S1,
+R2-2.1-01,R2,The predictive lift is not shown to be real.,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"Abstract; §§3.5, 4.2; Tables 2–3; Figure 2; Supplement S3",
+R2-2.1-02,R2,The predictive lift is not shown to be real.,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.4, 4.3; Supplement S3",
+R2-2.1-03,R2,The predictive lift is not shown to be real.,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"Abstract; §§3.5, 4.2; Table 3; Supplement S3",
+R2-2.1-04,R2,The predictive lift is not shown to be real.,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"Abstract; §§3.5, 4.2; Table 3; Supplement S3",
+R2-2.2-01,R2,The comparison is not like-for-like.,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.3–3.4, 4.3; Table 4; Supplement S3",
+R2-2.3-01,R2,"The key diagnostic may be mechanical, not ""quantification failure"".",Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.6, 4.4, 5.1; Table 5; Figure 3",
+R2-2.3-02,R2,"The key diagnostic may be mechanical, not ""quantification failure"".",Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.6, 4.4; Table 5; Supplement S3",
+R2-2.3-03,R2,"The key diagnostic may be mechanical, not ""quantification failure"".",Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.6, 4.4; Table 5; Figure 3; Supplement S3",
+R2-2.4-01,R2,Size and file-length confounding.,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.3–3.6, 4.3–4.4, 5.2; Supplements S2–S3",
+R2-2.5-01,R2,The intervention result contradicts its own mechanism.,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.7, 4.5, 5.1; Table 6; Figure 4; Supplement S5",
+R2-2.5-02,R2,The intervention result contradicts its own mechanism.,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,"§§3.7, 4.5, 5.2; Supplement S5","Neither the sample-size gate, complete original five-year follow-up nor causal identification is achieved by this reanalysis."
+R2-2.6-01,R2,Calibration under prevalence shift.,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.5, 4.1–4.2; Tables 1–2; Supplement S3",
+R2-2.7-01,R2,Negative control misread.,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.8, 4.6; Supplement S5",
+R2-2.8-01,R2,"CKU link asserted, not tested.",Implemented,True,True,True,True,Substantive response and evidence locator supplied,"Title; Abstract; §§1–2, 5–6; References",
+R2-2.9-01,R2,Labels and independence.,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,"§§3.2, 3.5, 4.1, 5.2; Supplements S1, S3","Independent human re-rating, adjudication records and exhaustive negative-label validation are not available."
+R2-2.9-02,R2,Labels and independence.,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.5–3.6, 4.4; Supplement S3",
+R2-2.10-01,R2,Researcher degrees of freedom.,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,"§§3.1–3.2, 3.5, 5.2–5.3; Supplement S1",Original decision chronology and a dated pre-holdout protocol are not recoverable from the release alone.
+R2-3-01,R2,Tables and figures,Implemented,True,True,True,True,Substantive response and evidence locator supplied,§4.1; Table 1; Supplement S1,
+R2-3-02,R2,Tables and figures,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.3, 3.8, 4.6; Supplement S2; Figures S1–S2",
+R2-3-03,R2,Tables and figures,Implemented,True,True,True,True,Substantive response and evidence locator supplied,§3.5; Tables 2–3; Supplement S3,
+R2-3-04,R2,Tables and figures,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.6, 4.4; Supplement S3",
+R2-3-05,R2,Tables and figures,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.6, 4.4; Table 5; Figure 3; Supplement S3",
+R2-3-06,R2,Tables and figures,Implemented,True,True,True,True,Substantive response and evidence locator supplied,§4.5; Table 6; Supplement S5,
+R2-3-07,R2,Tables and figures,Implemented,True,True,True,True,Substantive response and evidence locator supplied,Figures 1–4; Figures S1–S2; figure lineage,
+R2-3-08,R2,Tables and figures,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.1, 3.8, 4.6, 5.1; Figure 1; Supplement S4",
+R2-4-01,R2,References,Implemented,True,True,True,True,Substantive response and evidence locator supplied,§2.1; References,
+R2-4-02,R2,References,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§1–2, 5–6; author-only conceptual relationship note",
+R2-4-03,R2,References,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§2.1–2.2, 3.2, 3.5; References; Supplement S3",
+R2-4-04,R2,References,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,§§3.1–3.2; Declarations; References; Supplement S1,No complete historical NVD/OSV extraction snapshot or definitive data-ascertainment cutoff was supplied.
+R2-4-05,R2,References,Implemented,True,True,True,True,Substantive response and evidence locator supplied,§§1–3; revised citation ledger,
+R2-4-06,R2,References,Implemented,True,True,True,True,Substantive response and evidence locator supplied,§2.2; References,
+R2-5-01,R2,Writing,Implemented,True,True,True,True,Substantive response and evidence locator supplied,§3.1,
+R2-5-02,R2,Writing,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.5–3.7; Supplements S3, S5",
+R2-5-03,R2,Writing,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,Title; §3.2; §5.3; Declarations,No independent rater matrix exists in the supplied or recovered repository artifacts.
+R2-5-04,R2,Writing,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.1, 3.8, 5.1; Figure 1; Supplement S4",
+R2-6-01,R2,Priority actions,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"Abstract; §§3.5, 4.2; Tables 2–3; Figure 2; Supplement S3",
+R2-6-02,R2,Priority actions,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.3–3.4, 4.3; Table 4; Supplement S3",
+R2-6-03,R2,Priority actions,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.3–3.6, 4.3–4.4, 5.2; Supplements S2–S3",
+R2-6-04,R2,Priority actions,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.5, 4.1–4.2; Tables 1–2; Supplement S3",
+R2-6-05,R2,Priority actions,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"§§3.7–3.8, 4.5–4.6, 5–6",
+R2-6-06,R2,Priority actions,Implemented with limitation,True,True,True,True,Response supplied; unavailable evidence or incomplete design explicitly disclosed,"§§3.1–3.2, 3.5, 5.2–5.3; Supplement S1",Original decision chronology and a dated pre-holdout protocol are not recoverable from the release alone.
+R2-6-07,R2,Priority actions,Implemented,True,True,True,True,Substantive response and evidence locator supplied,"Title; Abstract; §§1–2, 5–6; References",

@@ -1,0 +1,75 @@
+{
+  "round": 2,
+  "date": "2026-12-12",
+  "role": "AI-assisted internal statistical cross-review",
+  "input": "work/authoring/manuscript_template.md",
+  "input_lines_read": 247,
+  "overall": "Main claims and displayed results supported; six bounded corrections requested before final rendering",
+  "findings": [
+    {
+      "id": "SR2-01",
+      "severity": "minor",
+      "location": "4.3",
+      "issue": "LOC>=100 composite AUC rounding",
+      "recommended": "0.7114 -> 0.7115",
+      "status": "requested"
+    },
+    {
+      "id": "SR2-02",
+      "severity": "moderate",
+      "location": "3.2, 3.7",
+      "issue": "Recorded event date may use fixing-commit fallback, not always advisory publication",
+      "recommended": "State event-date fallback without inventing its frequency",
+      "status": "requested"
+    },
+    {
+      "id": "SR2-03",
+      "severity": "minor",
+      "location": "3.6, 4.4",
+      "issue": "Prediction coefficient uses training SD; residual regression uses holdout SD",
+      "recommended": "Explicitly say per holdout SD for residual slope",
+      "status": "requested"
+    },
+    {
+      "id": "SR2-04",
+      "severity": "minor",
+      "location": "3.6",
+      "issue": "Original decile analysis predates revision; choice chronology wording imprecise",
+      "recommended": "Separate undocumented original timing from new post-review quartiles",
+      "status": "requested"
+    },
+    {
+      "id": "SR2-05",
+      "severity": "minor",
+      "location": "4.3",
+      "issue": "Solver status recorded as no warnings and iteration counts",
+      "recommended": "State no convergence warnings, 38 versus 127 iterations",
+      "status": "requested"
+    },
+    {
+      "id": "SR2-06",
+      "severity": "reproducibility",
+      "location": "3.4 and Supplement S3",
+      "issue": "Need consolidated estimator settings alongside feature manifest",
+      "recommended": "Add prediction_estimator_settings.json",
+      "status": "resolved: settings JSON and GBT fit details added"
+    }
+  ],
+  "verified_scopes": [
+    "sample sizes and experimental units",
+    "prevalence and Brier skill",
+    "frozen metric values and paired intervals/tests",
+    "ablations and optimization sensitivity",
+    "LOC sensitivity",
+    "all-files and positive-only diagnostics",
+    "composite coefficient and adjusted residual regression",
+    "intervention arithmetic and censoring",
+    "exact source reconstruction and compressor agreement",
+    "negative-control and insurance interpretations"
+  ],
+  "limitations": [
+    "table and figure staging markers not final objects",
+    "IEEE reference numbering checked by separate reviewer",
+    "internal AI review is not independent human review"
+  ]
+}

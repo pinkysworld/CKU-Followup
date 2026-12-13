@@ -1,0 +1,84 @@
+{
+  "analysis_class": "b: simulation-based design planning only; no new confirmatory outcomes",
+  "arguments": {
+    "auc_gains": [
+      0.0,
+      0.02,
+      0.05
+    ],
+    "calibration_betas": [
+      0.0,
+      0.4,
+      1.0
+    ],
+    "calibration_modes": [
+      "unmodelled_repository_intercept"
+    ],
+    "cluster_sd": [
+      0.0,
+      0.4
+    ],
+    "kappa_bootstrap": 999,
+    "kappa_sizes": [
+      200,
+      400,
+      800,
+      1200
+    ],
+    "manifest": "/workspace/scratch/1275f32e2b6d/outputs/cku_followup/CKU_Followup/inputs/source_sha256.json",
+    "mode": "all",
+    "output": "/workspace/scratch/1275f32e2b6d/outputs/cku_followup/CKU_Followup/results/task_b_power",
+    "positives": [
+      50,
+      100,
+      200
+    ],
+    "repositories": [
+      7,
+      10,
+      15,
+      20
+    ],
+    "simulations": 200,
+    "source": "/workspace/scratch/1275f32e2b6d/outputs/cku_followup/CKU_Followup/inputs/blinded_package"
+  },
+  "command": [
+    "outputs/cku_followup/CKU_Followup/code/task_b_power.py",
+    "--mode",
+    "all",
+    "--simulations",
+    "200"
+  ],
+  "inference": "Paired delete-one-repository jackknife t(G-1) for AUC/AP. CR1 t(G-1) for calibration slope. Studentized repository bootstrap for kappa, with percentile sensitivity retained. Fixed scores, not full training-pipeline simulations.",
+  "input_manifest_sha256": "608bcdf9943b971efa39bb4c9bc6817c5d29c7d85eea3925c5f3878e68e73d74",
+  "kappa": {
+    "elapsed_seconds": 5.1088290529999085,
+    "kappa_replicates": 2400
+  },
+  "limitations": [
+    "Simulated future design; not confirmatory observations.",
+    "Only listed DGPs, cluster sizes, score correlations and error mechanisms are assessed.",
+    "Two ranking endpoints are not multiplicity adjusted in power tables; these are marginal power upper bounds for a multiple-endpoint claim.",
+    "The approximate specificity gate uses individual 95% intervals, not the registered Holm/TOST family. It is not exact power for the preregistered compound claim.",
+    "Actual analysis-resistance measurements, applicability and label ascertainment remain unknown.",
+    "Resistance has assumed within-repository correlation 0.2. The default p0 omits the repository intercept; the optional oracle mode includes it. Exact residualization is still a favorable assumption.",
+    "In the omitted-intercept mode, true_calibration_slope is the finite-panel projection and need not equal zero in every null replicate; the population DGP has beta=0 and independent repository effects/resistance means.",
+    "No study sample-size guarantee follows from these conditional simulations."
+  ],
+  "power": {
+    "calibration_replicates": 14400,
+    "elapsed_seconds": 291.64632569,
+    "ranking_replicates": 14400
+  },
+  "python": "3.11.18",
+  "script_sha256": "7defcb829627462f4f88022448323969ef3d6a01873923c16080617ccc4c6a87",
+  "seed": 2026121207,
+  "status": "RUN: conditional SIMULATION PLANNING, not empirical CKU confirmation",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.8.0",
+    "statsmodels": "0.14.6"
+  }
+}

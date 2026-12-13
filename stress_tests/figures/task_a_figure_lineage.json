@@ -1,0 +1,73 @@
+{
+  "script": "code/make_task_a_figures.py",
+  "script_sha256": "33ff4d436498b129d229fc4d492cb3da2d345638527180329832f05155bccb34",
+  "python": "3.11.18",
+  "matplotlib": "3.10.8",
+  "seed": 20261212,
+  "sources": [
+    {
+      "figure": "task_a1_holdout_selection",
+      "script": "code/make_task_a_figures.py",
+      "source_file": "results/task_a/a3/holdout_versions.csv",
+      "sha256": "ef7b8aa14c0eb453bf7aae984c034f6ed4da0796777b0098fea5bfeb4033a068",
+      "fields": "version,n,positives,n_repositories,delta_roc_auc,delta_average_precision",
+      "operation": "Show every retained version in file order; connecting lines indicate order only",
+      "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched"
+    },
+    {
+      "figure": "task_a1_holdout_selection",
+      "script": "code/make_task_a_figures.py",
+      "source_file": "results/task_a/a3/all_repository_subsets_min20positives.csv",
+      "sha256": "fbcfce336ff3d5f14d5e449ef78f97314e22b704b50f39a6920f63ac04e9b79f",
+      "fields": "repositories,n_repositories,positives,delta_roc_auc,delta_average_precision",
+      "operation": "Show every eligible subset once; vertical display-only jitter with recorded fixed seed",
+      "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched"
+    },
+    {
+      "figure": "task_a2_placebo_recalibration",
+      "script": "code/make_task_a_figures.py",
+      "source_file": "results/task_a/a1/placebo_comparison.csv",
+      "sha256": "eb96215b74632a29fc95c224434b157f6a4bef79477ba562a917fc6c93f26e42",
+      "fields": "placebo,parameterization,metric,observed_delta,placebo_q025,placebo_median,placebo_q975,n_replicates",
+      "operation": "Every placebo comparison displayed; envelopes are feature-randomization quantiles, not confidence intervals",
+      "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched"
+    },
+    {
+      "figure": "task_a2_placebo_recalibration",
+      "script": "code/make_task_a_figures.py",
+      "source_file": "results/task_a/a5/all_observation_calibration_bands.csv",
+      "sha256": "98be8c8c44fba2ae43a25343a01436512fb8bdfa8859154c07c4a3ccfd7db7ff",
+      "fields": "definition,band,model,n,positives,mean_score,observed_prevalence,score_prevalence_ratio",
+      "operation": "Select legacy bands and all composite calibration methods; show all-observation mean calibration",
+      "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched"
+    },
+    {
+      "figure": "task_a2_placebo_recalibration",
+      "script": "code/make_task_a_figures.py",
+      "source_file": "results/task_a/a5/paired_recalibration_intervals.csv",
+      "sha256": "1f7d69a19f109be5bab1894a9ca68dc6840831dc330f19d8501d634d2cda9cdc",
+      "fields": "comparator,baseline,metric,estimate,ci_low,ci_high,n_draws",
+      "operation": "Select composite Platt/isotonic Brier and log-loss changes; draw fixed-model paired repository intervals",
+      "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched"
+    }
+  ],
+  "outputs": {
+    "figures/task_a1_holdout_selection.svg": "1613d6c9aae60d92e2d49db74f5d6d6b5e6037196e0eaf963640a31c9d54f9d1",
+    "figures/task_a1_holdout_selection.pdf": "a27f364d5470abf5e981a15b35b6a0a11bc2448d5100273ef73c88dad25456eb",
+    "figures/task_a1_holdout_selection.png": "e978fc13d0ff38017f2edfa78599ca0ec6e05c3c2a6981de9d9669e3b45d9789",
+    "figures/task_a2_placebo_recalibration.svg": "b363370abfcc3ed7ddcedaf955edde2b29607cfeb5eb2d296120a3e57c2deb63",
+    "figures/task_a2_placebo_recalibration.pdf": "34f7ab15bfeff204de1aa849d8b08fde666a35a5292fce0b3eeacb06eb88d5ce",
+    "figures/task_a2_placebo_recalibration.png": "69d207dc3eb0842c604be9c96bbf5e01ef89577e7714057bc2ebe62b569c7665"
+  },
+  "task_a_runtime_seconds_by_task": {
+    "a1": 187.67014202999997,
+    "a5": 12.289994869999987,
+    "a6": 0.001817340000002332,
+    "a4": 105.48431123399996,
+    "a3": 0.8355474660000937,
+    "a2": 8.458259820999956
+  },
+  "task_a_reference_runtime_seconds_total": 314.74007276099996,
+  "task_a_reference_runtime_minutes_total": 5.245667879349999,
+  "runtime_scope": "Sum of the supplied Task A task receipts, including a brief status-only A6 routine; excludes input validation/startup, report generation and figures"
+}

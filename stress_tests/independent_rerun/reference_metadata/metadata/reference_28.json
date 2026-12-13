@@ -1,0 +1,75 @@
+{
+  "url": "https://api.crossref.org/works/10.1162%2Frest.90.3.414",
+  "retrieved_at_utc": "2026-12-12T11:48:36.247220+00:00",
+  "response_sha256": "2156f9b838654e9f4f7ad645ae63b41441dfe4ebc3879f8adf82f216585f99b0",
+  "metadata": {
+    "DOI": "10.1162/rest.90.3.414",
+    "title": [
+      "Bootstrap-Based Improvements for Inference with Clustered Errors"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "A. Colin",
+        "family": "Cameron",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jonah B.",
+        "family": "Gelbach",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Douglas L.",
+        "family": "Miller",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Review of Economics and Statistics"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          8
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2008,
+          8
+        ]
+      ]
+    },
+    "volume": "90",
+    "issue": "3",
+    "page": "414-427",
+    "URL": "https://doi.org/10.1162/rest.90.3.414",
+    "publisher": "MIT Press",
+    "type": "journal-article"
+  }
+}

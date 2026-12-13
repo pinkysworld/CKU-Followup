@@ -1,0 +1,32 @@
+{
+  "task": "a6",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "command": [
+    "code/task_a.py",
+    "--task",
+    "all",
+    "--bootstrap",
+    "2000",
+    "--placebo-replicates",
+    "499",
+    "--noise-replicates",
+    "100",
+    "--seed",
+    "20261212"
+  ],
+  "seed": 20261212,
+  "bootstrap": 2000,
+  "placebo_replicates": 499,
+  "noise_replicates": 100,
+  "python": "3.11.15",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "source_manifest_sha256": "608bcdf9943b971efa39bb4c9bc6817c5d29c7d85eea3925c5f3878e68e73d74",
+  "script_sha256": "f333e424357a23a61bf5fba210ba4b60350c3639cddfc0d0627476e2ffdf2cc3",
+  "elapsed_seconds": 0.0027018330292776227,
+  "output_sha256": {
+    "bugfix_panel_REQUIRED_SCHEMA.csv": "7781b4afd4f3a1660d97323fca4bf2cb17e0b156ef9ef12033ec4e06bc508bfe",
+    "status.json": "64898d1c6b71bf9f05f079898fc17eb457f17c49ed400fdd65efe5f299bd66c1"
+  }
+}

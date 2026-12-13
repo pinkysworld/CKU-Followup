@@ -1,0 +1,1035 @@
+{
+  "schema_version": "1.0",
+  "checked_date": "2026-12-12",
+  "policy": "Manual scoped claim-support review, not an automated semantic entailment score or a full-book/full-paper reading claim. Source excerpts, abstracts, catalog-only checks and missing bibliography are differentiated.",
+  "input_sha256": {
+    "results/task_d/intext_citation_resolution.csv": "fa58597a99fab7b8f3fb0bd5394a429508ee142d8bcf1b3a39a0a4c7997b0d9f",
+    "results/task_d/document_blocks.csv": "c479cb2aa8fea7bf30be85c76b1769833a5f1abd2fa9673f05cfb55113733e85",
+    "results/task_d/supplement_citation_repair_map.csv": "7e2e4ff2a9bcd78af25c561b409a4a4831d30f9ef450aa7e6231133e1e8f1775",
+    "inputs/source_sha256.json": "608bcdf9943b971efa39bb4c9bc6817c5d29c7d85eea3925c5f3878e68e73d74"
+  },
+  "source_observations": {
+    "shin": {
+      "primary_source_url": "https://users.umiacs.umd.edu/~tdumitra/courses/ENEE759D/Fall13/papers/Shin11.pdf#page=1",
+      "evidence_scope": "DIRECT_PRIMARY_PAPER_EXCERPT",
+      "consulted_location": "Original paper abstract and introduction",
+      "observation_paraphrase": "The paper studies complexity, churn and developer activity as vulnerability predictors.",
+      "verification_limit": "This does not validate CKU or transport the study outcomes to the present labels.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "morrison": {
+      "primary_source_url": "https://www.microsoft.com/en-us/research/publication/challenges-with-applying-vulnerability-prediction-models/",
+      "evidence_scope": "DIRECT_PRIMARY_AUTHOR_ABSTRACT",
+      "consulted_location": "Microsoft Research author publication page abstract",
+      "observation_paraphrase": "The authors report practical difficulties obtaining actionable file-level vulnerability predictions.",
+      "verification_limit": "The page exposes only participating Microsoft authors in its author widget; complete author identity is checked separately by DOI metadata.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "anon": {
+      "primary_source_url": "",
+      "evidence_scope": "ANONYMIZED_SOURCE_NOT_IDENTIFIED",
+      "consulted_location": "Main manuscript reference [3]",
+      "observation_paraphrase": "The entry withholds bibliographic identity and states that a full reference was sent to the editor.",
+      "verification_limit": "Neither source identity, content nor editor receipt is established by the blinded package.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "knight": {
+      "primary_source_url": "https://www.econlib.org/library/Knight/knRUP.html?chapter_num=9",
+      "evidence_scope": "DIRECT_ORIGINAL_TEXT_REPRODUCTION",
+      "consulted_location": "Part III, Chapter VII, distinction between measurable probability and estimates",
+      "observation_paraphrase": "Knight distinguishes quantifiable probability from uncertainty lacking a suitable homogeneous reference class.",
+      "verification_limit": "Historical conceptual background supplies no estimator for a software-model residual.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "ellsberg": {
+      "primary_source_url": "https://academic.oup.com/qje/article-abstract/75/4/643/1913802",
+      "evidence_scope": "PRIMARY_RECORD_ONLY_PAYWALLED_TEXT",
+      "consulted_location": "Publisher record and section-heading abstract",
+      "observation_paraphrase": "The publisher record identifies the original article and its uncertainty-versus-risk sections.",
+      "verification_limit": "The underlying choice experiments and argument were not freshly read; title/section headings do not establish full entailment.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "walley": {
+      "primary_source_url": "https://link.springer.com/book/10.1007/978-1-4899-3472-7",
+      "evidence_scope": "METADATA_AND_CATALOG_ONLY_BOOK_NOT_READ",
+      "consulted_location": "Cached publisher-deposited DOI metadata; Google Books catalog description",
+      "observation_paraphrase": "The book identity and broad topic of imprecise probabilities are established.",
+      "verification_limit": "The cited book pages explaining sets of probabilities/lower previsions were not consulted.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": [
+        "https://books.google.com/books/about/Statistical_Reasoning_with_Imprecise_Pro.html?id=-hbvAAAAMAAJ"
+      ]
+    },
+    "turing": {
+      "primary_source_url": "https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf",
+      "evidence_scope": "DIRECT_ORIGINAL_PAPER_EXCERPT",
+      "consulted_location": "Sections 8 and 11; original printed pages 246–248 and 259 onward",
+      "observation_paraphrase": "The argument excludes a general effective decision process for the specified arbitrary-machine problems.",
+      "verification_limit": "No application distribution, calibration target or positive probability of difficult instances is supplied.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "rice": {
+      "primary_source_url": "https://www.ams.org/journals/tran/1953-074-02/S0002-9947-1953-0053041-6/S0002-9947-1953-0053041-6.pdf#page=1",
+      "evidence_scope": "DIRECT_PUBLISHER_PAPER_EXCERPT",
+      "consulted_location": "Definitions and Corollary B, original pages 359 and 364–365",
+      "observation_paraphrase": "The paper proves a nontrivial extensional-property undecidability result and explicitly allows special methods for particular functions.",
+      "verification_limit": "The original presentation uses recursively enumerable sets; the usual partial-function formulation is a modern equivalent framing, not a quoted theorem statement.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "li": {
+      "primary_source_url": "https://link.springer.com/book/10.1007/978-0-387-49820-1",
+      "evidence_scope": "PRIMARY_BOOK_RECORD_ONLY_TEXT_NOT_READ",
+      "consulted_location": "Publisher book record/contents",
+      "observation_paraphrase": "The cited book and edition are identified.",
+      "verification_limit": "The definition itself is corroborated by Cilibrasi–Vitányi section IV; no full-book reading is claimed.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "cilibrasi": {
+      "primary_source_url": "https://homepages.cwi.nl/~paulv/papers/cluster.pdf",
+      "evidence_scope": "DIRECT_AUTHOR_CORRECTED_PAPER_EXCERPT",
+      "consulted_location": "Abstract and section IV, Background in Kolmogorov Complexity",
+      "observation_paraphrase": "Shortest-program complexity is noncomputable; practical compressors yield approximations used for normalized compression distance.",
+      "verification_limit": "NCD is not the package compressed/raw ratio or evidence for a security uncertainty scale.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "hindle": {
+      "primary_source_url": "https://softwareprocess.es/pubs/hindle2012ICSE.pdf",
+      "evidence_scope": "DIRECT_AUTHOR_PAPER_EXCERPT",
+      "consulted_location": "Original conference-paper abstract and introduction",
+      "observation_paraphrase": "The original paper evaluates source-code regularities using n-gram language models.",
+      "verification_limit": "Code regularity does not establish a Knightian-risk construct.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "mccabe": {
+      "primary_source_url": "https://wwwbroy.in.tum.de/lehre/vorlesungen/vse/WS2004/1976_mccabet_complexity_measure.pdf",
+      "evidence_scope": "DIRECT_ORIGINAL_PAPER_REPRODUCTION",
+      "consulted_location": "Abstract and section II graph definition",
+      "observation_paraphrase": "The complexity measure is based on program control-flow graphs and independent paths.",
+      "verification_limit": "A lexical keyword count divided by LOC is a distinct implementation, not validated cyclomatic complexity.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "halstead": {
+      "primary_source_url": "https://katalog.bibliothek.kit.edu/bib/1007714",
+      "evidence_scope": "PRIMARY_CATALOG_ONLY_BOOK_NOT_READ",
+      "consulted_location": "KIT catalog and Google Books metadata",
+      "observation_paraphrase": "The book identity is confirmed.",
+      "verification_limit": "No original book passage or equation page was read; the exact volume formula attribution remains unverified at primary-text level.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": [
+        "https://books.google.com/books/about/Elements_of_Software_Science.html?id=rRIpAQAAMAAJ"
+      ]
+    },
+    "harrison": {
+      "primary_source_url": "https://www.researchgate.net/publication/3187507_An_entropy-based_measure_of_software_complexity",
+      "evidence_scope": "DIRECT_AUTHOR_UPLOADED_PAPER_EXCERPT",
+      "consulted_location": "Author-uploaded original paper abstract/opening; uploader identified as Warren Harrison",
+      "observation_paraphrase": "The original paper constructs an operator-frequency distribution and applies entropy.",
+      "verification_limit": "It does not validate the present token vocabulary or normalization.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": [
+        "https://web.cecs.pdx.edu/~warren/vita/publications.html"
+      ]
+    },
+    "elemam": {
+      "primary_source_url": "https://www.researchgate.net/publication/3188171_The_confounding_effect_of_class_size_on_the_validity_of_object-oriented_metrics",
+      "evidence_scope": "DIRECT_AUTHOR_UPLOADED_ANTECEDENT_REPORT",
+      "consulted_location": "NRC report abstract and discussion, uploaded by coauthor Shesh Rai",
+      "observation_paraphrase": "The original research report documents size confounding in object-oriented metric/fault associations.",
+      "verification_limit": "The inspected file is the antecedent NRC report, not a full-text inspection of the final journal version; it does not prove that every size-adjusted association vanishes.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "zimmermann": {
+      "primary_source_url": "https://thomas-zimmermann.com/publications/files/zimmermann-esecfse-2009.pdf",
+      "evidence_scope": "DIRECT_AUTHOR_PAPER_EXCERPT",
+      "consulted_location": "Original paper abstract and introduction",
+      "observation_paraphrase": "The paper demonstrates difficulty transferring defect predictors across projects.",
+      "verification_limit": "This is supporting context, not a justification of the present repository-selection process.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "jimenez": {
+      "primary_source_url": "https://solar.cs.ucl.ac.uk/pdf/jimenez2019importance.pdf",
+      "evidence_scope": "DIRECT_AUTHOR_PAPER_EXCERPT",
+      "consulted_location": "Original paper abstract/opening",
+      "observation_paraphrase": "The paper compares vulnerability prediction under idealized and realistically available historical labels.",
+      "verification_limit": "It establishes relevance of label timing, not the correctness of this study event-to-file labels.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "garg": {
+      "primary_source_url": "https://link.springer.com/article/10.1007/s10664-022-10197-4",
+      "evidence_scope": "DIRECT_PUBLISHER_ABSTRACT_AND_INTRODUCTION",
+      "consulted_location": "Abstract and introduction of open-access article",
+      "observation_paraphrase": "The authors study prediction from noisy historical vulnerability data and delayed discovery.",
+      "verification_limit": "No reanalysis of that paper or validation of current CKU labels is implied.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "szz": {
+      "primary_source_url": "https://www.st.cs.uni-saarland.de/papers/msr2005/?lang=en",
+      "evidence_scope": "DIRECT_AUTHOR_PROJECT_ABSTRACT",
+      "consulted_location": "Original authors project abstract and contents",
+      "observation_paraphrase": "The method links fix records and version histories to locate earlier fix-inducing changes.",
+      "verification_limit": "A citation cannot establish that the current collector implements SZZ or that every co-changed file was vulnerable.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "diversevul": {
+      "primary_source_url": "https://people.eecs.berkeley.edu/~daw/papers/diversevul-raid23.pdf",
+      "evidence_scope": "DIRECT_AUTHOR_PAPER_EXCERPT",
+      "consulted_location": "Original paper abstract/opening",
+      "observation_paraphrase": "The released dataset has functions as its vulnerability examples.",
+      "verification_limit": "Its detector outcomes and labels are not interchangeable with file–snapshot future advisory-event observations.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "croft": {
+      "primary_source_url": "https://ieeexplore.ieee.org/document/10172650/",
+      "evidence_scope": "DIRECT_PUBLISHER_ABSTRACT",
+      "consulted_location": "Publisher abstract; author preprint abstract agrees",
+      "observation_paraphrase": "The study evaluates vulnerability-dataset quality and reports labeling and duplication problems.",
+      "verification_limit": "Abstract-level inspection supports the broad contextual claim, not every dataset-specific result.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": [
+        "https://arxiv.org/abs/2301.05456"
+      ]
+    },
+    "nvd": {
+      "primary_source_url": "https://nvd.nist.gov/developers",
+      "evidence_scope": "OFFICIAL_URL_ONLY_UNREADABLE_BODY",
+      "consulted_location": "Official developer endpoint and vulnerabilities endpoint opened; parsed bodies empty",
+      "observation_paraphrase": "The official NVD documentation endpoints were identified.",
+      "verification_limit": "No readable page body; this does not verify the study extract, fallback-date logic or collection vintage.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": [
+        "https://nvd.nist.gov/developers/vulnerabilities"
+      ]
+    },
+    "osv": {
+      "primary_source_url": "https://google.github.io/osv.dev/",
+      "evidence_scope": "DIRECT_OFFICIAL_DOCUMENTATION",
+      "consulted_location": "Introduction to OSV",
+      "observation_paraphrase": "The official documentation describes the OSV vulnerability ecosystem and known dependency vulnerabilities.",
+      "verification_limit": "The existence of a source does not establish retained historical records, extraction vintage or the current mapping rules.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "saito": {
+      "primary_source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432",
+      "evidence_scope": "DIRECT_PUBLISHER_FULL_TEXT_SECTIONS",
+      "consulted_location": "Abstract; sections on imbalance, PR baseline and PR interpolation",
+      "observation_paraphrase": "The paper motivates precision–recall evaluation under imbalance and discusses nonlinear PR interpolation.",
+      "verification_limit": "It is not a direct source for the package step-weighted noninterpolated AP formula; no such average-precision definition was located.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "brier": {
+      "primary_source_url": "https://journals.ametsoc.org/view/journals/mwre/78/1/1520-0493_1950_078_0001_vofeit_2_0_co_2.xml",
+      "evidence_scope": "PRIMARY_RECORD_ONLY_NO_ABSTRACT",
+      "consulted_location": "Publisher original-article record",
+      "observation_paraphrase": "The original article identity is established.",
+      "verification_limit": "No original scoring-equation passage was read; official software documentation independently states the squared probability-loss convention.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "guo": {
+      "primary_source_url": "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf",
+      "evidence_scope": "DIRECT_PUBLISHER_PAPER_EXCERPT",
+      "consulted_location": "Abstract, introduction and section 2 calibration definitions",
+      "observation_paraphrase": "The paper illustrates accurate yet miscalibrated networks and defines confidence calibration.",
+      "verification_limit": "Its examples concern neural networks and use equal-width probability bins; the current equal-frequency bins are a disclosed adaptation.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": [
+        "https://proceedings.mlr.press/v70/guo17a.html"
+      ]
+    },
+    "delong": {
+      "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/3203132/",
+      "evidence_scope": "DIRECT_ORIGINAL_ABSTRACT_IN_NLM",
+      "consulted_location": "Original article abstract",
+      "observation_paraphrase": "The method compares correlated ROC areas for tests applied to the same individuals.",
+      "verification_limit": "The abstract does not establish valid cluster handling for repeated files/events or validate the study resampling design.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "cameron2008": {
+      "primary_source_url": "https://www.nber.org/papers/t0344",
+      "evidence_scope": "DIRECT_AUTHOR_WORKING_PAPER_ABSTRACT",
+      "consulted_location": "Authors NBER working-paper abstract linked to the published version",
+      "observation_paraphrase": "The paper warns about few-cluster inference and studies bootstrap-t refinements.",
+      "verification_limit": "It does not certify ordinary percentile intervals or connected-component resampling in this application.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "holm": {
+      "primary_source_url": "https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf#page=2",
+      "evidence_scope": "DIRECT_ORIGINAL_PAPER_SCAN",
+      "consulted_location": "Abstract, section 2 procedure and theorem 1",
+      "observation_paraphrase": "The step-down procedure controls familywise rejection error for a specified family when its input tests are valid.",
+      "verification_limit": "Separate selected families do not jointly repair earlier outcome-dependent exploration.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "shannon": {
+      "primary_source_url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+      "evidence_scope": "DIRECT_ORIGINAL_PAPER_REPRODUCTION",
+      "consulted_location": "Section 6 discrete entropy definition",
+      "observation_paraphrase": "The paper defines entropy from a discrete probability distribution.",
+      "verification_limit": "The package token vocabulary and normalization remain study-specific; lexical entropy is not security-event uncertainty.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "cameron2011": {
+      "primary_source_url": "https://faculty.econ.ucdavis.edu/faculty/cameron/research/JBESpaper2009version.pdf",
+      "evidence_scope": "DIRECT_AUTHOR_PREPUBLICATION_MANUSCRIPT",
+      "consulted_location": "Introduction and small-cluster discussion, particularly section 2",
+      "observation_paraphrase": "The manuscript describes multiway cluster inference and cautions about limited clusters.",
+      "verification_limit": "The consulted author version predates the final journal publication. Its sandwich estimator is not the package connected-component bootstrap.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "sklearn_ap": {
+      "primary_source_url": "https://scikit-learn.org/1.8/modules/generated/sklearn.metrics.average_precision_score.html",
+      "evidence_scope": "DIRECT_OFFICIAL_VERSIONED_SOFTWARE_DOCUMENTATION",
+      "consulted_location": "API definition and interpolation note, scikit-learn 1.8",
+      "observation_paraphrase": "The official documentation defines AP with recall-increment weights and distinguishes it from trapezoidal area.",
+      "verification_limit": "This is an additional method source proposed for a citation repair; it is not already in the supplied bibliography.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "sklearn_brier": {
+      "primary_source_url": "https://scikit-learn.org/1.8/modules/generated/sklearn.metrics.brier_score_loss.html",
+      "evidence_scope": "DIRECT_OFFICIAL_VERSIONED_SOFTWARE_DOCUMENTATION",
+      "consulted_location": "API definition and Notes, scikit-learn 1.8",
+      "observation_paraphrase": "The official documentation gives the mean squared probability error and binary half-scaling convention.",
+      "verification_limit": "This corroborates the method but does not replace a full-text verification of the cited original Brier article.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    },
+    "user_article": {
+      "primary_source_url": "https://ijrcom.org/index.php/ijrc/article/view/192",
+      "evidence_scope": "DIRECT_USER_SUPPLIED_PUBLISHER_ABSTRACT",
+      "consulted_location": "Abstract, sentence distinguishing empirical proxy claims from undecidability",
+      "observation_paraphrase": "The abstract distinguishes economic materiality and usable structural proxies as empirical hypotheses beyond undecidability.",
+      "verification_limit": "This is user-supplied external context only. It is not identified with anonymized reference [3], and no author identity is exported here.",
+      "checked_date": "2026-12-12",
+      "additional_source_urls": []
+    }
+  },
+  "citation_assessments": {
+    "Manuscript_Revised_Anonymous|P0011|1": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Complexity, churn and developer activity have been examined as vulnerability predictors.",
+      "claim_assessment": "The original abstract directly supports this narrow literature statement; it does not establish CKU validity.",
+      "recommended_action": "Retain the scoped background claim.",
+      "source_keys": [
+        "shin"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 1,
+      "expected_context_sha256": "85839932e77127065abeb1baf1c831d9c80a5357559c03bc313a986c04fb9add",
+      "intended_work_key": "shin",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0011|2": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Practical deployment studies found limitations in actionable file-level predictions.",
+      "claim_assessment": "The author abstract directly supports the reported deployment limitation.",
+      "recommended_action": "Retain; avoid transporting those performance results to the present data.",
+      "source_keys": [
+        "morrison"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 2,
+      "expected_context_sha256": "85839932e77127065abeb1baf1c831d9c80a5357559c03bc313a986c04fb9add",
+      "intended_work_key": "morrison",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0012|3": {
+      "claim_type": "stronger_inference",
+      "content_support_status": "UNVERIFIED_ANONYMIZED_SOURCE",
+      "claim_under_review": "CKU holds that general analysis limits leave security risk that historical telemetry cannot convert into a calibrated probability.",
+      "claim_assessment": "The anonymized source cannot be identified or read from this entry. The causal bridge from a general undecidability result to a nonzero distribution-specific calibration deficit is not established by the cited theorem literature.",
+      "recommended_action": "Keep this explicitly an asserted research hypothesis; provide the full blinded/editor-only source through the journal process and derive the probabilistic bridge if maintaining a theorem-level claim.",
+      "source_keys": [
+        "anon"
+      ],
+      "adjacent_inference_issue": "P0021 says P1–P3 would follow if opacity tracked CKU. The needed distribution, learning-target and measurement assumptions are not derived; failed tests do not by themselves establish theoretical falsification.",
+      "review_priority": "major",
+      "original_row_number": 3,
+      "expected_context_sha256": "3dca267e869c23a094e8e077cba6acd868edc829c0093827de8e284acafde742",
+      "intended_work_key": "anon",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "UNVERIFIED_ANONYMIZED_SOURCE"
+    },
+    "Manuscript_Revised_Anonymous|P0018|4": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Knight distinguishes measurable risk from uncertainty not represented in the same way.",
+      "claim_assessment": "The inspected original chapter supports this conceptual distinction, without identifying classifier errors as Knightian uncertainty.",
+      "recommended_action": "Retain the restriction already stated in the paragraph.",
+      "source_keys": [
+        "knight"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 4,
+      "expected_context_sha256": "ef3af0f2c77c1e390f952101da1904a6779b0b258e8a326ea3f6fc38fa3e0213",
+      "intended_work_key": "knight",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0018|5": {
+      "claim_type": "general_background",
+      "content_support_status": "NOT_FULLY_VERIFIED_SOURCE_TEXT",
+      "claim_under_review": "Ellsberg concerns choices when probabilities are insufficiently specified.",
+      "claim_assessment": "The claim is consistent with the identified work, but only the publisher record and section headings were read; no full-text entailment pass is claimed.",
+      "recommended_action": "Author should verify the cited passage and add a page locator if the distinction is central.",
+      "source_keys": [
+        "ellsberg"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "low",
+      "original_row_number": 5,
+      "expected_context_sha256": "ef3af0f2c77c1e390f952101da1904a6779b0b258e8a326ea3f6fc38fa3e0213",
+      "intended_work_key": "ellsberg",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "NOT_FULLY_VERIFIED_SOURCE_TEXT"
+    },
+    "Manuscript_Revised_Anonymous|P0018|6": {
+      "claim_type": "general_background",
+      "content_support_status": "NOT_FULLY_VERIFIED_SOURCE_TEXT",
+      "claim_under_review": "Imprecise probabilities represent sets of assessments rather than a single distribution.",
+      "claim_assessment": "Book identity and topic are confirmed. The relevant primary-book representation result was not inspected, so title/metadata are insufficient to mark the substantive claim verified.",
+      "recommended_action": "Verify the specific book section; distinguish a credal representation from claims about unknowable software risk.",
+      "source_keys": [
+        "walley"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "low",
+      "original_row_number": 6,
+      "expected_context_sha256": "ef3af0f2c77c1e390f952101da1904a6779b0b258e8a326ea3f6fc38fa3e0213",
+      "intended_work_key": "walley",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "NOT_FULLY_VERIFIED_SOURCE_TEXT"
+    },
+    "Manuscript_Revised_Anonymous|P0019|7": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Turing establishes limits on effective computation.",
+      "claim_assessment": "The original undecidability argument supports the narrow statement. The paragraph correctly excludes distribution-specific risk and error bounds from its scope.",
+      "recommended_action": "Retain the qualifications; explicitly label the later proxy predictions as additional empirical assumptions.",
+      "source_keys": [
+        "turing"
+      ],
+      "adjacent_inference_issue": "Adjacent P0021 requires separate assumptions to turn opacity tracking into P1–P3; neither theorem gives a probability mass or a necessary improvement in these empirical endpoints.",
+      "review_priority": "major",
+      "original_row_number": 7,
+      "expected_context_sha256": "69d2ce0ee30b31831f3a1fb11017d6dd8bda43d5da61f2d99c95b103dd6e98dd",
+      "intended_work_key": "turing",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0019|8": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Rice concerns nontrivial extensional semantic properties, with restricted/specific cases distinguished.",
+      "claim_assessment": "The original nontrivial-class result and its explicit allowance for special methods support the stated limitation. The cited modern function-based wording should not be read as a verbatim theorem formulation.",
+      "recommended_action": "Keep arbitrary-program and extensional scope explicit; no inference to a positive calibrated-risk residual follows without extra assumptions.",
+      "source_keys": [
+        "rice"
+      ],
+      "adjacent_inference_issue": "Adjacent P0021 requires separate assumptions to turn opacity tracking into P1–P3; neither theorem gives a probability mass or a necessary improvement in these empirical endpoints.",
+      "review_priority": "major",
+      "original_row_number": 8,
+      "expected_context_sha256": "69d2ce0ee30b31831f3a1fb11017d6dd8bda43d5da61f2d99c95b103dd6e98dd",
+      "intended_work_key": "rice",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0020|9": {
+      "claim_type": "general_background",
+      "content_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION",
+      "claim_under_review": "Kolmogorov complexity is a shortest-description quantity and practical compressor lengths are not exact measurements.",
+      "claim_assessment": "The cited book record was read, not the book passage. Cilibrasi–Vitányi section IV independently supports the basic definition and approximation distinction.",
+      "recommended_action": "Verify a book section/page; retain the explicit non-equivalence to the empirical ratio.",
+      "source_keys": [
+        "li",
+        "cilibrasi"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 9,
+      "expected_context_sha256": "13a228fc4b3677892257eebb9135e7551924f2fa45c4947769e3b97afb37223a",
+      "intended_work_key": "li",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION"
+    },
+    "Manuscript_Revised_Anonymous|P0020|10": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Compression methods can provide useful summaries of regularity.",
+      "claim_assessment": "The corrected author paper supports compression-based similarity analysis, not the present ratio as a security uncertainty scale.",
+      "recommended_action": "Retain the proxy limitation and avoid identifying NCD with compressed/raw length.",
+      "source_keys": [
+        "cilibrasi"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 10,
+      "expected_context_sha256": "13a228fc4b3677892257eebb9135e7551924f2fa45c4947769e3b97afb37223a",
+      "intended_work_key": "cilibrasi",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0020|11": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Hindle et al. demonstrated source-code regularity with language models.",
+      "claim_assessment": "The original conference abstract directly supports the n-gram regularity statement.",
+      "recommended_action": "Retain; source-code predictability is not evidence that the CKU construct has been measured.",
+      "source_keys": [
+        "hindle"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 11,
+      "expected_context_sha256": "13a228fc4b3677892257eebb9135e7551924f2fa45c4947769e3b97afb37223a",
+      "intended_work_key": "hindle",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0023|12": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "McCabe is an antecedent control-flow measure, while this package uses adapted heuristics.",
+      "claim_assessment": "The original graph-based definition supports the antecedent citation. The paragraph correctly says this does not validate a keyword-density adaptation.",
+      "recommended_action": "Preserve that caveat and the distinct names for the implemented feature.",
+      "source_keys": [
+        "mccabe"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 12,
+      "expected_context_sha256": "2ed5a928c0a2eb6e7384a09646411a5c0405befd069f9ae8bb8198c2725d1134",
+      "intended_work_key": "mccabe",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0023|13": {
+      "claim_type": "method_attribution",
+      "content_support_status": "NOT_FULLY_VERIFIED_SOURCE_TEXT",
+      "claim_under_review": "Halstead software-science measures are a structural antecedent.",
+      "claim_assessment": "The original book identity is checked, but no substantive book passage was read. The package formula cannot be validated from catalog metadata.",
+      "recommended_action": "Verify an original-book passage before calling a formula a Halstead implementation.",
+      "source_keys": [
+        "halstead"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "low",
+      "original_row_number": 13,
+      "expected_context_sha256": "2ed5a928c0a2eb6e7384a09646411a5c0405befd069f9ae8bb8198c2725d1134",
+      "intended_work_key": "halstead",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "NOT_FULLY_VERIFIED_SOURCE_TEXT"
+    },
+    "Manuscript_Revised_Anonymous|P0023|14": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Harrison proposed an entropy-based software measure.",
+      "claim_assessment": "The author-uploaded original abstract supports this antecedent; its operators and formulation need not equal the package token entropy.",
+      "recommended_action": "Retain the adaptation caveat.",
+      "source_keys": [
+        "harrison"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 14,
+      "expected_context_sha256": "2ed5a928c0a2eb6e7384a09646411a5c0405befd069f9ae8bb8198c2725d1134",
+      "intended_work_key": "harrison",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0023|15": {
+      "claim_type": "general_background",
+      "content_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION",
+      "claim_under_review": "Size can confound associations between object-oriented metrics and defect outcomes.",
+      "claim_assessment": "The authors antecedent research report directly supports the narrow can-confound statement. The final journal version was not read in full.",
+      "recommended_action": "Retain the scoped claim; do not generalize the report to every metric or every repository.",
+      "source_keys": [
+        "elemam"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 15,
+      "expected_context_sha256": "2ed5a928c0a2eb6e7384a09646411a5c0405befd069f9ae8bb8198c2725d1134",
+      "intended_work_key": "elemam",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION"
+    },
+    "Manuscript_Revised_Anonymous|P0023|16": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Cross-project prediction is affected by differences between fitting and evaluation projects.",
+      "claim_assessment": "The authors paper supports the transfer difficulty. It supplies motivation, not validation of the present selected holdout.",
+      "recommended_action": "Retain and keep the exposed-holdout limitation explicit.",
+      "source_keys": [
+        "zimmermann"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 16,
+      "expected_context_sha256": "2ed5a928c0a2eb6e7384a09646411a5c0405befd069f9ae8bb8198c2725d1134",
+      "intended_work_key": "zimmermann",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0024|17": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Realistic vulnerability labeling affects prediction evaluation.",
+      "claim_assessment": "The original paper abstract directly compares idealized and realistically available labels.",
+      "recommended_action": "Retain; separate that result from the accuracy of this package labels.",
+      "source_keys": [
+        "jimenez"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 17,
+      "expected_context_sha256": "ae8cd6e0c21ace7bf99e4ce2149b45c8c21af763d47eec5fe0ff7940a14f3db9",
+      "intended_work_key": "jimenez",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0024|18": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Garg et al. studied prediction using noisy historical data.",
+      "claim_assessment": "The publisher abstract/introduction supports the claim and delayed-discovery mechanism.",
+      "recommended_action": "Retain; do not infer a quantified label-noise rate for the present study from this source.",
+      "source_keys": [
+        "garg"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 18,
+      "expected_context_sha256": "ae8cd6e0c21ace7bf99e4ce2149b45c8c21af763d47eec5fe0ff7940a14f3db9",
+      "intended_work_key": "garg",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0024|19": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Fixing-commit involvement differs from SZZ-style tracing of earlier introducing changes.",
+      "claim_assessment": "The original authors abstract describes tracing fix-inducing changes from version and bug archives. The present label interpretation also requires the package implementation, not this citation alone.",
+      "recommended_action": "Keep the distinction; retain a concrete collector/code pointer for the package behavior.",
+      "source_keys": [
+        "szz"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 19,
+      "expected_context_sha256": "ae8cd6e0c21ace7bf99e4ce2149b45c8c21af763d47eec5fe0ff7940a14f3db9",
+      "intended_work_key": "szz",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0025|20": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "DiverseVul is a function-level vulnerability dataset.",
+      "claim_assessment": "The original paper abstract directly establishes the function-level unit. The paper correctly avoids treating its labels as interchangeable with future file events.",
+      "recommended_action": "Retain the stated unit and comparison restriction.",
+      "source_keys": [
+        "diversevul"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 20,
+      "expected_context_sha256": "107811e7a0c50fc4ea0d1f9a272f8acc4601f7b4cb43c4eada4f62b65eabe5ac",
+      "intended_work_key": "diversevul",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0025|21": {
+      "claim_type": "general_background",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Croft et al. report vulnerability-dataset quality problems.",
+      "claim_assessment": "The publisher abstract directly supports the broad claim about label and duplicate-data concerns.",
+      "recommended_action": "Retain without importing the source rates into the present dataset.",
+      "source_keys": [
+        "croft"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 21,
+      "expected_context_sha256": "107811e7a0c50fc4ea0d1f9a272f8acc4601f7b4cb43c4eada4f62b65eabe5ac",
+      "intended_work_key": "croft",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0036|22": {
+      "claim_type": "general_background",
+      "content_support_status": "NOT_FULLY_VERIFIED_SOURCE_TEXT",
+      "claim_under_review": "NVD is an advisory source used by the collector.",
+      "claim_assessment": "The official endpoint was identified but no body was readable. A documentation citation alone cannot prove the study actually collected and retained the claimed historical records.",
+      "recommended_action": "Keep the source name, but verify the extraction from retained collector logs/snapshots and code; preserve the access-date caveat.",
+      "source_keys": [
+        "nvd"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "medium",
+      "original_row_number": 22,
+      "expected_context_sha256": "20f95438ac1a0c0ca8cccfe2349869034aa8952ac8a9bbf858625fe804ca43f8",
+      "intended_work_key": "nvd",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "NOT_FULLY_VERIFIED_SOURCE_TEXT"
+    },
+    "Manuscript_Revised_Anonymous|P0036|23": {
+      "claim_type": "general_background",
+      "content_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION",
+      "claim_under_review": "The OSV ecosystem is another advisory source used by the collector.",
+      "claim_assessment": "Official documentation supports source identity. The study-specific extraction and event-mapping behavior require repository evidence rather than the documentation citation.",
+      "recommended_action": "Preserve the vintage limitation and link an extraction manifest when available.",
+      "source_keys": [
+        "osv"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 23,
+      "expected_context_sha256": "20f95438ac1a0c0ca8cccfe2349869034aa8952ac8a9bbf858625fe804ca43f8",
+      "intended_work_key": "osv",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION"
+    },
+    "Manuscript_Revised_Anonymous|P0050|24": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Precision–recall summaries are relevant under rare positives.",
+      "claim_assessment": "The original article supports the imbalance motivation. The preceding exact AP convention is better attributed separately to the implemented metric documentation.",
+      "recommended_action": "Retain Saito–Rehmsmeier for motivation; optionally add the versioned AP method source at the formula.",
+      "source_keys": [
+        "saito",
+        "sklearn_ap"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 24,
+      "expected_context_sha256": "ae32cc6f2498f64facd28b33abe4cb083e16b6e7fc23de371bd5e38fb7176d00",
+      "intended_work_key": "saito",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0051|25": {
+      "claim_type": "method_attribution",
+      "content_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION",
+      "claim_under_review": "Probability forecasts are scored with the Brier score.",
+      "claim_assessment": "The original Brier identity is established, but its text was not read. Official versioned metric documentation corroborates the squared-probability-error convention and binary scaling.",
+      "recommended_action": "Retain the historical citation, add a formula/implementation source if useful, and do not claim a fresh full-text original-article verification.",
+      "source_keys": [
+        "brier",
+        "sklearn_brier"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 25,
+      "expected_context_sha256": "9291a036f0693f2cd978d6d5ee1457d4e404f4697079c1123d011444014d118b",
+      "intended_work_key": "brier",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION"
+    },
+    "Manuscript_Revised_Anonymous|P0051|26": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Good classification performance does not ensure calibration.",
+      "claim_assessment": "Guo et al. give direct calibration definitions and examples of more accurate yet miscalibrated networks. Their binning uses equal-width intervals; the package equal-frequency bins are a disclosed adaptation.",
+      "recommended_action": "Keep the general example and explicit binning choice; this citation does not guarantee ECE validity with sparse positives.",
+      "source_keys": [
+        "guo"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 26,
+      "expected_context_sha256": "9291a036f0693f2cd978d6d5ee1457d4e404f4697079c1123d011444014d118b",
+      "intended_work_key": "guo",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0056|27": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "DeLong compares correlated ROC curves but ordinary row-level use does not address these clusters.",
+      "claim_assessment": "The original abstract supports paired ROC covariance for tests on the same individuals. The manuscript appropriately avoids treating this as a repeated-file cluster solution.",
+      "recommended_action": "Retain the limitation; the alternative resampling design needs its own assumptions.",
+      "source_keys": [
+        "delong"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 27,
+      "expected_context_sha256": "af27029a380a9c45269205a21b81dd5a3a3bb7cb15cc796f2da8270a0dd2fadf",
+      "intended_work_key": "delong",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Manuscript_Revised_Anonymous|P0056|28": {
+      "claim_type": "method_attribution",
+      "content_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION",
+      "claim_under_review": "Few-cluster inference can be unreliable despite many observations.",
+      "claim_assessment": "The authors working-paper abstract supports the warning. Its bootstrap-t refinements do not certify the study percentile intervals or score-swap tests.",
+      "recommended_action": "Keep the warning and identify the exact resampling method separately.",
+      "source_keys": [
+        "cameron2008"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 28,
+      "expected_context_sha256": "af27029a380a9c45269205a21b81dd5a3a3bb7cb15cc796f2da8270a0dd2fadf",
+      "intended_work_key": "cameron2008",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION"
+    },
+    "Manuscript_Revised_Anonymous|P0057|29": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Holm adjustment controls the stated families under their assumptions, not all prior exploration.",
+      "claim_assessment": "The original procedure and theorem support familywise control with valid input tests. The disclosed caveats are appropriate; the specific family counts and implementation are checked in Task D, not inferred from Holm.",
+      "recommended_action": "Retain the restricted claim; avoid implying joint error control over all historical choices.",
+      "source_keys": [
+        "holm"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "none",
+      "original_row_number": 29,
+      "expected_context_sha256": "057674f71d8e8538376560134f36a9d2cbb0b79b94b03324f5bf1e46bce1e25d",
+      "intended_work_key": "holm",
+      "supplement_mapping_status": "not_applicable",
+      "claim_support_status": "SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Supplementary_Methods_and_Results|P0008|1": {
+      "claim_type": "method_attribution",
+      "content_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION",
+      "claim_under_review": "Advisory-linked fixing-commit involvement is not verified vulnerability introduction or code vulnerability.",
+      "claim_assessment": "The intended SZZ source helps distinguish tracing to introducing changes from mere fix involvement. It cannot itself certify this collector or the absence of vulnerabilities in unmatched files.",
+      "recommended_action": "Restore the local bibliography and keep collector/label provenance tied to package evidence.",
+      "source_keys": [
+        "szz"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 30,
+      "expected_context_sha256": "7425da0c98cdf67bc338ce9cb7d2a482975778cd906f542b2820775953f13965",
+      "intended_work_key": "szz",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | PARTIAL_SOURCE_OR_SCOPE_VERIFICATION"
+    },
+    "Supplementary_Methods_and_Results|P0017|2": {
+      "claim_type": "method_attribution",
+      "content_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION",
+      "claim_under_review": "Practical compression is a regularity proxy, not exact Kolmogorov complexity or an established uncertainty scale.",
+      "claim_assessment": "The book itself was not read; Cilibrasi–Vitányi independently supports the approximation distinction. Compressor levels and observed ratio counts require package evidence.",
+      "recommended_action": "Restore the local bibliography and verify a book passage.",
+      "source_keys": [
+        "li",
+        "cilibrasi"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 31,
+      "expected_context_sha256": "065e2668f8eb085495b18a482f6c085f85ee961d553687e96567326fd475c11c",
+      "intended_work_key": "li",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | PARTIAL_SOURCE_OR_SCOPE_VERIFICATION"
+    },
+    "Supplementary_Methods_and_Results|P0017|3": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Practical compression does not establish a Knightian uncertainty scale.",
+      "claim_assessment": "The intended compression paper supports the distinction between computable approximations and ideal algorithmic quantities; it does not validate CKU.",
+      "recommended_action": "Restore the bibliography and retain the ratio-versus-distance distinction.",
+      "source_keys": [
+        "cilibrasi"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 32,
+      "expected_context_sha256": "065e2668f8eb085495b18a482f6c085f85ee961d553687e96567326fd475c11c",
+      "intended_work_key": "cilibrasi",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Supplementary_Methods_and_Results|P0018|4": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Token entropy follows Shannon while vocabulary/normalization are implementation-specific.",
+      "claim_assessment": "The original discrete entropy definition supports the base functional. Tokenization and normalization are additional choices and require their own specification.",
+      "recommended_action": "Restore the missing Shannon reference; retain the explicit implementation qualification.",
+      "source_keys": [
+        "shannon"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 33,
+      "expected_context_sha256": "483f9146148dcc07ab1676b89a9a4052c211078d84a7ccc2158023b72ee141e2",
+      "intended_work_key": "shannon",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Supplementary_Methods_and_Results|P0020|5": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "The decision density is not a control-flow-graph cyclomatic number.",
+      "claim_assessment": "The original McCabe graph definition supports this distinction. The regex and divisor are package definitions, not claims drawn from McCabe.",
+      "recommended_action": "Restore the bibliography and preserve the non-equivalence statement.",
+      "source_keys": [
+        "mccabe"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 34,
+      "expected_context_sha256": "cbca43e1043074f0072c9574e43f92932d3771a92df8d5fcb58a6bbb741dc8bf",
+      "intended_work_key": "mccabe",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Supplementary_Methods_and_Results|P0023|6": {
+      "claim_type": "method_attribution",
+      "content_support_status": "NOT_FULLY_VERIFIED_SOURCE_TEXT",
+      "claim_under_review": "The package lexical volume differs from Halstead volume N log₂(η).",
+      "claim_assessment": "The specific original-book formula was not consulted. The distinction is plausible, but catalog metadata are insufficient to declare equation-level source verification.",
+      "recommended_action": "Restore the local reference and verify the exact formula against an original-book page; do not change the reported values.",
+      "source_keys": [
+        "halstead"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 35,
+      "expected_context_sha256": "1ffc273ab23f91feb5562872a3bd91e8b5c39826d2297ce5a315f1b040f8a582",
+      "intended_work_key": "halstead",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | NOT_FULLY_VERIFIED_SOURCE_TEXT"
+    },
+    "Supplementary_Methods_and_Results|P0045|7": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SOURCE_PLACEMENT_NEEDS_REPAIR",
+      "claim_under_review": "The exact step-weighted AP formula is not a trapezoidal area.",
+      "claim_assessment": "The intended Saito–Rehmsmeier paper discusses PR evaluation and nonlinear interpolation, not this exact noninterpolated AP implementation. The formula is directly supported by versioned scikit-learn documentation.",
+      "recommended_action": "Restore the local bibliography; add/cite the versioned metric documentation at the AP formula, keeping Saito–Rehmsmeier for imbalance motivation.",
+      "source_keys": [
+        "saito",
+        "sklearn_ap"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 36,
+      "expected_context_sha256": "91bfe1d4aa602ddb1830c94e95c0b74b41298bd7e7b77dff44ffd9b6079171b3",
+      "intended_work_key": "saito",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | SOURCE_PLACEMENT_NEEDS_REPAIR"
+    },
+    "Supplementary_Methods_and_Results|P0049|8": {
+      "claim_type": "method_attribution",
+      "content_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION",
+      "claim_under_review": "Brier scoring evaluates the full probability forecast.",
+      "claim_assessment": "The original Brier text was not read; current official documentation corroborates squared probability scoring. The ECE tie conventions, oracle construction and exported metric counts are separate package claims.",
+      "recommended_action": "Restore the bibliography; preserve the formula and binary convention and cite the implementation where appropriate.",
+      "source_keys": [
+        "brier",
+        "sklearn_brier"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 37,
+      "expected_context_sha256": "61c1697b03ed1343d7a90ff2af012b4debae47c874b2269da097b80c8ee62bf3",
+      "intended_work_key": "brier",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | PARTIAL_SOURCE_OR_SCOPE_VERIFICATION"
+    },
+    "Supplementary_Methods_and_Results|P0054|9": {
+      "claim_type": "method_attribution",
+      "content_support_status": "SUPPORTED_IN_STATED_SCOPE",
+      "claim_under_review": "Holm is applied in disclosed families and cannot repair historical selection.",
+      "claim_assessment": "The original step-down theorem supports the familywise-method attribution, conditional on valid tests; it does not supply the package score-swap exchangeability assumption.",
+      "recommended_action": "Restore the bibliography and maintain separate statements of test and multiplicity assumptions.",
+      "source_keys": [
+        "holm"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 38,
+      "expected_context_sha256": "1d5d8d40968526df6ad2b7d883acee7ffbc6ab6a3e7a65efd85ace2bd90d5565",
+      "intended_work_key": "holm",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | SUPPORTED_IN_STATED_SCOPE"
+    },
+    "Supplementary_Methods_and_Results|P0054|10": {
+      "claim_type": "method_attribution",
+      "content_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION",
+      "claim_under_review": "Few-cluster inference remains fragile.",
+      "claim_assessment": "The authors antecedent working-paper abstract supports the warning; it is not a certificate for this resampling scheme.",
+      "recommended_action": "Restore the local bibliography and retain the limitation.",
+      "source_keys": [
+        "cameron2008"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 39,
+      "expected_context_sha256": "1d5d8d40968526df6ad2b7d883acee7ffbc6ab6a3e7a65efd85ace2bd90d5565",
+      "intended_work_key": "cameron2008",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | PARTIAL_SOURCE_OR_SCOPE_VERIFICATION"
+    },
+    "Supplementary_Methods_and_Results|P0054|11": {
+      "claim_type": "method_attribution",
+      "content_support_status": "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION",
+      "claim_under_review": "Few-cluster inference remains fragile despite multiple dependence structures.",
+      "claim_assessment": "The authors prepublication multiway-clustering manuscript supports the warning. Connected-component resampling is not its multiway sandwich estimator.",
+      "recommended_action": "Restore the local bibliography and avoid claiming implementation of the cited estimator.",
+      "source_keys": [
+        "cameron2011"
+      ],
+      "adjacent_inference_issue": "",
+      "review_priority": "major",
+      "original_row_number": 40,
+      "expected_context_sha256": "1d5d8d40968526df6ad2b7d883acee7ffbc6ab6a3e7a65efd85ace2bd90d5565",
+      "intended_work_key": "cameron2011",
+      "supplement_mapping_status": "PROPOSED_RECOVERY_FROM_PRIOR_LOCAL_REFERENCE_AUDIT; supplied bibliography remains absent",
+      "claim_support_status": "MISSING_BIBLIOGRAPHY | PARTIAL_SOURCE_OR_SCOPE_VERIFICATION"
+    }
+  },
+  "related_uncited_context": [
+    {
+      "document": "Manuscript_Revised_Anonymous",
+      "location": "P0021",
+      "source_keys": [
+        "turing",
+        "rice"
+      ],
+      "issue": "No derivation makes P1–P3 necessary consequences of opacity tracking a non-identifiable CKU residual. Missing assumptions include the operational outcome distribution, probability-calibration target, identification of residual uncertainty, and how an opacity intervention changes that target. The study can test an explicitly stated proxy hypothesis, not settle the computability theorem."
+    }
+  ],
+  "external_context_not_reference_identity": {
+    "source_key": "user_article",
+    "identity_with_anonymized_reference_3": "NOT_ASSUMED",
+    "use": "Additional user-provided context only: its abstract also separates empirical proxy claims from undecidability. This does not resolve anonymized source identity or editor receipt."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "url": "https://api.crossref.org/works/10.1145%2F1083142.1083147",
+  "retrieved_at_utc": "2026-12-12T11:48:28.412979+00:00",
+  "response_sha256": "7026d5106f07c6029a973121dc4c0e8263b489c1dad7bddb898b915a202bf037",
+  "metadata": {
+    "DOI": "10.1145/1083142.1083147",
+    "title": [
+      "When do changes induce fixes?"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Jacek",
+        "family": "Śliwerski",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thomas",
+        "family": "Zimmermann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andreas",
+        "family": "Zeller",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Proceedings of the 2005 international workshop on Mining software repositories  - MSR '05"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "page": "1-5",
+    "URL": "https://doi.org/10.1145/1083142.1083147",
+    "publisher": "ACM Press",
+    "type": "proceedings-article"
+  }
+}

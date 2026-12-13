@@ -1,0 +1,75 @@
+{
+  "url": "https://api.crossref.org/works/10.2307%2F2531595",
+  "retrieved_at_utc": "2026-12-12T11:48:36.254424+00:00",
+  "response_sha256": "6af6b30d8c054fe4be89d34f7d798669d643dcbfb867d69c75486c196d792998",
+  "metadata": {
+    "DOI": "10.2307/2531595",
+    "title": [
+      "Comparing the Areas under Two or More Correlated Receiver Operating Characteristic Curves: A Nonparametric Approach"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Elizabeth R.",
+        "family": "DeLong",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David M.",
+        "family": "DeLong",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel L.",
+        "family": "Clarke-Pearson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Biometrics"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1988,
+          9
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1988,
+          9
+        ]
+      ]
+    },
+    "volume": "44",
+    "issue": "3",
+    "page": "837",
+    "URL": "https://doi.org/10.2307/2531595",
+    "publisher": "JSTOR",
+    "type": "journal-article"
+  }
+}

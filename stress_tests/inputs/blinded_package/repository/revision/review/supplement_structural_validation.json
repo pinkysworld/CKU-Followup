@@ -1,0 +1,64 @@
+{
+  "body_words": 3230,
+  "citation_keys": [
+    "brier1950",
+    "cameron2008",
+    "cameron2011",
+    "cilibrasi2005",
+    "halstead1977",
+    "holm1979",
+    "li2008",
+    "mccabe1976",
+    "saito2015",
+    "shannon1948",
+    "sliwerski2005"
+  ],
+  "unknown_keys": [],
+  "explicit_result_paths_checked": 14,
+  "missing_result_paths": [],
+  "tables": {
+    "SUPP_TABLE_1": {
+      "rows": 16,
+      "columns": 7,
+      "width_inches": 6.5
+    },
+    "SUPP_TABLE_2": {
+      "rows": 26,
+      "columns": 4,
+      "width_inches": 6.5
+    },
+    "SUPP_TABLE_3": {
+      "rows": 3,
+      "columns": 5,
+      "width_inches": 6.5
+    },
+    "SUPP_TABLE_4": {
+      "rows": 8,
+      "columns": 7,
+      "width_inches": 6.5
+    },
+    "SUPP_TABLE_5": {
+      "rows": 8,
+      "columns": 7,
+      "width_inches": 6.5
+    },
+    "SUPP_TABLE_6": {
+      "rows": 2,
+      "columns": 6,
+      "width_inches": 6.5
+    }
+  },
+  "figure_placeholders": [
+    "{{FIGURE_S1}}",
+    "{{FIGURE_S2}}"
+  ],
+  "table_placeholders": [
+    "{{SUPP_TABLE_1}}",
+    "{{SUPP_TABLE_2}}",
+    "{{SUPP_TABLE_3}}",
+    "{{SUPP_TABLE_4}}",
+    "{{SUPP_TABLE_5}}",
+    "{{SUPP_TABLE_6}}"
+  ],
+  "template_sha256": "dac87c121b2dde35293439aa0b0b1909e83ebea98544fe0fd9b0c77d69efed03"
+}

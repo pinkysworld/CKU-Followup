@@ -1,0 +1,303 @@
+{
+  "lr_size": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_history": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_history_conventional": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "cyclomatic_density",
+      "halstead_volume"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_history_composite": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "composite_score"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_history_all_components": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "compression_mean_recovered",
+      "shannon_entropy",
+      "cyclomatic_density",
+      "halstead_volume"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_compression_only": {
+    "numeric": [
+      "compression_mean_recovered"
+    ],
+    "categorical": [],
+    "estimator": "logistic"
+  },
+  "lr_history_compression": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "compression_mean_recovered"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_history_entropy": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "shannon_entropy"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_history_conventional_compression": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "cyclomatic_density",
+      "halstead_volume",
+      "compression_mean_recovered"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_history_conventional_entropy": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "cyclomatic_density",
+      "halstead_volume",
+      "shannon_entropy"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_history_conventional_composite": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "cyclomatic_density",
+      "halstead_volume",
+      "composite_score"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_history_logage_conventional": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "log_age",
+      "cyclomatic_density",
+      "halstead_volume"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "lr_history_logage_all_components": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "log_age",
+      "compression_mean_recovered",
+      "shannon_entropy",
+      "cyclomatic_density",
+      "halstead_volume"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "logistic"
+  },
+  "gbt_history_conventional": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "cyclomatic_density",
+      "halstead_volume"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "hist_gradient_boosting"
+  },
+  "gbt_history_composite": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "composite_score"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "hist_gradient_boosting"
+  },
+  "gbt_history_all_components": {
+    "numeric": [
+      "log_loc",
+      "log_size_bytes",
+      "directory_depth",
+      "log_prior_touches_total",
+      "log_prior_touches_365d",
+      "log_total_churn",
+      "log_churn_365d",
+      "author_count_total",
+      "author_count_365d",
+      "file_age_days",
+      "compression_mean_recovered",
+      "shannon_entropy",
+      "cyclomatic_density",
+      "halstead_volume"
+    ],
+    "categorical": [
+      "suffix"
+    ],
+    "estimator": "hist_gradient_boosting"
+  }
+}

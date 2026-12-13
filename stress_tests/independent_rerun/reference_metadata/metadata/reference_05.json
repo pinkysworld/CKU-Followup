@@ -1,0 +1,51 @@
+{
+  "url": "https://api.crossref.org/works/10.2307%2F1884324",
+  "retrieved_at_utc": "2026-12-12T11:48:14.059830+00:00",
+  "response_sha256": "59c51c84e58a08dee0321b42bd7f4ac85a5c7a4256f0d224807512f20b359feb",
+  "metadata": {
+    "DOI": "10.2307/1884324",
+    "title": [
+      "Risk, Ambiguity, and the Savage Axioms"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Ellsberg",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "The Quarterly Journal of Economics"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1961,
+          11
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1961,
+          11
+        ]
+      ]
+    },
+    "volume": "75",
+    "issue": "4",
+    "page": "643",
+    "URL": "https://doi.org/10.2307/1884324",
+    "publisher": "Oxford University Press (OUP)",
+    "type": "journal-article"
+  }
+}

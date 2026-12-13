@@ -1,0 +1,56 @@
+{
+  "review_date": "2026-12-12",
+  "review_kind": "Final AI-assisted visual integration check after expanding evidence paths",
+  "overall_status": "PASS",
+  "scope": "Response pages 5, 7 and 16; this supplements and supersedes the earlier visual entries for changed pages only.",
+  "pages": [
+    {
+      "page": 5,
+      "sha256": "15352148abc91989ac431c4b53f7f3c9058ef00ea0679a9d43f46fcac3eac852",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "status": "PASS",
+      "inspection": "Full-resolution page viewed. Expanded evidence paths fit within the page, remain legible and do not overlap neighboring labels or prose. Heading, response, location, evidence and status text are complete."
+    },
+    {
+      "page": 7,
+      "sha256": "e6b7a9e657bb477eb8d6b832cdbf4ee6cd0c84f68cd1d032db9f141eeb479634",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "status": "PASS",
+      "inspection": "Full-resolution page viewed. Expanded evidence paths fit within the page, remain legible and do not overlap neighboring labels or prose. Heading, response, location, evidence and status text are complete."
+    },
+    {
+      "page": 16,
+      "sha256": "176b351202da7d45d49b4f256440ca82e42cc52b6a3bac0f98d625c13f60a3e6",
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "status": "PASS",
+      "inspection": "Full-resolution page viewed. Expanded evidence paths fit within the page, remain legible and do not overlap neighboring labels or prose. Heading, response, location, evidence and status text are complete."
+    }
+  ],
+  "expanded_path_checks": [
+    {
+      "path": "repository/data/results/e24_external_quantification_failure__expanded7_with_gitea__audited_v1/gap_summary.csv",
+      "exists": true
+    },
+    {
+      "path": "repository/data/results/e02_corpus/validation.json",
+      "exists": true
+    },
+    {
+      "path": "repository/data/results/e03_cve/correlations.json",
+      "exists": true
+    }
+  ],
+  "findings": [],
+  "unresolved_findings": [],
+  "analysis_changes": "None requested; this check concerned final rendered evidence paths and layout.",
+  "limitations": "Visual/path review is distinct from independent validation of collected labels or external peer review."
+}

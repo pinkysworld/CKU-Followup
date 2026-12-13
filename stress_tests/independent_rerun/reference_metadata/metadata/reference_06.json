@@ -1,0 +1,48 @@
+{
+  "url": "https://api.crossref.org/works/10.1007%2F978-1-4899-3472-7",
+  "retrieved_at_utc": "2026-12-12T11:48:14.064166+00:00",
+  "response_sha256": "4e218ae8f6f2a5c372c68a59931e4101c2bf1e705a5cd88b9dbf5aad789c63fd",
+  "metadata": {
+    "DOI": "10.1007/978-1-4899-3472-7",
+    "title": [
+      "Statistical Reasoning with Imprecise Probabilities"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Peter",
+        "family": "Walley",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "ISBN": [
+      "9780412286605",
+      "9781489934727"
+    ],
+    "URL": "https://doi.org/10.1007/978-1-4899-3472-7",
+    "publisher": "Springer US",
+    "type": "book"
+  }
+}

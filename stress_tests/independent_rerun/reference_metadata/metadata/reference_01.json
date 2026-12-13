@@ -1,0 +1,87 @@
+{
+  "url": "https://api.crossref.org/works/10.1109%2FTSE.2010.81",
+  "retrieved_at_utc": "2026-12-12T11:48:14.128677+00:00",
+  "response_sha256": "cfe640fbfa3cd0043c6ca9c065e7c7f238da75d749462173234afe8b4569c26d",
+  "metadata": {
+    "DOI": "10.1109/tse.2010.81",
+    "title": [
+      "Evaluating Complexity, Code Churn, and Developer Activity Metrics as Indicators of Software Vulnerabilities"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Yonghee",
+        "family": "Shin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew",
+        "family": "Meneely",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Laurie",
+        "family": "Williams",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jason A.",
+        "family": "Osborne",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Software Engineering"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          11
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2011,
+          11
+        ]
+      ]
+    },
+    "volume": "37",
+    "issue": "6",
+    "page": "772-787",
+    "URL": "https://doi.org/10.1109/tse.2010.81",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "type": "journal-article"
+  }
+}

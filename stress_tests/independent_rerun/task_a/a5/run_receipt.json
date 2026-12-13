@@ -1,0 +1,40 @@
+{
+  "task": "a5",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "command": [
+    "code/task_a.py",
+    "--task",
+    "all",
+    "--bootstrap",
+    "2000",
+    "--placebo-replicates",
+    "499",
+    "--noise-replicates",
+    "100",
+    "--seed",
+    "20261212"
+  ],
+  "seed": 20261212,
+  "bootstrap": 2000,
+  "placebo_replicates": 499,
+  "noise_replicates": 100,
+  "python": "3.11.15",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "source_manifest_sha256": "608bcdf9943b971efa39bb4c9bc6817c5d29c7d85eea3925c5f3878e68e73d74",
+  "script_sha256": "f333e424357a23a61bf5fba210ba4b60350c3639cddfc0d0627476e2ffdf2cc3",
+  "elapsed_seconds": 26.073526959051378,
+  "output_sha256": {
+    "all_observation_calibration_bands.csv": "3246560f26e38e2e991bef71600f5f1d447ed2f5437a21cdeb9117e6199e06b2",
+    "band_signed_gap_repository_intervals.csv": "74269a6b22b71028a3e2481aad7e8a14bc348a72ddfa262ce1f988e1c0b2a067",
+    "bootstrap_draws.npz": "db3ad080ac894ad2b7c54fb69e5f915f72e886bc1af75dfea06a48d87092f670",
+    "calibrator_parameters.json": "b73db9e91cdd38eef14e7b8ad45cd45b1a41795441e8ac63452701a628fa0fbb",
+    "holdout_scores.csv": "9615ca0309d5880539e8832635120d96964f2856536304dc85d0b0b4e4be9423",
+    "metrics.csv": "8a95fe945d44bb7abc4dd5e34cd9d6c247e06e38cee1b721a5b5bfc70791e972",
+    "paired_recalibration_intervals.csv": "61edd16c022b41076ded99bc7c3e8b75244aead18f87efc47f65f95f46326f89",
+    "status.json": "d9b2358163dc1228319fec3ded7a4eff729c7296a374064ae3f35ed349f245de",
+    "training_cv_folds.csv": "c665f81278979646d2a6dbd03c77cc0421954a438e72210c3b97b1ffc4accd84",
+    "training_repository_oof_scores.csv": "411a67f0fca7aa3943974a15eb1571000e63734ccdb9942a0114ae200f1c97ee"
+  }
+}

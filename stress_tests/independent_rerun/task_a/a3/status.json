@@ -1,0 +1,11 @@
+{
+  "status": "RUN",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "minimum_positives": 20,
+  "notes": [
+    "Historical archived models/splits are recomputed from saved scores; no refitting or overwriting.",
+    "Subsets overlap extensively. Their empirical distribution is a finite sensitivity enumeration, not a sampling distribution or selection-adjusted confidence interval.",
+    "AP also changes with subset prevalence. Counts and prevalence accompany every subset; all eligible subsets are retained.",
+    "Historical versions can differ in observations and fitted models as well as repository composition."
+  ]
+}

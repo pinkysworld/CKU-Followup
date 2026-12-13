@@ -1,0 +1,451 @@
+{
+  "analysis_version": "review_revision_2026-12-12",
+  "seed": 20261212,
+  "primary_input_directories": {
+    "e20": "e20_external_replication__expanded7_with_gitea__audited_v1",
+    "e21": "e21_security_negative_control__audited",
+    "e26": "e26_external_intervention_securityfile_enriched__focused4_h1825_v1"
+  },
+  "bootstrap_replicates": 10000,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "intervention": {
+    "accepted_rows": 33,
+    "matched_pairs": 30,
+    "repositories": 4,
+    "input_directory": "data/results/e26_external_intervention_securityfile_enriched__focused4_h1825_v1",
+    "label_source_audit_records": 93,
+    "label_source_records_with_missing_paths_excluded": 3,
+    "treated_unique_commits": 26,
+    "treated_unique_files": 19,
+    "control_unique_files": 28,
+    "matched_repository_counts": {
+      "django-django": 12,
+      "traefik-traefik": 9,
+      "prometheus-prometheus": 6,
+      "go-gitea-gitea": 3
+    },
+    "legacy_did_max_absolute_reproduction_error": {
+      "did_composite_score": 2.0025214125807267e-16,
+      "did_score_range": 2.0621525320674294e-16,
+      "did_absolute_error": 3.1891806903661113e-16,
+      "did_underprediction_loss": 3.139849491518021e-16,
+      "did_positive_log_loss": 8.881784197001252e-16
+    },
+    "horizon_1825_label_reproduction_disagreements": 0,
+    "labels_by_horizon": {
+      "1825": [
+        {
+          "role": "control",
+          "period": "post",
+          "size": 30,
+          "sum": 2
+        },
+        {
+          "role": "control",
+          "period": "pre",
+          "size": 30,
+          "sum": 2
+        },
+        {
+          "role": "intervention",
+          "period": "post",
+          "size": 30,
+          "sum": 18
+        },
+        {
+          "role": "intervention",
+          "period": "pre",
+          "size": 30,
+          "sum": 18
+        }
+      ],
+      "730": [
+        {
+          "role": "control",
+          "period": "post",
+          "size": 30,
+          "sum": 1
+        },
+        {
+          "role": "control",
+          "period": "pre",
+          "size": 30,
+          "sum": 1
+        },
+        {
+          "role": "intervention",
+          "period": "post",
+          "size": 30,
+          "sum": 11
+        },
+        {
+          "role": "intervention",
+          "period": "pre",
+          "size": 30,
+          "sum": 11
+        }
+      ]
+    },
+    "calendar_window_audit": {
+      "calendar_comparison_date": "2026-12-12T00:00:00+00:00",
+      "note": "An elapsed calendar window is necessary but does not prove complete advisory ascertainment. No collection cutoff/absence confirmation is inferred from this date.",
+      "by_horizon": {
+        "1825": {
+          "anchor_rows_with_unelapsed_windows": 42,
+          "negative_anchor_rows_with_unelapsed_windows": 20,
+          "pairs_all_four_windows_elapsed": 18,
+          "latest_horizon_end": "2028-11-29T12:55:45+00:00"
+        },
+        "730": {
+          "anchor_rows_with_unelapsed_windows": 0,
+          "negative_anchor_rows_with_unelapsed_windows": 0,
+          "pairs_all_four_windows_elapsed": 30,
+          "latest_horizon_end": "2025-11-30T12:55:45+00:00"
+        }
+      }
+    },
+    "label_changes_at_730": 16,
+    "structural_did": {
+      "n_rows": 30,
+      "n_clusters": 4,
+      "mean_did": 0.0007564484707384411,
+      "bootstrap_ci_low": 0.00010693601482158768,
+      "bootstrap_ci_high": 0.001591799087993449,
+      "sign_flip_two_sided_p": 0.25,
+      "sign_patterns": 16,
+      "equal_repository_mean": 0.0006057825437073132,
+      "equal_repository_t_ci_low": -0.0007850011065847925,
+      "equal_repository_t_ci_high": 0.001996566193999419
+    },
+    "score_range_did": {
+      "n_rows": 30,
+      "n_clusters": 4,
+      "mean_did": -0.0010872634752723037,
+      "bootstrap_ci_low": -0.0019134806326557973,
+      "bootstrap_ci_high": -0.0003972014043787478,
+      "sign_flip_two_sided_p": 0.25,
+      "sign_patterns": 16,
+      "equal_repository_mean": -0.0013568484052159575,
+      "equal_repository_t_ci_low": -0.0035408906865048422,
+      "equal_repository_t_ci_high": 0.0008271938760729272
+    },
+    "min_structure_drops_setting": 0,
+    "accepted_rows_with_lower_omega": 17,
+    "matched_rows_with_lower_omega": 15,
+    "accepted_rows_with_no_decrease_in_any_screened_structure_metric": 10,
+    "anchor_timing": [
+      {
+        "role": "control",
+        "median_hours_parent_to_commit": 1.3823611111111112,
+        "min_hours": 0.0,
+        "max_hours": 188.99916666666667,
+        "n_pairs": 30
+      },
+      {
+        "role": "intervention",
+        "median_hours_parent_to_commit": 1.6509722222222223,
+        "min_hours": 0.0,
+        "max_hours": 357.7341666666667,
+        "n_pairs": 30
+      }
+    ],
+    "identification_limits": [
+      "One parent and one commit observation per role; no independent pretrend observations.",
+      "Treated file sampling enriched for later security events; maintenance controls have markedly different label prevalence.",
+      "Refactoring keywords did not require a measured opacity reduction (min_structure_drops=0).",
+      "730-day sensitivity uses the same fixed predictions and matching; it is not an independent experiment.",
+      "Some 1,825-day follow-up windows extend beyond the revision date; observed-record negatives are not complete five-year negatives.",
+      "No randomized intervention, independent human re-audit, or prospective registration is claimed.",
+      "Four clusters imply only 16 sign patterns; minimum two-sided exact sign-flip p is 0.125."
+    ]
+  },
+  "logit_decomposition": {
+    "refit_checks": [
+      {
+        "model": "baseline_size",
+        "max_absolute_difference_from_saved_anchor_probability": 1.2378986724570495e-14,
+        "interpretation": "current-runtime refit; decomposition applies to this refit"
+      },
+      {
+        "model": "baseline_history",
+        "max_absolute_difference_from_saved_anchor_probability": 8.677919494104458e-13,
+        "interpretation": "current-runtime refit; decomposition applies to this refit"
+      },
+      {
+        "model": "baseline_history_plus_structure",
+        "max_absolute_difference_from_saved_anchor_probability": 6.330463930837027e-12,
+        "interpretation": "current-runtime refit; decomposition applies to this refit"
+      },
+      {
+        "model": "baseline_plus_composite",
+        "max_absolute_difference_from_saved_anchor_probability": 3.413311300271005e-11,
+        "interpretation": "current-runtime refit; decomposition applies to this refit"
+      }
+    ],
+    "mean_logit_did_components": [
+      {
+        "model": "baseline_history",
+        "did_structure": 0.0,
+        "did_size": -0.007809625322491015,
+        "did_history_and_other": -0.037230149792142786,
+        "did_total_logit": -0.04503977511463376
+      },
+      {
+        "model": "baseline_history_plus_structure",
+        "did_structure": -0.005643073144543928,
+        "did_size": -0.012519595357001635,
+        "did_history_and_other": -0.03779536212931886,
+        "did_total_logit": -0.055958030630864304
+      },
+      {
+        "model": "baseline_plus_composite",
+        "did_structure": 0.0018969218666313142,
+        "did_size": -0.008207701371407446,
+        "did_history_and_other": -0.037102330956763734,
+        "did_total_logit": -0.04341311046153985
+      },
+      {
+        "model": "baseline_size",
+        "did_structure": 0.0,
+        "did_size": -0.019367394501623485,
+        "did_history_and_other": 0.0,
+        "did_total_logit": -0.01936739450162356
+      }
+    ]
+  },
+  "audit": {
+    "total_records": 391,
+    "accepted_records": 386,
+    "ambiguous_records": 5,
+    "accepted_repositories": 17,
+    "accepted_advisory_ids": 194,
+    "accepted_snapshot_pairs": 57,
+    "accepted_repository_file_pairs": 208,
+    "accepted_repository_advisory_file_triples": 336,
+    "path_complete_accepted_records": 381,
+    "quarantined_missing_path_records": 5,
+    "path_complete_distinct_advisory_ids": 191,
+    "path_complete_repository_file_pairs": 205,
+    "path_complete_repository_advisory_file_triples": 332,
+    "duplicate_full_mapping_rows": 0,
+    "reviewer_field_counts": {
+      "initial_curation": 391
+    },
+    "source_family_counts": {
+      "explicit_plus_range": 155,
+      "explicit_only": 88,
+      "reference_plus_range": 77,
+      "explicit_plus_reference_plus_range": 48,
+      "reference_only": 17,
+      "explicit_plus_reference": 1
+    },
+    "mapping_basis_counts": {
+      "explicit_id+osv_range": 155,
+      "explicit_id": 88,
+      "osv_range+osv_ref": 52,
+      "explicit_id+nvd_ref+osv_range+osv_ref": 29,
+      "nvd_ref+osv_range+osv_ref": 25,
+      "explicit_id+osv_range+osv_ref": 19,
+      "nvd_ref": 17,
+      "explicit_id+nvd_ref": 1
+    },
+    "missing_or_sentinel_fields_accepted": {
+      "repo": 0,
+      "snapshot_tag": 0,
+      "snapshot_commit": 0,
+      "advisory_id": 0,
+      "fixed_commit": 0,
+      "file_path": 5,
+      "published_at": 0
+    },
+    "path_completeness_note": "381 path-complete records are not 381 independently verified labels. Five legacy-accepted records had literal file_path='nan'. No such path occurs in either primary frozen panel or intervention anchors; the archived predictions/labels are preserved, but unknown mapping coverage cannot be repaired without source review.",
+    "agreement_statistic": null,
+    "agreement_reason": "No independently rated replicate labels or individual rater decision matrix is supplied.",
+    "protocol": "Seed function explodes advisory-linked fixing-commit changed source files, accepts explicit/reference-supported source families, and labels range-only rows ambiguous. All reviewer fields remain initial_curation and all accepted notes say seeded for researcher review; human verification beyond these machine records cannot be established.",
+    "label_estimand": "Later advisory-linked fixing-commit involvement for a file; not proof that each touched file contained the vulnerability, not SZZ bug introduction, and unlabeled files are not verified vulnerability-free.",
+    "identifying_fields": [
+      "README.md and CITATION.cff author/name/repository URLs",
+      "LICENSE copyright holder",
+      "original DOCX author table, ORCID, email, self-citation",
+      "reviewer CSV values are generic process labels, not author names"
+    ]
+  },
+  "supporting_measurement": {
+    "n_measurement_repositories": 15,
+    "compressor_agreement": [
+      {
+        "algorithm_a": "ci_gzip",
+        "algorithm_b": "ci_lzma",
+        "n_repositories": 15,
+        "spearman_rho": 0.9428571428571427,
+        "spearman_p": 1.4247676947645738e-07,
+        "mean_absolute_difference": 0.057356134365864266,
+        "max_absolute_difference": 0.09010754096798781
+      },
+      {
+        "algorithm_a": "ci_gzip",
+        "algorithm_b": "ci_zstd",
+        "n_repositories": 15,
+        "spearman_rho": 0.9428571428571427,
+        "spearman_p": 1.4247676947645738e-07,
+        "mean_absolute_difference": 0.054320889663976385,
+        "max_absolute_difference": 0.08392840129573173
+      },
+      {
+        "algorithm_a": "ci_lzma",
+        "algorithm_b": "ci_zstd",
+        "n_repositories": 15,
+        "spearman_rho": 1.0,
+        "spearman_p": 0.0,
+        "mean_absolute_difference": 0.0030352447018879005,
+        "max_absolute_difference": 0.006355992759146417
+      }
+    ],
+    "prior_label_check": {
+      "metric": "ci_gzip",
+      "n_high": 5,
+      "n_low": 7,
+      "n_other": 3,
+      "high_mean": 0.15350017268415608,
+      "low_mean": 0.21984306408317567,
+      "one_sided_greater_p": 0.9848484848484849,
+      "interpretation": "Observed mean gzip ratio in the prior high-opacity group is lower than in the prior low-opacity group; no construct validation."
+    },
+    "file_level_compressor_agreement": {
+      "available": true,
+      "source": "revision/results/measurement_summary.json",
+      "source_sha256": "f765eb871a3c4134eee6ca2c89fa3e31ef788f27f5d324afff5d07d9b5997433",
+      "retrieved_rows": 9263,
+      "unique_source_blobs": 8443,
+      "maximum_absolute_mean_difference": 4.440892098500626e-16,
+      "agreement": [
+        {
+          "scope": "all_file_snapshot_rows",
+          "subset": "all",
+          "n_rows": 9263,
+          "algorithm_a": "ci_gzip_recomputed",
+          "algorithm_b": "ci_lzma_recomputed",
+          "spearman_rho": 0.9950608376484341,
+          "mean_absolute_ratio_difference": 0.055072039322679574,
+          "max_absolute_ratio_difference": 0.4747474747474747,
+          "interpretation": "Descriptive agreement of algorithms on same bytes; not construct or risk validation; no iid p-value"
+        },
+        {
+          "scope": "all_file_snapshot_rows",
+          "subset": "all",
+          "n_rows": 9263,
+          "algorithm_a": "ci_gzip_recomputed",
+          "algorithm_b": "ci_zstd_recomputed",
+          "spearman_rho": 0.9991711423977185,
+          "mean_absolute_ratio_difference": 0.00872673369791788,
+          "max_absolute_ratio_difference": 0.14414414414414412,
+          "interpretation": "Descriptive agreement of algorithms on same bytes; not construct or risk validation; no iid p-value"
+        },
+        {
+          "scope": "all_file_snapshot_rows",
+          "subset": "all",
+          "n_rows": 9263,
+          "algorithm_a": "ci_lzma_recomputed",
+          "algorithm_b": "ci_zstd_recomputed",
+          "spearman_rho": 0.995231329159889,
+          "mean_absolute_ratio_difference": 0.06061825578844358,
+          "max_absolute_ratio_difference": 0.5897435897435898,
+          "interpretation": "Descriptive agreement of algorithms on same bytes; not construct or risk validation; no iid p-value"
+        },
+        {
+          "scope": "unique_raw_source_blobs",
+          "subset": "all",
+          "n_rows": 8443,
+          "algorithm_a": "ci_gzip_recomputed",
+          "algorithm_b": "ci_lzma_recomputed",
+          "spearman_rho": 0.9949110904079981,
+          "mean_absolute_ratio_difference": 0.05022836538813913,
+          "max_absolute_ratio_difference": 0.4747474747474747,
+          "interpretation": "Descriptive agreement of algorithms on same bytes; not construct or risk validation; no iid p-value"
+        },
+        {
+          "scope": "unique_raw_source_blobs",
+          "subset": "all",
+          "n_rows": 8443,
+          "algorithm_a": "ci_gzip_recomputed",
+          "algorithm_b": "ci_zstd_recomputed",
+          "spearman_rho": 0.9992542981456354,
+          "mean_absolute_ratio_difference": 0.00786483962431825,
+          "max_absolute_ratio_difference": 0.14414414414414412,
+          "interpretation": "Descriptive agreement of algorithms on same bytes; not construct or risk validation; no iid p-value"
+        },
+        {
+          "scope": "unique_raw_source_blobs",
+          "subset": "all",
+          "n_rows": 8443,
+          "algorithm_a": "ci_lzma_recomputed",
+          "algorithm_b": "ci_zstd_recomputed",
+          "spearman_rho": 0.9956261380601016,
+          "mean_absolute_ratio_difference": 0.054801368767758395,
+          "max_absolute_ratio_difference": 0.5897435897435898,
+          "interpretation": "Descriptive agreement of algorithms on same bytes; not construct or risk validation; no iid p-value"
+        }
+      ],
+      "interpretation": "The original panels omit individual LZMA/zstd columns, but the revision separately recovered all heldout file-snapshot bytes and recomputed them. Algorithm agreement is not construct or risk validation."
+    },
+    "negative_control": {
+      "n_rows": 135,
+      "n_clusters": 6,
+      "mean_did": 0.0008865410032516666,
+      "bootstrap_ci_low": -0.007057345402659338,
+      "bootstrap_ci_high": 0.006279548399295442,
+      "sign_flip_two_sided_p": 0.875,
+      "sign_patterns": 64,
+      "equal_repository_mean": -0.0016259002993521017,
+      "equal_repository_t_ci_low": -0.009517349670482024,
+      "equal_repository_t_ci_high": 0.00626554907177782,
+      "n_pairs": 135,
+      "n_security_events": 96,
+      "median_difference": -0.0001685555170641,
+      "proportion_positive": 0.4888888888888889,
+      "wilcoxon_one_sided_greater_p_ignores_cluster_dependence": 0.43890793999406197,
+      "wilcoxon_two_sided_p_ignores_cluster_dependence": 0.8778158799881239,
+      "interpretation": "No demonstrated separation of security-linked and ordinary bug-fix opacity; compatible with generic complexity/maintenance marker and also with limited precision. Not evidence of security specificity or equivalence."
+    },
+    "insurance": {
+      "kind": "Assumption-driven compound-Poisson/Pareto illustration; no claims-data validation.",
+      "opacity_source": "100 scores bootstrapped from 15 repository-level composites plus N(0,0.01^2) noise; seed 42, clipped [0.01,0.99]",
+      "incident_rate_equation": "lambda_i = 0.15 (1 + 2 omega_i)",
+      "severity_equation": "X_i = 10000 (1 + Pareto_type_II(alpha_i)), alpha_i = 3 - 1.5 omega_i (equivalently Pareto_type_I minimum 10000)",
+      "blind_parameters": "Arithmetic means of aware rates and shape parameters; not calibrated to preserve total expected loss.",
+      "dependence": "Independent firm Poisson arrivals and severity draws; no catastrophe correlation.",
+      "analytic_expected_loss_aware": 421845.8577628878,
+      "analytic_expected_loss_blind": 421519.885785656,
+      "analytic_relative_expected_loss_gap_percent": 0.07733252646531241,
+      "released_100k_simulated_mean_aware": 421773.01901099714,
+      "released_100k_simulated_mean_blind": 421524.59155342774,
+      "released_100k_gaps_percent": {
+        "VaR_90_gap_pct": 0.15623677432671726,
+        "VaR_95_gap_pct": 0.5950106916394023,
+        "VaR_99_gap_pct": 0.5249335101784308,
+        "VaR_99.5_gap_pct": 0.035925731691375036,
+        "CVaR_90_gap_pct": -0.19771717872553554,
+        "CVaR_95_gap_pct": -0.5884112624321517,
+        "CVaR_99_gap_pct": -4.33999491411244,
+        "CVaR_99.5_gap_pct": -7.538247391781329
+      },
+      "file_predictions_used": false,
+      "circularity": "Higher opacity raises incident rates and thickens severity tails by construction, so quartile separation does not test the risk effect of opacity.",
+      "convergence_limit": "10k/100k runs use different seeds; a single pair of runs and no repeated Monte Carlo error interval do not demonstrate tail convergence."
+    }
+  },
+  "experiment_inventory": {
+    "included": 25,
+    "missing": 0,
+    "script_count": 26,
+    "result_directory_count": 53,
+    "experiments_without_results": [
+      "e18"
+    ]
+  },
+  "interpretation": "All new analyses are post-review retrospective sensitivity analyses. Internal AI review is not independent human peer review or independent label verification."
+}

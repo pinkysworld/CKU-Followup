@@ -1,0 +1,12 @@
+{
+  "analysis_class": "b: simulation-based design planning only; no new confirmatory outcomes",
+  "label_column": "label",
+  "note": "Existing data inform design prevalence/imbalance only; simulations are not findings about CKU.",
+  "observations": 9263,
+  "positives": 50,
+  "prevalence": 0.005397819281010472,
+  "repository_count": 7,
+  "repository_size_cv": 1.0760480192394208,
+  "source_file": "repository/data/results/e20_external_replication__expanded7_with_gitea__audited_v1/holdout_file_level_dataset.csv",
+  "source_sha256": "dba57ce23f42604411a28e332b3a264b9f8b42bb10ae3d8a67d32e7dc14bf902"
+}

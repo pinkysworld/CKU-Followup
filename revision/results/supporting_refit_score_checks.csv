@@ -1,0 +1,5 @@
+model,max_absolute_difference_from_saved_anchor_probability,interpretation
+baseline_size,1.2378986724570495e-14,current-runtime refit; decomposition applies to this refit
+baseline_history,8.677919494104458e-13,current-runtime refit; decomposition applies to this refit
+baseline_history_plus_structure,6.330463930837027e-12,current-runtime refit; decomposition applies to this refit
+baseline_plus_composite,3.413311300271005e-11,current-runtime refit; decomposition applies to this refit

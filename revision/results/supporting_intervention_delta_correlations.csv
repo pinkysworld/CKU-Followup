@@ -1,0 +1,25 @@
+horizon_days,model,endpoint,n_pairs,spearman_delta_omega_vs_delta_error,inference
+1825,baseline_size,absolute_error,30,0.11457174638487205,descriptive; repeated files and only four repositories
+1825,baseline_size,brier,30,0.19510567296996661,descriptive; repeated files and only four repositories
+1825,baseline_size,log_loss,30,0.13236929922135707,descriptive; repeated files and only four repositories
+1825,baseline_history,absolute_error,30,-0.08476084538375972,descriptive; repeated files and only four repositories
+1825,baseline_history,brier,30,-0.21290322580645163,descriptive; repeated files and only four repositories
+1825,baseline_history,log_loss,30,-0.09054505005561733,descriptive; repeated files and only four repositories
+1825,baseline_history_plus_structure,absolute_error,30,0.010456062291434927,descriptive; repeated files and only four repositories
+1825,baseline_history_plus_structure,brier,30,-0.07096774193548387,descriptive; repeated files and only four repositories
+1825,baseline_history_plus_structure,log_loss,30,0.028253615127919914,descriptive; repeated files and only four repositories
+1825,baseline_plus_composite,absolute_error,30,-0.09632925472747497,descriptive; repeated files and only four repositories
+1825,baseline_plus_composite,brier,30,-0.21957730812013349,descriptive; repeated files and only four repositories
+1825,baseline_plus_composite,log_loss,30,-0.10878754171301447,descriptive; repeated files and only four repositories
+730,baseline_size,absolute_error,30,0.04427141268075639,descriptive; repeated files and only four repositories
+730,baseline_size,brier,30,0.21112347052280311,descriptive; repeated files and only four repositories
+730,baseline_size,log_loss,30,0.12836484983314794,descriptive; repeated files and only four repositories
+730,baseline_history,absolute_error,30,0.09588431590656285,descriptive; repeated files and only four repositories
+730,baseline_history,brier,30,-0.06829810901001113,descriptive; repeated files and only four repositories
+730,baseline_history,log_loss,30,0.11546162402669634,descriptive; repeated files and only four repositories
+730,baseline_history_plus_structure,absolute_error,30,0.1875417130144605,descriptive; repeated files and only four repositories
+730,baseline_history_plus_structure,brier,30,0.0967741935483871,descriptive; repeated files and only four repositories
+730,baseline_history_plus_structure,log_loss,30,0.23470522803114574,descriptive; repeated files and only four repositories
+730,baseline_plus_composite,absolute_error,30,0.08031145717463849,descriptive; repeated files and only four repositories
+730,baseline_plus_composite,brier,30,-0.08387096774193549,descriptive; repeated files and only four repositories
+730,baseline_plus_composite,log_loss,30,0.08164627363737487,descriptive; repeated files and only four repositories

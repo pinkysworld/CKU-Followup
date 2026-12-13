@@ -1,0 +1,7 @@
+{
+  "status": "CANDIDATE_LIST_HASHED; AUTHOR_COMMIT_AND_PREREGISTRATION_NOT_DONE",
+  "holdout_repositories": 20,
+  "development_repositories": 20,
+  "reserves": 6,
+  "shortfalls": []
+}

@@ -1,0 +1,111 @@
+{
+  "round": 3,
+  "review_status": "Scientific text, numeric-table and assigned rendered-page checks complete",
+  "reviewer_role": "AI-assisted internal methodological reviewer, not independent human peer review. This reviewer authored the supplement; another analysis agent independently checked S2-S3 and the supplement tables.",
+  "materials_sha256": {
+    "work/authoring/manuscript_template.md": "8dfe4b03fd9076789005921d5836e07af2307169cd5bb47ed1d8f80da516916c",
+    "work/authoring/supplement_template.md": "dac87c121b2dde35293439aa0b0b1909e83ebea98544fe0fd9b0c77d69efed03",
+    "work/authoring/tables.json": "c513ba1b5de9256844b2c667a25f8e3b7e4f55849546fdb01e6eddb54f013bdc",
+    "work/authoring/supplement_tables.json": "741a7c9e07026cbd5cd6969f77843bc0804aa002244827c154cf6862fbf46b01",
+    "work/revised_repository/revision/results/supporting_summary.json": "ca25816048491ceb79ff15040e816d9d7388f6b645e2fa2609880f65451205bf",
+    "work/revised_repository/revision/results/prediction_metric_intervals.csv": "0fe00c4c810032ada6cbc95e455b9d91bb8096cae12b7cb7e3507b020dcf12cb"
+  },
+  "findings": [
+    {
+      "id": "M3-01",
+      "severity": "major",
+      "location": "Table 2; Supplement S3.2; oracle bootstrap intervals",
+      "finding": "The retrospective prevalence oracle was initially kept fixed during bootstrap draws, so its ECE interval did not reflect the oracle definition.",
+      "action": "Prediction analyst changed oracle-only resampling to re-estimate prevalence in each draw; actual models and the training-prevalence constant remain fixed. Root regenerated exhibits; supplement defines the distinction.",
+      "outcome": "Resolved. Oracle ECE and oracle Brier skill are zero by construction. All six regenerated interval-bound displays match corrected CSVs; model contrasts are unchanged."
+    },
+    {
+      "id": "M3-02",
+      "severity": "moderate",
+      "location": "Supplement S3.3",
+      "finding": "The phrase joint score-label exchangeability could be read as swapping labels.",
+      "action": "Specified joint exchangeability of the two model-score vectors conditional on fixed labels within independent repository blocks.",
+      "outcome": "Resolved. Labels are never swapped. Equality of mean performance alone is explicitly insufficient."
+    },
+    {
+      "id": "M3-03",
+      "severity": "moderate",
+      "location": "Supplement S2 prior group comparison",
+      "finding": "An initial supplement draft named the group statistic as composite and the grouping as risk; source computation uses gzip ratios and historical opacity categories.",
+      "action": "Corrected the text to high/low-opacity group mean gzip ratios; added the explicit metric ci_gzip to the supporting summary and generator.",
+      "outcome": "Resolved before final rendering. Values 0.153500/0.219843 and p=0.984848 verified against saved source data."
+    },
+    {
+      "id": "M3-04",
+      "severity": "minor",
+      "location": "Table S5; 730-day positive log-loss interval",
+      "finding": "Fixed six-decimal formatting displayed the upper bound as negative zero.",
+      "action": "Retained scientific notation for the small nonzero upper bound.",
+      "outcome": "Resolved. Upper bound displayed as -2.86e-07 rather than -0.000000; full precision remains in CSV."
+    },
+    {
+      "id": "M3-05",
+      "severity": "moderate",
+      "location": "Supplement S5 matching protocol",
+      "finding": "The draft gave balance limitations but omitted the complete greedy control selection rule.",
+      "action": "Added exact repository/suffix/depth constraints, distinct-path rule, successive 90/180/365/730-day windows, pre-change log-LOC/log-touch distance, deterministic ties and nonreuse of control commit/path.",
+      "outcome": "Resolved against intervention_mechanism.py. No balance or randomization claim is made."
+    },
+    {
+      "id": "M3-06",
+      "severity": "minor",
+      "location": "Internal review notes and Supplement S1",
+      "finding": "Older notes called every stored event date a publication timestamp, although the collector can fall back to the fixing-commit timestamp.",
+      "action": "Qualified recorded event date throughout the current supplement and methodological notes; retained actual column name published_at.",
+      "outcome": "Resolved. Fallback frequency is explicitly not recoverable from the exported audit alone."
+    },
+    {
+      "id": "M3-07",
+      "severity": "minor",
+      "location": "Supplement S3.2 numerical scoring language",
+      "finding": "Draft said clipping occurred only where required, whereas score caching applies clipping before scoring; a sentence about constant queues was unnecessarily rhetorical.",
+      "action": "Changed to for numerical scoring and stated that constant retrieval depends entirely on tie breaking.",
+      "outcome": "Resolved following independent reference-review feedback. No numeric result changes."
+    }
+  ],
+  "verified_conclusions": [
+    "All 584 displayed numeric values in six main and six supplementary table definitions agree with result CSV/JSON fields within the stated display precision.",
+    "All 30 intervention pairs, four repository counts, 33 accepted rows, 26 treated commits, 19 treated paths and 28 control paths agree with source records.",
+    "Original 1825-day and matched 730-day label denominators, 16 changed anchor labels, 42 future windows, 20 currently negative future-window rows and 18 all-four-elapsed pairs are correctly distinguished.",
+    "Positive-loss contributions are unconditional across all 30 pairs; treated-pre baselines and relative percentages use the same population. All-label scores include negative outcomes.",
+    "The pair-weighted mean contrast, four-cluster bootstrap/sign symmetry assumptions, minimum p=0.125 and twelve-test Holm family are stated without causal interpretation.",
+    "The main and supplement distinguish e24 exact reuse of e20 scores, e26 common training/new anchors, and e05 repository-opacity simulation with no file-score reuse.",
+    "Insurance frequency/severity equations, analytic unequal means, 100000-draw mixed tail results and nonvalidation interpretation match the saved implementation and outputs.",
+    "Source reconstruction counts, ratio discrepancies and file-level compressor correlations match the measurement outputs; prior repository-level and new file-level samples are distinguished.",
+    "All 26 experiment scripts and 53 result directories are disclosed; no completed e18 output or preregistration is invented."
+  ],
+  "table_audit": {
+    "review_kind": "Independent table-to-result transcription and rounding check; not independent data validation",
+    "numeric_values_checked": 584,
+    "checks_by_table": {
+      "TABLE_1": 14,
+      "TABLE_2": 112,
+      "TABLE_3": 56,
+      "TABLE_4": 96,
+      "TABLE_5": 36,
+      "TABLE_6": 36,
+      "SUPP_TABLE_1": 80,
+      "SUPP_TABLE_2": 26,
+      "SUPP_TABLE_3": 12,
+      "SUPP_TABLE_4": 48,
+      "SUPP_TABLE_5": 56,
+      "SUPP_TABLE_6": 12
+    },
+    "errors": [],
+    "result": "PASS"
+  },
+  "unresolved_scientific_inconsistencies_identified": [],
+  "remaining_evidential_limits": [
+    "No independent human rater matrix, adjudication record or inter-rater agreement is supplied.",
+    "Calendar-complete windows do not prove complete advisory ascertainment; some five-year windows have not elapsed.",
+    "One parent/commit transition per role cannot estimate pretrends or an independent preperiod placebo; selected observational matching does not identify a causal effect.",
+    "The revised analyses reuse an inspected holdout and cannot be relabelled confirmatory or independently replicated.",
+    "No external claims calibration or empirical Knightian uncertainty identification has been performed."
+  ],
+  "visual_review_status": "PASS: ten supplement pages and two author pages; minor Table S4 header corrected and page 7 reinspected. See visual_supplement_author.json."
+}

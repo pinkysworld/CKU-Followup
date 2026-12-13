@@ -1,0 +1,40 @@
+{
+  "citation_rows_in_input": 40,
+  "citation_rows_reviewed": 40,
+  "coverage_complete_exact_keys_and_context_hashes": true,
+  "rows_by_document": {
+    "Manuscript_Revised_Anonymous": 29,
+    "Supplementary_Methods_and_Results": 11
+  },
+  "rows_by_claim_type": {
+    "general_background": 18,
+    "stronger_inference": 1,
+    "method_attribution": 21
+  },
+  "rows_by_content_support_status": {
+    "SUPPORTED_IN_STATED_SCOPE": 23,
+    "UNVERIFIED_ANONYMIZED_SOURCE": 1,
+    "NOT_FULLY_VERIFIED_SOURCE_TEXT": 5,
+    "PARTIAL_SOURCE_OR_SCOPE_VERIFICATION": 10,
+    "SOURCE_PLACEMENT_NEEDS_REPAIR": 1
+  },
+  "missing_bibliography_rows_retained": 11,
+  "rows_with_direct_primary_content_for_at_least_one_relevant_source": 34,
+  "rows_with_no_fresh_primary_source_content": 6,
+  "scope_limit": "Coverage is exhaustive over the supplied in-text occurrence ledger. Entailment verification is scoped and incomplete where text was unavailable, a book was not read, or a proposed local bibliography remains absent. Direct-source counts include corroborating method documentation and antecedent manuscripts; they do not mean every cited original was read.",
+  "manuscript_changes": "none",
+  "generated_at_utc": "2026-12-12T12:03:28.884832+00:00",
+  "script": "code/finalize_citation_claim_checks.py",
+  "script_sha256": "65057c938acad6558279df3516e4775ffc2f04578f84bc3e9ee6dc40c7bb678e",
+  "input_sha256": {
+    "results/task_d/intext_citation_resolution.csv": "fa58597a99fab7b8f3fb0bd5394a429508ee142d8bcf1b3a39a0a4c7997b0d9f",
+    "results/task_d/document_blocks.csv": "c479cb2aa8fea7bf30be85c76b1769833a5f1abd2fa9673f05cfb55113733e85",
+    "results/task_d/supplement_citation_repair_map.csv": "7e2e4ff2a9bcd78af25c561b409a4a4831d30f9ef450aa7e6231133e1e8f1775",
+    "inputs/source_sha256.json": "608bcdf9943b971efa39bb4c9bc6817c5d29c7d85eea3925c5f3878e68e73d74",
+    "results/reference_metadata/citation_claim_evidence.json": "63629b588243889132811051c60ecb4bdf9cc61c203cbb51bfbc9305f1dc1a2d"
+  },
+  "output_sha256": {
+    "results/reference_metadata/citation_claim_checks.csv": "a9618d6de698a26f8ccf03dffc16dc8d4c160866786232de795b78074bca21db",
+    "reports/citation_claim_followup.md": "9eca7f13c7836f7477ab6098691f798b5aa7856a9495f4b61a20693bf717e108"
+  }
+}

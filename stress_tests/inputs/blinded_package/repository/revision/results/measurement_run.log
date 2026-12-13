@@ -1,0 +1,31 @@
+Source commits available: django-django
+Source commits available: fastapi-fastapi
+Source commits available: go-gitea-gitea
+Source commits available: prometheus-prometheus
+Source commits available: psf-requests
+Source commits available: scrapy-scrapy
+Source commits available: traefik-traefik
+Recompressing 8443 distinct raw source blobs for 9263 rows
+Compressed 500 blobs in 3.8 seconds
+Compressed 1000 blobs in 7.7 seconds
+Compressed 1500 blobs in 12.0 seconds
+Compressed 2000 blobs in 15.9 seconds
+Compressed 2500 blobs in 20.3 seconds
+Compressed 3000 blobs in 24.6 seconds
+Compressed 3500 blobs in 28.3 seconds
+Compressed 4000 blobs in 32.5 seconds
+Compressed 4500 blobs in 36.4 seconds
+Compressed 5000 blobs in 40.7 seconds
+Compressed 5500 blobs in 44.7 seconds
+Compressed 6000 blobs in 48.7 seconds
+Compressed 6500 blobs in 52.6 seconds
+Compressed 7000 blobs in 56.6 seconds
+Compressed 7500 blobs in 62.4 seconds
+Compressed 8000 blobs in 65.8 seconds
+{
+  "retrieved_rows": 9263,
+  "unique_source_blobs": 8443,
+  "normalized_size_mismatches": 0,
+  "gzip_mismatches_gt_1e_12": 0,
+  "mean_component_mismatches_gt_1e_12": 0
+}

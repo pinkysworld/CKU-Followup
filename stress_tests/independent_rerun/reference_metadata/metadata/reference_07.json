@@ -1,0 +1,62 @@
+{
+  "url": "https://api.crossref.org/works/10.1112%2Fplms%2Fs2-42.1.230",
+  "retrieved_at_utc": "2026-12-12T11:48:20.340787+00:00",
+  "response_sha256": "223418554aa31cdd1e35340d84f406ea505faecba3624f8abce12be001659853",
+  "metadata": {
+    "DOI": "10.1112/plms/s2-42.1.230",
+    "title": [
+      "On Computable Numbers, with an Application to the Entscheidungsproblem"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "A. M.",
+        "family": "Turing",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "The Graduate College; Princeton University; New Jersey U.S.A."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Proceedings of the London Mathematical Society"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1937
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1937
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2016,
+          12,
+          23
+        ]
+      ]
+    },
+    "volume": "s2-42",
+    "issue": "1",
+    "page": "230-265",
+    "URL": "https://doi.org/10.1112/plms/s2-42.1.230",
+    "publisher": "Wiley",
+    "type": "journal-article"
+  }
+}

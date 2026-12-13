@@ -1,0 +1,5 @@
+{
+  "cr1_se_max_difference_from_statsmodels": 4.5102810375396984e-17,
+  "projection_coefficient_max_difference_from_statsmodels": 9.71445146547012e-17,
+  "ranking_max_absolute_difference_from_sklearn": 1.1102230246251565e-16
+}

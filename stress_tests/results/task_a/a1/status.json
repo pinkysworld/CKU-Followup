@@ -1,0 +1,12 @@
+{
+  "status": "RUN",
+  "analysis_class": "(a) reanalysis of existing holdout; exploratory; holdout not untouched",
+  "placebo_replicates": 499,
+  "bootstrap_draws": 2000,
+  "notes": [
+    "Fresh tightly optimized fits; do not subtract a placebo fit from the frozen loosely optimized comparator.",
+    "Marginal permutation preserves each split's empirical omega distribution exactly; labels are never used.",
+    "Row-level conditional permutations break repeated-file correlations. The empirical envelope is a sensitivity benchmark, not an exact null test.",
+    "Replacement comparison changes conventional-feature parameterization; additive comparison retains both conventional features."
+  ]
+}

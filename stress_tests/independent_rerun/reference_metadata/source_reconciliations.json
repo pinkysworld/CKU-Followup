@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.0",
+  "checked_date": "2026-12-12",
+  "purpose": "Explicit field-level bibliography reconciliation. This file records manual source observations and unresolved fields; it is not a fabricated machine fetch or a full-text entailment audit.",
+  "replay_scope": "The companion script validates cached metadata and this declared reconciliation register. It does not re-open live URLs or claim that hashes of this register authenticate those web pages.",
+  "references": {
+    "1": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "IEEE Transactions on Software Engineering"
+      ],
+      "metadata_venue_tokens": [
+        "IEEE Transactions on Software Engineering"
+      ]
+    },
+    "2": {
+      "final_status": "CORE_METADATA_CONFIRMED_WITH_UNVERIFIED_MINOR_FIELDS",
+      "reconciliation": "Author order and surnames, title, DOI, conference identity, year/month and page range agree. Crossref deposits Laurie Williams without a middle initial; it cannot confirm the extra A in the manuscript. Crossref does not deposit the cited article number or conference city. Missing metadata is not evidence that these fields are wrong.",
+      "cited_venue_tokens": [
+        "Symposium and Bootcamp on the Science of Security"
+      ],
+      "metadata_venue_tokens": [
+        "Symposium and Bootcamp on the Science of Security"
+      ],
+      "remaining_unverified_fields": "Extra author initial A in L. A. Williams; article number 4; Urbana conference location. Obtain the publisher first page or normalize the author to L. Williams if appropriate."
+    },
+    "3": {
+      "final_status": "ANONYMIZED_NOT_FULLY_VERIFIABLE",
+      "reconciliation": "The submitted entry is deliberately anonymized. Its complete bibliographic identity and the statement that a full reference was provided to the editor cannot be established from the blinded package. No attempt is made to expose the author identity or substitute an unblinded entry.",
+      "primary_source_url": "",
+      "remaining_unverified_fields": "Full author/title/publisher or venue/date/identifier; editor receipt of the full entry.",
+      "evidence_basis": "Direct inspection of the supplied blinded DOCX reference entry; no deanonymization.",
+      "core_identity_checked": "no",
+      "author_order_name_check": "WITHHELD_FOR_BLIND_REVIEW",
+      "author_initial_check": "WITHHELD_FOR_BLIND_REVIEW",
+      "final_title_check": "WITHHELD_FOR_BLIND_REVIEW",
+      "container_check": "WITHHELD_FOR_BLIND_REVIEW",
+      "volume_issue_check": "NOT_AVAILABLE",
+      "pagination_check": "NOT_AVAILABLE",
+      "publisher_edition_check": "NOT_AVAILABLE"
+    },
+    "4": {
+      "final_status": "PRIMARY_RECORD_CONFIRMED",
+      "reconciliation": "The Library of Congress catalog identifies Frank H. Knight, Risk, Uncertainty, and Profit, published in Boston/New York by Houghton Mifflin in 1921; the cited Boston imprint and year are consistent.",
+      "primary_source_url": "https://www.loc.gov/item/21012860/",
+      "evidence_basis": "Parent reviewer freshly opened the primary Library of Congress catalog in this session and communicated the bibliographic observations; this finalizer replays the explicit record."
+    },
+    "5": {
+      "final_status": "CORE_METADATA_CONFIRMED_AFTER_PAGE_RECONCILIATION",
+      "reconciliation": "Crossref gives only the first page (643). The publisher record gives the complete range 643–669, matching the manuscript. The automated page-range flag is an incomplete metadata record, not a citation error. The optional journal-title article The does not change the journal identity.",
+      "cited_venue_tokens": [
+        "Quarterly Journal of Economics"
+      ],
+      "metadata_venue_tokens": [
+        "Quarterly Journal of Economics"
+      ],
+      "primary_source_url": "https://academic.oup.com/qje/article-abstract/75/4/643/1913802",
+      "secondary_source_urls": [
+        "https://doi.org/10.2307/1884324"
+      ],
+      "confirmed_pages": "643-669",
+      "evidence_basis": "Publisher-deposited Crossref metadata plus the OUP primary record freshly opened and checked by the parent reviewer in this session."
+    },
+    "6": {
+      "final_status": "CORE_METADATA_CONFIRMED_ORIGINAL_IMPRINT_UNVERIFIED",
+      "reconciliation": "DOI, book title, Peter Walley and the 1991 publication year agree. Crossref names Springer US, whereas the manuscript cites the original Chapman and Hall imprint in London. The deposited current publisher field alone cannot resolve the historical imprint; no contradiction is asserted and the original city/imprint remain a limited verification item.",
+      "book_title": "Statistical Reasoning with Imprecise Probabilities",
+      "remaining_unverified_fields": "Original London: Chapman and Hall imprint not freshly verified from the original title/copyright page.",
+      "publisher_edition_check": "CURRENT_DOI_PUBLISHER_SPRINGER_US; ORIGINAL_CITED_IMPRINT_NOT_IN_CACHED_METADATA"
+    },
+    "7": {
+      "final_status": "CORE_METADATA_CONFIRMED_WITH_FORMAT_RECONCILIATION",
+      "reconciliation": "Crossref volume s2-42 is equivalent to manuscript series 2, volume 42. The manuscript year 1937 is the deposited print publication year; the online deposit date in 2016 is not the original publication year.",
+      "cited_venue_tokens": [
+        "Proceedings of the London Mathematical Society"
+      ],
+      "metadata_venue_tokens": [
+        "Proceedings of the London Mathematical Society"
+      ]
+    },
+    "8": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "Transactions of the American Mathematical Society"
+      ],
+      "metadata_venue_tokens": [
+        "Transactions of the American Mathematical Society"
+      ]
+    },
+    "9": {
+      "final_status": "CORE_METADATA_AND_EDITION_CONFIRMED",
+      "reconciliation": "Crossref agrees on title, Ming Li and Paul Vitányi, DOI and 2008. The publisher book record explicitly identifies the third edition, copyright 2008 and Springer New York; its 2009 eBook release date does not invalidate the cited edition year.",
+      "book_title": "An Introduction to Kolmogorov Complexity and Its Applications",
+      "primary_source_url": "https://link.springer.com/book/10.1007/978-0-387-49820-1",
+      "secondary_source_urls": [
+        "https://doi.org/10.1007/978-0-387-49820-1"
+      ],
+      "publisher_edition_check": "THIRD_EDITION_AND_2008_COPYRIGHT_CONFIRMED_BY_PUBLISHER",
+      "evidence_basis": "Publisher-deposited Crossref metadata plus official Springer book record opened by this audit agent in the current session; title, authors, edition, copyright year, publisher, and eBook release date inspected."
+    },
+    "10": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "IEEE Transactions on Information Theory"
+      ],
+      "metadata_venue_tokens": [
+        "IEEE Transactions on Information Theory"
+      ]
+    },
+    "11": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "International Conference on Software Engineering"
+      ],
+      "metadata_venue_tokens": [
+        "International Conference on Software Engineering",
+        "34th"
+      ]
+    },
+    "12": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "IEEE Transactions on Software Engineering"
+      ],
+      "metadata_venue_tokens": [
+        "IEEE Transactions on Software Engineering"
+      ]
+    },
+    "13": {
+      "final_status": "PRIMARY_CATALOG_RECORDS_CONFIRMED",
+      "reconciliation": "The KIT catalog identifies Maurice Howard Halstead, Elements of Software Science, New York: North-Holland, 1977. Google Books identifies the same author/title/year with Elsevier as publisher. These records support the manuscript Elsevier North-Holland imprint; no edition number is added.",
+      "primary_source_url": "https://katalog.bibliothek.kit.edu/bib/1007714",
+      "secondary_source_urls": [
+        "https://books.google.com/books/about/Elements_of_Software_Science.html?id=rRIpAQAAMAAJ"
+      ],
+      "evidence_basis": "KIT institutional catalog and Google Books bibliographic record freshly opened by this audit agent in the current session. Catalog evidence is bibliographic, not a reading of the book."
+    },
+    "14": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "IEEE Transactions on Software Engineering"
+      ],
+      "metadata_venue_tokens": [
+        "IEEE Transactions on Software Engineering"
+      ]
+    },
+    "15": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "IEEE Transactions on Software Engineering"
+      ],
+      "metadata_venue_tokens": [
+        "IEEE Transactions on Software Engineering"
+      ]
+    },
+    "16": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "The ESEC/FSE abbreviation refers to the same joint European software engineering and ACM SIGSOFT foundations of software engineering meeting named in Crossref. Ordered authors, title, DOI, year and pages agree; conference-name abbreviation is not a substantive difference.",
+      "cited_venue_tokens": [
+        "ESEC/FSE"
+      ],
+      "metadata_venue_tokens": [
+        "European software engineering conference",
+        "Foundations of software engineering"
+      ]
+    },
+    "17": {
+      "final_status": "CORE_METADATA_CONFIRMED_AFTER_CONTENT_CHECK",
+      "reconciliation": "Ordered authors, title, DOI, ESEC/FSE identity, August 2019 and pages agree in the initial Crossref metadata pass. That cached record omits the conference location. A later content check of the author-hosted original paper first page explicitly confirms Tallinn, Estonia, resolving that earlier limited-verification item.",
+      "cited_venue_tokens": [
+        "ESEC/FSE"
+      ],
+      "metadata_venue_tokens": [
+        "European Software Engineering Conference",
+        "Foundations of Software Engineering"
+      ],
+      "remaining_unverified_fields": "",
+      "primary_source_url": "https://solar.cs.ucl.ac.uk/pdf/jimenez2019importance.pdf",
+      "secondary_source_urls": [
+        "https://doi.org/10.1145/3338906.3338941"
+      ],
+      "evidence_basis": "Two distinct phases: cached publisher-deposited Crossref metadata first; then the author-hosted original paper abstract/front matter freshly opened in the citation-claim follow-up. First-page ACM Reference Format and conference footer give Tallinn, Estonia.",
+      "secondary_content_check": "Original author PDF first page: ACM Reference Format and conference footer explicitly identify Tallinn, Estonia. This resolves the prior missing-metadata field without rewriting the source reference."
+    },
+    "18": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "The manuscript article number 169 matches the deposited article-number field; it is not a page number. Crossref additionally provides issue 7, omitted in the manuscript without changing the article identity. Authors, title, DOI, volume and year agree.",
+      "cited_venue_tokens": [
+        "Empirical Software Engineering"
+      ],
+      "metadata_venue_tokens": [
+        "Empirical Software Engineering"
+      ]
+    },
+    "19": {
+      "final_status": "CORE_METADATA_CONFIRMED_WORKSHOP_ORDINAL_UNVERIFIED",
+      "reconciliation": "Ordered authors, title, DOI, MSR workshop identity, 2005 and pages agree. The cached venue label does not state the workshop ordinal, so the manuscript 2nd ordinal is not independently confirmed here.",
+      "cited_venue_tokens": [
+        "Mining Software Repositories"
+      ],
+      "metadata_venue_tokens": [
+        "Mining software repositories"
+      ],
+      "remaining_unverified_fields": "Workshop ordinal 2nd."
+    },
+    "20": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "Research in Attacks, Intrusions and Defenses"
+      ],
+      "metadata_venue_tokens": [
+        "Research in Attacks, Intrusions and Defenses",
+        "26th"
+      ]
+    },
+    "21": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "International Conference on Software Engineering"
+      ],
+      "metadata_venue_tokens": [
+        "International Conference on Software Engineering",
+        "45th"
+      ]
+    },
+    "22": {
+      "final_status": "URL_IDENTIFIED_CONTENT_VERIFICATION_LIMITED",
+      "reconciliation": "The official NVD developer URL was opened, but its parsed body was empty in the session. The URL and organizational origin are identified; the page title/content are only partially checked. The cited access date describes consultation and does not establish the vintage or cutoff of vulnerability data used for the experiments.",
+      "primary_source_url": "https://nvd.nist.gov/developers",
+      "remaining_unverified_fields": "Page-body contents; exact experimental NVD extraction date/version and coverage cutoff.",
+      "evidence_basis": "Parent reviewer opened the official NVD endpoint in this session and reported an empty parsed body; no inferred page contents.",
+      "core_identity_checked": "limited",
+      "final_title_check": "LIMITED_EMPTY_PARSED_BODY",
+      "container_check": "OFFICIAL_NIST_ENDPOINT",
+      "volume_issue_check": "NOT_APPLICABLE_WEB_RESOURCE",
+      "pagination_check": "NOT_APPLICABLE_WEB_RESOURCE"
+    },
+    "23": {
+      "final_status": "WEB_REFERENCE_CONFIRMED_DATA_VINTAGE_UNVERIFIED",
+      "reconciliation": "The official documentation page is titled Introduction to OSV and supports the cited web-resource identity. This verifies the bibliographic web entry, not the experimental data extraction vintage, snapshot completeness, or coverage cutoff.",
+      "primary_source_url": "https://google.github.io/osv.dev/",
+      "remaining_unverified_fields": "Experimental OSV extraction date/version and coverage cutoff.",
+      "evidence_basis": "Official OSV documentation freshly opened by this audit agent and the parent reviewer in the current session.",
+      "final_title_check": "MATCH_PRIMARY_DOCUMENTATION_TITLE",
+      "container_check": "MATCH_OFFICIAL_OSV_DOCUMENTATION",
+      "volume_issue_check": "NOT_APPLICABLE_WEB_RESOURCE",
+      "pagination_check": "NOT_APPLICABLE_WEB_RESOURCE"
+    },
+    "24": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "The manuscript article identifier e0118432 matches Crossref page=e0118432. This is an electronic article identifier, not a conventional page range; authors, title, DOI, journal, volume, issue and year agree.",
+      "cited_venue_tokens": [
+        "PLOS ONE"
+      ],
+      "metadata_venue_tokens": [
+        "PLOS ONE"
+      ]
+    },
+    "25": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "Monthly Weather Review"
+      ],
+      "metadata_venue_tokens": [
+        "Monthly Weather Review"
+      ]
+    },
+    "26": {
+      "final_status": "PRIMARY_PUBLISHER_RECORD_CONFIRMED",
+      "reconciliation": "The official PMLR record confirms Guo, Pleiss, Sun and Weinberger in the cited order, the title, 34th ICML, volume 70, pages 1321–1330 and 2017.",
+      "primary_source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+      "evidence_basis": "Official PMLR article record and its displayed BibTeX freshly opened and inspected by this audit agent in the current session."
+    },
+    "27": {
+      "final_status": "CORE_METADATA_CONFIRMED_AFTER_PAGE_RECONCILIATION",
+      "reconciliation": "Crossref gives only the first page (837). PubMed gives 837–45, the standard abbreviated range for 837–845. The complete manuscript range is correct; the automatic page-range flag is not an error.",
+      "cited_venue_tokens": [
+        "Biometrics"
+      ],
+      "metadata_venue_tokens": [
+        "Biometrics"
+      ],
+      "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/3203132/",
+      "secondary_source_urls": [
+        "https://doi.org/10.2307/2531595"
+      ],
+      "confirmed_pages": "837-845",
+      "evidence_basis": "Publisher-deposited Crossref metadata plus the official PubMed/NLM bibliographic record freshly opened by this audit agent and the parent reviewer in the current session."
+    },
+    "28": {
+      "final_status": "CORE_METADATA_CONFIRMED",
+      "reconciliation": "Publisher-deposited DOI identity, title, author order and names, cited year, venue, and cited volume/issue/pages or article identifier agree with the manuscript fields checked. This does not certify full-text claim support.",
+      "cited_venue_tokens": [
+        "Review of Economics and Statistics"
+      ],
+      "metadata_venue_tokens": [
+        "Review of Economics and Statistics"
+      ]
+    },
+    "29": {
+      "final_status": "ORIGINAL_SCAN_BIBLIOGRAPHY_CONFIRMED",
+      "reconciliation": "The original article scan confirms Sture Holm, A simple sequentially rejective multiple test procedure, Scandinavian Journal of Statistics 6(2), pages 65–70, 1979. The original paper is the bibliographic evidence; a full formal validation of its application in the study is a separate task.",
+      "primary_source_url": "https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf#page=2",
+      "secondary_source_urls": [
+        "https://www.jstor.org/stable/4615733"
+      ],
+      "evidence_basis": "Parent reviewer freshly read the original scanned article in this session and communicated the bibliographic observations; this finalizer replays the explicit record."
+    }
+  }
+}

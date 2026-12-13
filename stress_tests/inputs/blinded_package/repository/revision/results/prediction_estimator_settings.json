@@ -1,0 +1,70 @@
+{
+  "legacy_logistic": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": null,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "revision_logistic": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 5000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": null,
+    "solver": "lbfgs",
+    "tol": 1e-08,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "histogram_gradient_boosting": {
+    "categorical_features": "from_dtype",
+    "class_weight": null,
+    "early_stopping": "auto",
+    "interaction_cst": null,
+    "l2_regularization": 0.1,
+    "learning_rate": 0.1,
+    "loss": "log_loss",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 42,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "numeric_preprocessing": {
+    "imputation": "training median",
+    "scaling": "training mean and population SD, StandardScaler defaults"
+  },
+  "categorical_preprocessing": {
+    "imputation": "training most frequent",
+    "one_hot_handle_unknown": "ignore",
+    "revision_sparse_output": false
+  },
+  "fit_scope": "Original training repositories only; no holdout-based parameter fitting or selection",
+  "effective_logistic_penalty": "L2, with l1_ratio=0 and C=1; sklearn 1.8 reports the legacy penalty parameter as deprecated",
+  "gradient_boosting_note": "early_stopping=auto and validation_fraction=.1 are retained sklearn defaults. At 10538 training rows, internal early stopping uses a training-only validation split; max_iter=100 is a cap, not necessarily iterations performed.",
+  "version": "1.8.0"
+}

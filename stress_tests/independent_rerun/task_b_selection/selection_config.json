@@ -1,0 +1,49 @@
+{
+  "advisory_source_eligibility": "Public GitHub repositories with an accessible public metadata API and a repository-addressable GHSA channel. OSV may supplement ecosystem records after freeze. No minimum observed advisory count.",
+  "analysis_class": "b: design preparation only; NOT PREREGISTERED; no confirmatory outcome analysis",
+  "candidate_index": "First 100 GitHub public repository search results per language, ordered by stars descending; exact responses cached",
+  "coverage_limitation": "This checks source eligibility, not completeness or existence of matching advisories. Actual coverage audit occurs after author freeze; no outcome-count-based replacement is permitted.",
+  "created_on_or_before": "2024-12-12",
+  "development_quotas": {
+    "C": 7,
+    "Go": 6,
+    "Python": 7
+  },
+  "exclude_metadata_text_patterns": [
+    "\\b(?:curated|comprehensive|collective) (?:list|collection)\\b",
+    "\\blist of .*apis\\b",
+    "\\blearn[- ](?:regex|regular expressions)\\b",
+    "\\btutorials?\\b",
+    "\\binterview (?:questions|preparation)\\b"
+  ],
+  "exclude_topics": [
+    "awesome",
+    "awesome-list",
+    "tutorial",
+    "tutorials",
+    "interview",
+    "interview-questions",
+    "cheatsheet",
+    "book",
+    "books"
+  ],
+  "holdout_quotas": {
+    "C": 7,
+    "Go": 6,
+    "Python": 7
+  },
+  "languages": [
+    "C",
+    "Python",
+    "Go"
+  ],
+  "max_size_kib": 200000,
+  "min_size_kib": 100,
+  "min_stars": 100,
+  "protocol_date": "2026-12-12",
+  "pushed_on_or_after": "2025-12-12",
+  "ranking_salt": "CKU-future-analysis-resistance-2026-12-12-v1",
+  "reserve_per_language": 2,
+  "reserve_rule": "Replace only for predefined technical ineligibility before outcome collection, in hash rank order within language; preserve exclusion log. Never replace for low positive counts.",
+  "selection_status": "CANDIDATE FREEZE ONLY: author build eligibility checks, dated commit and OSF registration pending"
+}

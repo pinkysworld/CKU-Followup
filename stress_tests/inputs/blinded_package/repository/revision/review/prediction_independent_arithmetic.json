@@ -1,0 +1,20 @@
+{
+  "review_kind": "Independent arithmetic implementation using sklearn/scipy; same supplied data, no human label audit",
+  "prediction_script_sha256_reviewed": "aa1d21be7475114d71254e574930b57a8b3111d90925cd81138117ec66c65594",
+  "point_checks": 178,
+  "max_point_error": 2.220446049250313e-16,
+  "repository_swap_pvalues": {
+    "roc_auc": 0.453125,
+    "average_precision": 0.59375,
+    "brier_score": 0.203125,
+    "log_loss": 0.34375,
+    "ece10": 0.359375,
+    "recall_at_10": 1.0,
+    "recall_at_100": 0.09375,
+    "recall_at_500": 0.546875
+  },
+  "max_paired_interval_quantile_error": 9.877081791342945e-17,
+  "independently_recovered_file_event_components": 4920,
+  "positive_event_timestamp_window_violations": 0,
+  "scientific_limit": "Agreement establishes computation, not label completeness or validity of resampling/exchangeability assumptions."
+}
